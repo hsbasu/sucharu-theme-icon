@@ -1,3 +1,80 @@
+sucharu-theme-icon (0.1.6) resolute; urgency=medium
+
+  * Update readme with version 0.1.5 (#96)
+  * Rebase color definitions with sucharu gtk (#97)
+    - Update common scripts
+    - Update gtk
+    - Update meson build scripts
+  * Update scalable ui and fullcolor updater icons (#98)
+    - Update window manager icons
+    - Update software updater icons
+    - Update build and test scripts
+  * Update rendered icons (#99)
+    - Update fullcolor actions icons
+    - Update scalable ui icons
+    - Update scalable hicolor icons
+  * Update scalable status icon sources (#100)
+    - Update battery icons
+    - Update brightness icon
+    - Add brightness icons
+  * Update scalable emblem icon sources (#101)
+    - Add new icons:
+      advertising-none-symbolic.svg
+      advertising-symbolic.svg
+      alcohol-use-none-symbolic.svg
+      alcohol-use-symbolic.svg
+      audio-chat-none-symbolic.svg
+      drug-use-none-symbolic.svg
+      drug-use-symbolic.svg
+      emblem-readonly-symbolic.svg
+      emblem-unwriteable-symbolic.svg
+      gambling-none-symbolic.svg
+      gambling-symbolic.svg
+      gay-content-none-symbolic.svg
+      gay-content-symbolic.svg
+      social-info-symbolic.svg
+      software-license-symbolic.svg
+    - Modify emblem-symbolic-link-symbolic.svg
+  * Rebase icons with yaru (#102)
+  * Update symlinks for scalable status icons (#103)
+  * Update rendered icons (#104)
+    - Update all scalable icons
+  * Fix/xsi symlinks (#106)
+    Define XSI symbolic aliases for Sucharu
+    - Map navigation, places and status icons to their
+      existing SVGs.
+    - Resolve home and new-folder targets across
+      category directories.
+    - Ship missing XSI links in the Debian icon package
+    - Track the 35 relative symlinks produced by the
+      icon generator.
+    - Include them in the tree Meson scans before
+      the dry-run tests.
+  * Import Sucharu cursor artwork and aliases (#107)
+    - Include default and dark SVGs, hotspot
+      specifications, aliases and the cursor license.
+  * Build and test Sucharu cursor themes with Meson (#108)
+    - Render configurable Xcursor sizes using the
+      shared accent palette and install each theme
+      under its existing name.
+  * Document cursor builds and installation (#109)
+    - Describe the Meson dependencies, cursor sizes
+      and shared theme names.
+    - Keep Debian installation instructions limited
+      to the icon package.
+  * Match cursor names to Sucharu icon themes (#110)
+    - Use Sucharu for the default and lowercase
+      suffixes for variants.
+    - Keep the dark artwork and check the installed
+      theme names in tests.
+  * Disable cursor builds in the icon theme project (#111)
+    - Keep cursor themes in the standalone package
+      while icon work continues.
+    - Align the Debian build dependency with the
+      Meson 1.3.0 minimum.
+
+ -- Himadri Sekhar Basu <hsb10@iitbbs.ac.in>  Sat, 26 Dec 2026 17:14:33 +0530
+
 sucharu-theme-icon (0.1.5) noble; urgency=medium
 
   * Update meson and test scripts (#86)
