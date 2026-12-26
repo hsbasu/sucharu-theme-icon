@@ -1,7 +1,9 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <g transform="translate(-472 -240)" fill="#bebebe">
-  <path d="m480 240a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8zm0 1a7 7 0 0 1 7 7 7 7 0 0 1-7 7 7 7 0 0 1-7-7 7 7 0 0 1 7-7z"/>
-  <path d="m480 248v8l5.5-2.5z" opacity="0.5"/>
-  <path d="m480 248 5.5 5.5 2-5.5z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#808080" stroke="#808080" stroke-width=".5" stroke-linejoin="round">
+ <g transform="translate(.25 .25) scale(.96875)">
+  <g transform="translate(-472 -240)">
+   <path d="m480 240a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8zm0 1a7 7 0 0 1 7 7 7 7 0 0 1-7 7 7 7 0 0 1-7-7 7 7 0 0 1 7-7z"/>
+   <path d="m480 248v8l5.5-2.5z" opacity=".5"/>
+   <path d="m480 248 5.5 5.5 2-5.5z"/>
+  </g>
  </g>
 </svg>
