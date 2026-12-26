@@ -1,14 +1,16 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Check each image chunk in the generated Xcursor files."""
 from pathlib import Path
+import re
 from struct import unpack_from
 import sys
 
 config = Path(__file__).parent / 'src/config'
 theme = Path(sys.argv[1])
 sizes = list(map(int, sys.argv[2].split(',')))
+assert re.fullmatch(r'Sucharu(?:-[a-z]+)?', theme.name), theme
 cursors = theme / 'cursors'
-assert f'Name={theme.name}\n' in (theme / 'cursor.theme').read_text()
+assert f'Name={theme.name}\nInherits={theme.name}\n' in (theme / 'cursor.theme').read_text()
 assert (cursors / 'thumbnail.png').read_bytes().startswith(b'\x89PNG')
 for line in (config / 'cursor-aliases').read_text().splitlines():
     alias, target = line.split()

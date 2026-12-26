@@ -5,8 +5,7 @@ inputs = run_command('find', meson.current_source_dir() / 'src/config',
   meson.current_source_dir() / 'src/svg/dark',
   '-type', 'f', check: true).stdout().strip().split('\n')
 
-# Retain the case-sensitive cursor names used by existing desktop settings.
-variants = {'Light': '#fefefe', 'Dark': '#1a1a1a', 'Yellow': '#ffff00'}
+variants = {'light': '#fefefe', 'dark': '#1a1a1a', 'yellow': '#ffff00'}
 foreach accent : ['default'] + enabled_accent_colors
   palette = configure_file(
     input: accent_colors_definitions_scss,
@@ -19,12 +18,11 @@ foreach accent : ['default'] + enabled_accent_colors
   info = run_command(sassc, '-I', meson.project_source_root() / 'common',
                      palette, check: true).stderr()
   color = info.split(' Accent color is ')[1].strip().split('\n')[0]
-  name = accent == 'default' ? 'Green' : accent.substring(0, 1).to_upper() + accent.substring(1)
-  variants += {name: color}
+  variants += {accent: color}
 endforeach
 
 foreach name, color : variants
-  theme = 'Sucharu-' + name
+  theme = name == 'default' ? 'Sucharu' : 'Sucharu-' + name
   target = custom_target(theme,
     output: theme,
     depend_files: inputs + renderer,

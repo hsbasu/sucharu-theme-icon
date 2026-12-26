@@ -31,7 +31,7 @@ def render(svg, size, output):
 
 
 def build(theme, color, sizes, generator):
-    art = SRC / 'svg' / ('dark' if theme.name == 'Sucharu-Dark' else 'default')
+    art = SRC / 'svg' / ('dark' if theme.name == 'Sucharu-dark' else 'default')
     with TemporaryDirectory(dir=theme.parent) as tmp:
         work = Path(tmp).resolve()
         result = work / theme.name
@@ -77,7 +77,7 @@ def build(theme, color, sizes, generator):
 
 if __name__ == '__main__':
     output, color, sizes, generator = sys.argv[1:]
-    if not re.fullmatch(r'Sucharu-[A-Z][a-z]+', Path(output).name):
+    if not re.fullmatch(r'Sucharu(?:-[a-z]+)?', Path(output).name):
         raise ValueError('Invalid theme directory')
     sizes = list(map(int, sizes.split(',')))
     if sorted(set(sizes)) != sizes or not 1 <= sizes[0] <= sizes[-1] <= 512:
