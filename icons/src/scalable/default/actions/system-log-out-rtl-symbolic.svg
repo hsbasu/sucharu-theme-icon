@@ -1,6 +1,6 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <g transform="matrix(-1 0 0 1 108.08 -320)" fill="#bebebe">
-  <path d="m92 321v14h11v-5h-1v4h-9v-12h9v5h1v-6z"/>
-  <path d="m107.08 328h-8.002v-2c-0.76042 0.34766-1.5341 0.73627-2.3223 1.166-0.78078 0.43079-1.5348 0.8757-2.2598 1.334 0.725 0.44911 1.479 0.88953 2.2598 1.3203 0.78862 0.42999 1.5634 0.82276 2.3242 1.1797v-2h8z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#808080">
+ <g transform="translate(16 0) scale(-1 1)">
+  <path fill="none" stroke="#808080" stroke-width="1.5" stroke-linejoin="round" d="M10.25 5.75V1.75H1.25v12.5h9V10.25"/>
+  <path d="M3 8l4-3v2h8v2H7v2z"/>
  </g>
 </svg>
