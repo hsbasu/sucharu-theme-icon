@@ -1,0 +1,85 @@
+#!/usr/bin/python3
+# Copyright (c) 2016 Keefer Rourke and others
+# Copyright (c) 2021-2026 Himadri Sekhar Basu
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Build one Sucharu Xcursor theme from the 24px master artwork."""
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+os.environ.setdefault('RAYON_NUM_THREADS', '1')
+import cairo
+import gi
+gi.require_version('Rsvg', '2.0')
+from gi.repository import Rsvg
+
+SRC = Path(__file__).resolve().parent
+CONFIG = SRC / 'config'
+
+
+def render(svg, size, output):
+    surface = cairo.ImageSurface(cairo.FORMAT_ARGB32, size, size)
+    context = cairo.Context(surface)
+    viewport = Rsvg.Rectangle()
+    viewport.width = viewport.height = size
+    svg.render_document(context, viewport)
+    surface.write_to_png(str(output))
+
+
+def build(theme, color, sizes, generator):
+    art = SRC / 'svg' / ('dark' if theme.name == 'Sucharu-Dark' else 'default')
+    with TemporaryDirectory(dir=theme.parent) as tmp:
+        work = Path(tmp).resolve()
+        result = work / theme.name
+        cursors = result / 'cursors'
+        cursors.mkdir(parents=True)
+        for spec in sorted(CONFIG.glob('*/*.spec')):
+            x, y, *animation = map(int, spec.read_text().split())
+            frames, delay = animation or (1, 0)
+            images = []
+            for frame in range(frames):
+                suffix = f'-{frame:02}' if animation else ''
+                data = (art / f'{spec.stem}{suffix}.svg').read_text()
+                # Keep shadows, outlines and the multicolour progress wheel.
+                data = re.sub('#00ff00', color, data, flags=re.I)
+                images.append(Rsvg.Handle.new_from_data(data.encode()))
+            lines = []
+            for size in sizes:
+                for frame, svg in enumerate(images):
+                    png = f'{size}-{frame}.png'
+                    render(svg, size, work / png)
+                    lines.append(f'{size} {x*size//24} {y*size//24} {png} {delay}\n')
+            subprocess.run([generator, '-', str(cursors / spec.stem)], cwd=work,
+                           input=''.join(lines), text=True, check=True)
+            if spec.stem == 'default':
+                render(images[0], 48, cursors / 'thumbnail.png')
+
+        for line in (CONFIG / 'cursor-aliases').read_text().splitlines():
+            alias, target = line.split()
+            if not (cursors / alias).is_file():
+                (cursors / alias).symlink_to(target)
+        for path in cursors.iterdir():
+            if not path.is_file():
+                raise ValueError(f'Broken cursor alias: {path}')
+        (result / 'cursor.theme').write_text(
+            f'[Icon Theme]\nName={theme.name}\nInherits={theme.name}\n'
+            'Comment=A stylish cursor for humans\n')
+        if theme.is_symlink() or (theme.exists() and not (theme / 'cursor.theme').is_file()):
+            raise ValueError(f'Refusing to replace unrelated directory: {theme}')
+        if theme.exists():
+            shutil.rmtree(theme)
+        result.rename(theme)
+
+
+if __name__ == '__main__':
+    output, color, sizes, generator = sys.argv[1:]
+    if not re.fullmatch(r'Sucharu-[A-Z][a-z]+', Path(output).name):
+        raise ValueError('Invalid theme directory')
+    sizes = list(map(int, sizes.split(',')))
+    if sorted(set(sizes)) != sizes or not 1 <= sizes[0] <= sizes[-1] <= 512:
+        raise ValueError('Use increasing, distinct pixel sizes from 1 to 512')
+    build(Path(output).absolute(), color, sizes, generator)
