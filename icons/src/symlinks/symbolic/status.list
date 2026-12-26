@@ -7,6 +7,7 @@
 ../legacy/battery-good-charging-symbolic.svg xsi-battery-ac-symbolic.svg
 ../legacy/battery-low-symbolic.svg xsi-battery-low-symbolic.svg
 ../ui/checkbox-symbolic.svg adw-tab-counter-symbolic.svg
+airplane-mode-symbolic.svg xsi-airplane-symbolic.svg
 battery-action-symbolic.svg xsi-battery-action-symbolic.svg
 battery-caution-symbolic.svg xsi-battery-caution-symbolic.svg
 battery-level-0-charging-symbolic.svg battery-level-0-plugged-in-symbolic.svg
@@ -44,7 +45,9 @@ battery-level-100-charged-symbolic.svg xsi-battery-level-100-charged-symbolic.sv
 battery-level-100-symbolic.svg xsi-battery-level-100-symbolic.svg
 battery-missing-symbolic.svg xsi-battery-missing-symbolic.svg
 dialog-information-symbolic.svg info-symbolic.svg
+display-brightness-symbolic.svg xsi-display-brightness-symbolic.svg
 hdy-tab-icon-missing-symbolic.svg adw-tab-icon-missing-symbolic.svg
+keyboard-brightness-symbolic.svg xsi-keyboard-brightness-symbolic.svg
 mail-replied-rtl-symbolic.svg mail-replied-symbolic-rtl.svg
 microphone-sensitivity-high-symbolic.svg audio-input-microphone-high-symbolic.svg
 microphone-sensitivity-low-symbolic.svg audio-input-microphone-low-symbolic.svg
