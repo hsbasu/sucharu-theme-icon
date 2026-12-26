@@ -65,14 +65,17 @@ Coming soon or create a Pull Request.
 debhelper-compat (= 13)
 dh-migrations
 libglib2.0-dev
-meson (>= 0.60)
+meson (>= 1.3.0)
 sassc
 python3
+python3-gi-cairo
+gir1.2-rsvg-2.0
+x11-apps
 ```
 ### Debian/Ubuntu based distro
 ```
 sudo apt install debhelper libglib2.0-dev \
-meson sassc python3
+meson sassc python3 python3-gi-cairo gir1.2-rsvg-2.0 x11-apps dh-migrations
 ```
 ### Other Linux-based distro
 Remove `apt install` and the `debhelper` package in the command given in [Debian/Ubuntu based distros](#debianubuntu-based-distro) and use the command for the package manager of the target system(eg. `yum install`, `dnf install`, `pacman -S` etc.)
@@ -112,10 +115,10 @@ cd sucharu-theme-icon-master
 		```
 		dpkg-buildpackage --no-sign
 		```
-		This will create `sucharu-theme-icon*.deb` packages at `../path/to/repo`.
+		This creates the `sucharu-theme-icon` package in the parent directory.
 	2. Install the debian packages using
 		```
-		sudo dpkg -i *.deb
+		sudo dpkg -i ../sucharu-theme-icon_*_all.deb
 		sudo apt install -f
 		```
 	After it is installed, set the themes from your distro's theme manager or use the [**Theme Manager**](https://hsbasu.github.io/theme-manager) to change themes automatically at certain interval.
@@ -123,6 +126,30 @@ cd sucharu-theme-icon-master
 ### Other Linux-based systems
 1. Install the [dependencies](#other-linux-based-distro).
 2. From instructions for [Debian/Ubuntu based systems](#debianubuntu-based-systems), follow **Option 1**.
+
+### Cursor themes
+
+The default build includes both components. Use `-Dcursors=false` for icons alone.
+For an isolated cursor build and staged installation, run
+
+```sh
+meson setup cursor-build -Dicons=false -Dgtk=false
+meson compile -C cursor-build
+meson test -C cursor-build --print-errorlogs
+meson install -C cursor-build --destdir "$PWD/stage"
+```
+
+The default green cursor theme uses `Sucharu`. Accent themes share the icon
+theme names, including `Sucharu-aqua` and `Sucharu-blue`. Their colours come
+from `common/accent-colors.scss.in`. The other themes are `Sucharu-light`,
+`Sucharu-dark` and `Sucharu-yellow`.
+Use `-Daccent-colors=blue,teal` to limit accents or `-Dcursor-sizes=24,48,96`
+to select pixel sizes. The default, light, dark and yellow themes remain available.
+
+Edit `cursors/src/svg/default` for the common shapes. The renderer replaces
+`#00ff00` with the accent. Dark uses separate artwork with light outlines.
+Hotspots use a 24-pixel grid. Animated specs also specify frame count and
+delay in milliseconds. Keep aliases in `cursors/src/config/cursor-aliases`.
 
 ### For Developers
 1. Scalable icons:
