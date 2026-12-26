@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Himadri Sekhar Basu <hsb10@iitbbs.ac.in>
 Build-Depends: debhelper-compat (= 13),
                dh-migrations,
-Build-Depends-Indep: meson (>= 0.60),
+Build-Depends-Indep: meson (>= 1.3.0),
                      sassc,
                      python3
 Standards-Version: 4.6.0

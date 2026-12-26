@@ -15,7 +15,7 @@ subdir('common')
 components = [
   'gtk',
   'icons',
-  'cursors'
+  # 'cursors'
 ]
 
 enabled_accent_colors = get_option('accent-colors')
