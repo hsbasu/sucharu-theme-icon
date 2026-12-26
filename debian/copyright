@@ -9,12 +9,20 @@ Copyright: 2017-2018, Canonical
            2009, Intel Corporation
            2015, Руслан Ижбулатов <lrn1986@gmail.com>
 		   2012-2014, Clement Lefebvre <root@linuxmint.com>
-		   2021-2024, Himadri Sekhar Basu <hsb10@iitbbs.ac.in>
+		   2021-2025, Himadri Sekhar Basu <hsb10@iitbbs.ac.in>
 License: GPL-3.0+
+
+Files: cursors/src/svg/* cursors/src/config/* cursors/COPYING
+Copyright: 2016 Keefer Rourke <keefer.rourke@gmail.com>
+           2021-2025 Himadri Sekhar Basu <hsb10@iitbbs.ac.in>
+License: LGPL-3+
+ Based on KDE Breeze and Capitaine cursors. See cursors/COPYING for
+ the artwork clarification. On Debian systems the complete license
+ can be found in /usr/share/common-licenses/LGPL-3.
 
 Files: icons/*
 Copyright: 2018, Sam Hewitt <sam@snwh.org>
-		   2022-2024, Himadri Sekhar Basu <hsb10@iitbbs.ac.in>
+		   2022-2025, Himadri Sekhar Basu <hsb10@iitbbs.ac.in>
 License: CC-BY-SA
 
 Files: icons/src/fullcolor/render-bitmaps.py icons/src/scalable/extract-symbolic-icons.rb

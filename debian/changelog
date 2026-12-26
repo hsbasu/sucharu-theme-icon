@@ -1,3 +1,11 @@
+sucharu-theme-icon (1.1.7) UNRELEASED; urgency=medium
+
+  * Build sucharu-theme-cursor from the icon source package.
+  * Share accent colours and retain existing Xcursor theme names.
+  * Advance the source version past standalone cursor 1.1.6mamolinux2.
+
+ -- Himadri Sekhar Basu <hsb10@iitbbs.ac.in>  Sat, 26 Dec 2026 10:40:00 +0530
+
 sucharu-theme-icon (0.1.5) noble; urgency=medium
 
   * Update meson and test scripts (#86)
