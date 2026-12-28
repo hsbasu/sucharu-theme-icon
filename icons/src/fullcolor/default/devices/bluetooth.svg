@@ -111,11 +111,11 @@
        gradientTransform="matrix(-3.4903633,-223.91966,223.91966,-3.4903633,152,267.99999)"
        gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#026e8b"
+         stop-color="#1751bf"
          offset="0"
          id="stop2" />
       <stop
-         stop-color="#1dc2f3"
+         stop-color="#1999ed"
          offset="1"
          id="stop4" />
     </linearGradient>

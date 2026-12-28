@@ -489,12 +489,12 @@
          style="display:inline;overflow:visible;visibility:visible;fill:#cdcdcd;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;marker:none;enable-background:accumulate" />
       <rect
          style="display:inline;overflow:visible;visibility:visible;fill:#cdcdcd;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;marker:none;enable-background:accumulate"
-         id="rect3951"
+         id="rect256x256"
          width="256"
          height="256"
          x="24"
          y="28"
-         inkscape:label="48x48" />
+         inkscape:label="256x256" />
     </g>
     <g
        inkscape:groupmode="layer"
@@ -650,7 +650,7 @@
       <g
          id="g1965">
         <path
-           style="fill:#888888;fill-opacity:1;stroke:none"
+           style="fill:#bfc7d2;fill-opacity:1;stroke:none"
            id="rect10493"
            d="m 361.84667,66.02707 0.84911,-0.989044 c 0.27482,-0.320109 0.73307,-0.358399 1.04095,-0.0745 l 0.57446,0.529715 c 0.30788,0.283903 0.34535,0.779308 0.0705,1.099419 l -0.84911,0.989044 c -0.27482,0.320109 -0.73307,0.3584 -1.04096,0.0745 l -0.57445,-0.529715 c -0.30788,-0.283903 -0.34535,-0.77931 -0.0705,-1.099419 z"
            inkscape:connector-curvature="0" />
@@ -665,7 +665,7 @@
            d="m 341.31594,92.061144 c -0.13542,0.163819 -0.11944,0.412852 0.0357,0.555879 0.15511,0.143026 0.3909,0.126152 0.52632,-0.03767 l 0.49065,-0.593546 -0.56198,-0.518211 z"
            inkscape:connector-curvature="0" />
         <path
-           style="display:inline;fill:#5d5d5d;fill-opacity:1;stroke:none;enable-background:new"
+           style="display:inline;fill:#e2e6ed;fill-opacity:1;stroke:none;enable-background:new"
            id="path10502"
            d="m 342.73407,87.894326 3.12293,2.822848 0.71151,-0.650674 7.73287,-8.602391 0.57757,-1.450753 -3.52785,-3.253089 -1.28314,0.800136 -7.02731,9.253008 z"
            inkscape:connector-curvature="0" />
@@ -690,6 +690,13 @@
        inkscape:groupmode="layer"
        id="layer6"
        inkscape:label="Pictogram"
-       style="display:inline" />
+       style="display:inline">
+      <path id="stylus16" transform="translate(320,236)"
+         d="M6 11l.65-2.4L13 2.25Q14 1.25 15 2.25T15 4.25L8.5 10.5Z"
+         fill="#e2e6ed" stroke="#383f49" stroke-width=".75" />
+      <use xlink:href="#g1965" transform="translate(320 188) scale(.5) translate(-320 -60)" />
+      <use xlink:href="#g1965" transform="translate(320 132) scale(.66666667) translate(-320 -60)" />
+      <use xlink:href="#g1965" transform="translate(24 28) scale(5.33333333) translate(-320 -60)" />
+    </g>
   </g>
 </svg>

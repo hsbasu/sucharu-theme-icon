@@ -112,11 +112,11 @@
        gradientTransform="matrix(0,-223.11072,223.11072,0,152,263.46848)"
        gradientUnits="userSpaceOnUse">
       <stop
-         style="stop-color:#7e7e7e"
+         style="stop-color:#565d66"
          offset="0"
          id="stop310" />
       <stop
-         style="stop-color:#969696"
+         style="stop-color:#777d85"
          offset="1"
          id="stop312" />
     </linearGradient>
@@ -369,13 +369,13 @@
          id="path304" />
       <path
          d="m 184.7264,127.1936 c 0,-18.06 -14.6664,-32.7264 -32.7264,-32.7264 -18.06,0 -32.7264,14.6664 -32.7264,32.7264 0,18.06 14.6664,32.7264 32.7264,32.7264 18.06,0 32.7264,-14.6664 32.7264,-32.7264 z"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:5.6;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:5.6;stroke-linejoin:round;stroke-miterlimit:2"
          id="path306" />
       <circle
          cx="152"
          cy="230.36798"
          r="19.510399"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:5.6;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:5.6;stroke-linejoin:round;stroke-miterlimit:2"
          id="circle308" />
       <path
          d="M 358.7844,78.0844 C 358.7844,69.92515 352.15925,63.3 344,63.3 c -8.15925,0 -14.7844,6.62515 -14.7844,14.7844 0,8.1604 6.62515,14.7844 14.7844,14.7844 8.15925,0 14.7844,-6.624 14.7844,-14.7844 z"
@@ -383,13 +383,13 @@
          id="path202" />
       <path
          d="m 350.7206,78.0844 c 0,-3.70875 -3.01185,-6.7206 -6.7206,-6.7206 -3.70875,0 -6.7206,3.01185 -6.7206,6.7206 0,3.70875 3.01185,6.7206 6.7206,6.7206 3.70875,0 6.7206,-3.01185 6.7206,-6.7206 z"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:1.15;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:1.15;stroke-linejoin:round;stroke-miterlimit:2"
          id="path204" />
       <circle
          cx="344"
          cy="99.271996"
          r="4.0065999"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:1.15;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:1.15;stroke-linejoin:round;stroke-miterlimit:2"
          id="circle206" />
       <path
          d="m 345.642,144.142 c 0,-5.32125 -4.32075,-9.642 -9.642,-9.642 -5.32125,0 -9.642,4.32075 -9.642,9.642 0,5.322 4.32075,9.642 9.642,9.642 5.32125,0 9.642,-4.32 9.642,-9.642 z"
@@ -397,13 +397,13 @@
          id="path216" />
       <path
          d="m 340.383,144.142 c 0,-2.41875 -1.96425,-4.383 -4.383,-4.383 -2.41875,0 -4.383,1.96425 -4.383,4.383 0,2.41875 1.96425,4.383 4.383,4.383 2.41875,0 4.383,-1.96425 4.383,-4.383 z"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:0.75;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:0.75;stroke-linejoin:round;stroke-miterlimit:2"
          id="path218" />
       <circle
          cx="336"
          cy="157.95999"
          r="2.6129999"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:0.75;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:0.75;stroke-linejoin:round;stroke-miterlimit:2"
          id="circle220" />
       <path
          d="m 339.3922,197.0422 c 0,-4.07963 -3.31257,-7.3922 -7.3922,-7.3922 -4.07962,0 -7.3922,3.31257 -7.3922,7.3922 0,4.0802 3.31258,7.3922 7.3922,7.3922 4.07963,0 7.3922,-3.312 7.3922,-7.3922 z"
@@ -411,13 +411,13 @@
          id="path230" />
       <path
          d="m 335.3603,197.0422 c 0,-1.85438 -1.50592,-3.3603 -3.3603,-3.3603 -1.85437,0 -3.3603,1.50592 -3.3603,3.3603 0,1.85437 1.50593,3.3603 3.3603,3.3603 1.85438,0 3.3603,-1.50593 3.3603,-3.3603 z"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:0.575;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:0.575;stroke-linejoin:round;stroke-miterlimit:2"
          id="path232" />
       <circle
          cx="332"
          cy="207.636"
          r="2.0033"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:0.575;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:0.575;stroke-linejoin:round;stroke-miterlimit:2"
          id="circle234" />
       <path
          d="m 332.821,242.071 c 0,-2.66063 -2.16037,-4.821 -4.821,-4.821 -2.66062,0 -4.821,2.16037 -4.821,4.821 0,2.661 2.16038,4.821 4.821,4.821 2.66063,0 4.821,-2.16 4.821,-4.821 z"
@@ -425,13 +425,13 @@
          id="path244" />
       <path
          d="m 330.1915,242.071 c 0,-1.20938 -0.98212,-2.1915 -2.1915,-2.1915 -1.20937,0 -2.1915,0.98212 -2.1915,2.1915 0,1.20937 0.98213,2.1915 2.1915,2.1915 1.20938,0 2.1915,-0.98213 2.1915,-2.1915 z"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:0.375;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:0.375;stroke-linejoin:round;stroke-miterlimit:2"
          id="path246" />
       <circle
          cx="328"
          cy="248.98"
          r="1.3065"
-         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#00a0ff;fill-rule:evenodd;stroke-width:0.375;stroke-linejoin:round;stroke-miterlimit:2"
+         style="display:inline;enable-background:new;clip-rule:evenodd;fill:#36b8ff;fill-rule:evenodd;stroke-width:0.375;stroke-linejoin:round;stroke-miterlimit:2"
          id="circle248" />
     </g>
   </g>

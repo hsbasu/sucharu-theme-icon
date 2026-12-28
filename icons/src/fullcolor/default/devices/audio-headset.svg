@@ -105,11 +105,11 @@
        id="a">
       <stop
          offset="0"
-         stop-color="#1365f4"
+         stop-color="#1751bf"
          id="stop22" />
       <stop
          offset="1"
-         stop-color="#05b2fc"
+         stop-color="#1999ed"
          id="stop24" />
     </linearGradient>
     <linearGradient
@@ -400,7 +400,7 @@
        inkscape:label="Pictogram"
        style="display:inline">
       <path
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffff00;stroke-width:2.84302;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:2.84302;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
          d="m 75.237734,170.25269 h 51.174376 l 9.95057,-39.80228 14.21511,78.18307 12.79358,-55.43891 7.21941,33.07956 4.15268,-16.02144 h 54.01739"
          id="path925"
          inkscape:connector-curvature="0"
@@ -411,7 +411,7 @@
          id="path50"
          style="display:inline;stroke-width:5;enable-background:new" />
       <path
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffff00;stroke-width:0.583834;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.583834;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
          d="m 328.23635,86.926936 h 10.50902 l 2.04342,-8.173682 2.91917,16.055452 2.62726,-11.384777 1.48256,6.793124 0.85278,-3.290117 h 11.09285"
          id="path572"
          inkscape:connector-curvature="0"
@@ -422,7 +422,7 @@
          id="path574"
          style="display:inline;stroke-width:1.02679;enable-background:new" />
       <path
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffff00;stroke-width:0.380761;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.380761;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
          d="m 325.71942,149.90888 h 6.85371 l 1.33266,-5.33067 1.90381,10.47096 1.71343,-7.42485 0.96689,4.43029 0.55616,-2.14573 h 7.23447"
          id="path582"
          inkscape:connector-curvature="0"
@@ -433,7 +433,7 @@
          id="path584"
          style="display:inline;stroke-width:0.669646;enable-background:new" />
       <path
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffff00;stroke-width:0.291917;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.291917;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
          d="m 324.11821,201.46345 h 5.25451 l 1.0217,-4.08685 1.45959,8.02774 1.31363,-5.69239 0.74128,3.39656 0.42639,-1.64506 h 5.54643"
          id="path592"
          inkscape:connector-curvature="0"
@@ -444,7 +444,7 @@
          id="path594"
          style="display:inline;stroke-width:0.513395;enable-background:new" />
       <path
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffff00;stroke-width:0.190381;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.190381;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
          d="m 322.85968,244.95444 h 3.42686 l 0.66632,-2.66534 0.95191,5.23548 0.85671,-3.71242 0.48345,2.21514 0.27808,-1.07286 h 3.61724"
          id="path602"
          inkscape:connector-curvature="0"

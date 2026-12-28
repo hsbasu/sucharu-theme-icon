@@ -102,11 +102,11 @@
        gradientTransform="matrix(4.2678001,0,0,4.2678001,15.430399,19.430385)">
       <stop
          offset="0"
-         stop-color="#1365f4"
+         stop-color="#1751bf"
          id="stop22" />
       <stop
          offset="1"
-         stop-color="#05b2fc"
+         stop-color="#1999ed"
          id="stop24" />
     </linearGradient>
     <linearGradient
