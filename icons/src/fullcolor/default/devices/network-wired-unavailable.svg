@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Artwork shared with scalable/hicolor/network-wired-unavailable.svg -->
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" id="device-art">
+      <path d="m20 56-4-4h-8c-2.216 0-4-1.784-4-4v-36c0-2.216 1.784-4 4-4h48c2.216 0 4 1.784 4 4v36c0 2.216-1.784 4-4 4h-8l-4 4h-24z" style="fill:url(#_Linear1)"/>
+      <path d="m22.367 51.266-4.816-4.817h-9.633v-33.715h48.164v33.715h-9.633l-4.816 4.817h-19.266z" style="fill-opacity:.6;fill-rule:nonzero"/>
+      <path d="m19.412 17.77h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.036v-5.036h5.036v5.036zm7.552 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036z" style="fill:rgb(248,196,78)"/>
+      <defs>
+        <linearGradient id="_Linear1" x2="1" gradientTransform="matrix(2.66554e-15,-37.3128,43.5315,2.28475e-15,1194.07,50.2206)" gradientUnits="userSpaceOnUse">
+          <stop style="stop-color:rgb(0,103,131)" offset="0"/>
+          <stop style="stop-color:rgb(19,190,227)" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g transform="scale(1.33333333)">
+        <circle cx="36" cy="36" r="11.8" fill="#fff"/>
+        <circle cx="36" cy="36" r="10.3" fill="#555f75"/>
+        <path d="M31 36H41" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">devices</text>
+    <text inkscape:label="icon-name" x="100">network-wired-unavailable</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#device-art" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#device-art" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#device-art" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#device-art" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#device-art" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

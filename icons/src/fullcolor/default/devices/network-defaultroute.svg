@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Artwork shared with scalable/hicolor/network-defaultroute.svg -->
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/" style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" id="device-art">
+      <circle cx="64" cy="64" r="55.672" style="fill:url(#_Linear1)"/>
+      <path id="Forward--small-" d="m52.852 91.199-0.224-0.47v0.47h-14.739v6.843l-11.79-11.58 11.79-11.58v6.842h10.621l10.912-17.975-11.012-18.244h-10.521v6.842l-11.79-11.58 11.79-11.58v6.843h14.739v0.057l11.792 19.427 11.569-19.058v-0.426h14.739v-6.843l11.79 11.58-11.79 11.58v-6.842h-10.297l-11.012 18.244 10.912 17.975h10.397v-6.842l11.79 11.58-11.79 11.58v-6.843h-14.739l-11.569-19.168-11.568 19.168z" style="fill-rule:nonzero;fill:rgb(4,46,57)" serif:id="Forward (small)"/>
+      <defs>
+        <linearGradient id="_Linear1" x2="1" gradientTransform="matrix(5.29985e-15,-86.5532,86.5532,5.29985e-15,2374.54,106.266)" gradientUnits="userSpaceOnUse">
+          <stop style="stop-color:rgb(0,103,131)" offset="0"/>
+          <stop style="stop-color:rgb(19,190,227)" offset="1"/>
+        </linearGradient>
+      </defs>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">devices</text>
+    <text inkscape:label="icon-name" x="100">network-defaultroute</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#device-art" transform="translate(320 236) scale(0.125)"/>
+    <use xlink:href="#device-art" transform="translate(320 188) scale(0.1875)"/>
+    <use xlink:href="#device-art" transform="translate(320 132) scale(0.25)"/>
+    <use xlink:href="#device-art" transform="translate(320 60) scale(0.375)"/>
+    <use xlink:href="#device-art" transform="translate(24 28) scale(2)"/>
+  </g>
+</svg>

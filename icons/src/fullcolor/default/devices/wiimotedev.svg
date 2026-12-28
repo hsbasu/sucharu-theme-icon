@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <!-- src-orig/fullcolor/default/devices/wiimotedev.svg -->
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" id="device-art">
+      <path d="m31 44c1.104 0 2-0.896 2-2v-36c0-1.104-0.896-2-2-2h-14c-1.104 0-2 0.896-2 2v36c0 1.104 0.896 2 2 2h14z" style="fill:url(#_Linear1)"/>
+      <path d="m29 12c0-0.554-0.446-1-1-1h-2v-2c0-0.554-0.446-1-1-1h-2c-0.554 0-1 0.446-1 1v2h-2c-0.554 0-1 0.446-1 1v2c0 0.554 0.446 1 1 1h2v2c0 0.554 0.446 1 1 1h2c0.554 0 1-0.446 1-1v-2h2c0.554 0 1-0.446 1-1v-2z" style="fill-rule:nonzero;fill:#1751bf"/>
+      <path d="m29 38c0 1.104-0.896 2-2 2s-2-0.896-2-2 0.896-2 2-2 2 0.896 2 2zm-6 0c0 1.104-0.896 2-2 2s-2-0.896-2-2 0.896-2 2-2 2 0.896 2 2zm6-6c0 1.104-0.896 2-2 2s-2-0.896-2-2 0.896-2 2-2 2 0.896 2 2zm-6 0c0 1.104-0.896 2-2 2s-2-0.896-2-2 0.896-2 2-2 2 0.896 2 2z" style="fill:#4f4f4f"/>
+      <defs>
+        <linearGradient id="_Linear1" x2="1" gradientTransform="matrix(-1.53143e-14,40,-18,-6.89142e-15,24,4)" gradientUnits="userSpaceOnUse">
+          <stop style="stop-color:#e4e4e4" offset="0"/>
+          <stop style="stop-color:#929faf" offset="1"/>
+        </linearGradient>
+      </defs>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">devices</text>
+    <text inkscape:label="icon-name" x="100">wiimotedev</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#device-art" transform="translate(320 236) scale(0.333333333333)"/>
+    <use xlink:href="#device-art" transform="translate(320 188) scale(0.5)"/>
+    <use xlink:href="#device-art" transform="translate(320 132) scale(0.666666666667)"/>
+    <use xlink:href="#device-art" transform="translate(320 60) scale(1)"/>
+    <use xlink:href="#device-art" transform="translate(24 28) scale(5.33333333333)"/>
+  </g>
+</svg>

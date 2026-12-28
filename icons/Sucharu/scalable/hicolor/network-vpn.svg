@@ -1,8 +1,18 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <path d="m21.798 32.81h4.405v8.8099h-4.405z" fill="#828282" stroke-width="1.1012"/>
- <path transform="matrix(1.1012 0 0 1.1012 -2.4298 -2.4298)" d="m24 4c-4.937 0-9 4.063-9 9v12h18v-12c0-4.937-4.063-9-9-9zm0 4c2.809 0 5 2.191 5 5v8h-10v-8c0-2.809 2.191-5 5-5z" fill="#e4e4e4" fill-rule="nonzero"/>
- <path transform="matrix(0 -1.1012 -1.1012 0 -2.4298 -2.4298)" d="m-16-34.547c0-.802-.651-1.453-1.453-1.453h-13.094c-.802 0-1.453.651-1.453 1.453v21.094c0 .802.651 1.453 1.453 1.453h13.094c.802 0 1.453-.651 1.453-1.453z" fill="#e38600"/>
- <path d="m10.785 18.494h26.43v11.012h-26.43z" fill="#fff" fill-opacity=".3" stroke-width="1.1012"/>
- <path transform="matrix(0 1.1012 -1.1012 0 -2.4298 -2.4298)" d="m42-42.184c0-1.002-.814-1.816-1.816-1.816h-.368c-1.002 0-1.816.814-1.816 1.816v36.368c0 1.002.814 1.816 1.816 1.816h.368c1.002 0 1.816-.814 1.816-1.816z" fill="#828282"/>
- <path d="m16.291 37.215h15.417v8.8099h-15.417z" fill="#afafb1" stroke-width="1.1012"/>
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <path d="m20 56-4-4h-8c-2.216 0-4-1.784-4-4v-36c0-2.216 1.784-4 4-4h48c2.216 0 4 1.784 4 4v36c0 2.216-1.784 4-4 4h-8l-4 4h-24z" fill="url(#a)"/>
+ <path d="m22.367 51.266-4.816-4.817h-9.633v-33.715h48.164v33.715h-9.633l-4.816 4.817h-19.266z" fill-opacity=".6" fill-rule="nonzero"/>
+ <path d="m19.412 17.77h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.036v-5.036h5.036v5.036zm7.552 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036z" fill="#f8c44e"/>
+ <defs>
+  <linearGradient id="a" x2="1" gradientTransform="matrix(2.6655e-15 -37.313 43.532 2.2848e-15 1194.1 50.221)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#006783" offset="0"/>
+   <stop stop-color="#13bee3" offset="1"/>
+  </linearGradient>
+ </defs>
+ <g transform="scale(1.3333)">
+  <circle cx="36" cy="36" r="11.8" fill="#fff"/>
+  <circle cx="36" cy="36" r="10.3" fill="#1764bd"/>
+  <path d="m31.5 34v-3a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.1"/>
+  <rect x="29.5" y="33" width="13" height="9.7" rx="2" fill="#fff"/>
+  <circle cx="36" cy="37.7" r="1.55" fill="#1764bd"/>
+ </g>
 </svg>

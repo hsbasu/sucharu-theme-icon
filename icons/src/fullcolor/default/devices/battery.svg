@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Sucharu/scalable/hicolor/battery.svg -->
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" id="device-art">
+      <linearGradient id="a" x2="1" gradientTransform="matrix(0 -39.638 36 0 24 45.638)" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#2f2f2f" offset="0"/>
+        <stop stop-color="#4f4f4f" offset="1"/>
+      </linearGradient>
+      <linearGradient id="b" x2="1" gradientTransform="matrix(0 -32.312 27.93 0 24 42.116)" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#00ffb3" offset="0"/>
+        <stop stop-color="#c0f957" offset="1"/>
+      </linearGradient>
+      <path d="m32.325 5.811c0-1.936-1.57-3.506-3.506-3.506h-9.638c-1.936 0-3.506 1.57-3.506 3.506v.494h16.65z" fill="#8e8e8e"/>
+      <path d="m40 12.463c0-3.567-2.896-6.463-6.463-6.463h-19.074c-3.567 0-6.463 2.896-6.463 6.463v26.711c0 3.568 2.896 6.464 6.463 6.464h19.074c3.567 0 6.463-2.896 6.463-6.464z" fill="url(#a)"/>
+      <path d="m14.467 9.804c-1.915 0-3.467 1.552-3.467 3.467v5.788h26v-5.788c0-1.915-1.552-3.467-3.467-3.467zm-3.467 11.569v9.254h26v-9.254zm0 11.568v5.788c0 1.915 1.552 3.467 3.467 3.467h19.066c1.915 0 3.467-1.552 3.467-3.467v-5.788z" fill="url(#b)" fill-rule="nonzero"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">devices</text>
+    <text inkscape:label="icon-name" x="100">battery</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#device-art" transform="translate(320 236) scale(0.333333333333)"/>
+    <use xlink:href="#device-art" transform="translate(320 188) scale(0.5)"/>
+    <use xlink:href="#device-art" transform="translate(320 132) scale(0.666666666667)"/>
+    <use xlink:href="#device-art" transform="translate(320 60) scale(1)"/>
+    <use xlink:href="#device-art" transform="translate(24 28) scale(5.33333333333)"/>
+  </g>
+</svg>
