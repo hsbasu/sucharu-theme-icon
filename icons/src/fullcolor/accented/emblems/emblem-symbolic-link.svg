@@ -366,7 +366,7 @@
          transform="matrix(0,-1,-1,0,0,0)" />
       <rect
          transform="matrix(0,-1,-1,0,0,0)"
-         style="display:inline;fill:#00ff01;fill-opacity:1;stroke:none;stroke-width:1.14285719;stroke-opacity:0.25098039;enable-background:new"
+         style="display:inline;fill:#00ff09;fill-opacity:1;stroke:none;stroke-width:1.14285719;stroke-opacity:0.25098039;enable-background:new"
          id="rect4420"
          width="8"
          height="8"
@@ -382,7 +382,7 @@
          height="42"
          width="42"
          id="rect1579"
-         style="display:inline;enable-background:new;fill:#00ff01;fill-opacity:1;stroke:none;stroke-width:2.8;stroke-opacity:0.25098"
+         style="display:inline;enable-background:new;fill:#00ff09;fill-opacity:1;stroke:none;stroke-width:2.8;stroke-opacity:0.25098"
          transform="matrix(0,-1,-1,0,0,0)" />
       <rect
          ry="15"
@@ -392,7 +392,7 @@
          height="30"
          width="30"
          id="rect1573"
-         style="display:inline;enable-background:new;fill:#00ff01;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:0.25098"
+         style="display:inline;enable-background:new;fill:#00ff09;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:0.25098"
          transform="matrix(0,-1,-1,0,0,0)" />
       <rect
          ry="11"
@@ -402,7 +402,7 @@
          height="22"
          width="22"
          id="rect1567"
-         style="display:inline;enable-background:new;fill:#00ff01;fill-opacity:1;stroke:none;stroke-width:1.46667;stroke-opacity:0.25098"
+         style="display:inline;enable-background:new;fill:#00ff09;fill-opacity:1;stroke:none;stroke-width:1.46667;stroke-opacity:0.25098"
          transform="matrix(0,-1,-1,0,0,0)" />
       <rect
          ry="7.5"
@@ -412,7 +412,7 @@
          height="15"
          width="15"
          id="rect1401"
-         style="display:inline;enable-background:new;fill:#00ff01;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:0.25098"
+         style="display:inline;enable-background:new;fill:#00ff09;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:0.25098"
          transform="matrix(0,-1,-1,0,0,0)" />
       <rect
          ry="112"
@@ -422,7 +422,7 @@
          height="224"
          width="224"
          id="rect2899"
-         style="display:inline;enable-background:new;fill:#00ff01;fill-opacity:1;stroke:none;stroke-width:14.9333;stroke-opacity:0.25098"
+         style="display:inline;enable-background:new;fill:#00ff09;fill-opacity:1;stroke:none;stroke-width:14.9333;stroke-opacity:0.25098"
          transform="matrix(0,-1,-1,0,0,0)" />
     </g>
     <g

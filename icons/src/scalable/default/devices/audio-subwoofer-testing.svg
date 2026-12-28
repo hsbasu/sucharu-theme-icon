@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg22"
+   sodipodi:docname="audio-subwoofer.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview24"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:zoom="15.854167"
+     inkscape:cx="24"
+     inkscape:cy="24.031537"
+     inkscape:window-width="1920"
+     inkscape:window-height="1020"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg22" />
+  <path
+     d="m8 6c0-1.104 0.896-2 2-2h28c1.104 0 2 0.896 2 2v36c0 1.104-0.896 2-2 2h-28c-1.104 0-2-0.896-2-2v-36z"
+     style="fill:url(#_Linear1)"
+     id="path2" />
+  <path
+     d="m36.856 18.856c0-7.095-5.761-12.856-12.856-12.856s-12.856 5.761-12.856 12.856c0 7.096 5.761 12.856 12.856 12.856s12.856-5.76 12.856-12.856z"
+     style="fill:url(#_Linear2)"
+     id="path4" />
+  <path
+     d="m29.844 18.856c0-3.225-2.619-5.844-5.844-5.844s-5.844 2.619-5.844 5.844 2.619 5.844 5.844 5.844 5.844-2.619 5.844-5.844z"
+     style="fill:#12a327;stroke:#084911;stroke-width:0.95;stroke-linejoin:round"
+     id="path6" />
+  <circle
+     cx="24"
+     cy="37.28"
+     r="3.484"
+     style="fill:#12a327;stroke:#084911;stroke-width:0.95;stroke-linejoin:round"
+     id="circle8" />
+  <defs
+     id="defs20">
+    <linearGradient
+       id="_Linear1"
+       x2="1"
+       gradientTransform="matrix(2.43957e-15,-39.8412,39.8412,2.43957e-15,24,43.8908)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         style="stop-color:#7e7e7e"
+         offset="0"
+         id="stop10" />
+      <stop
+         style="stop-color:#969696"
+         offset="1"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="_Linear2"
+       x2="1"
+       gradientTransform="matrix(0,-25.7122,-25.7122,0,24,31.7122)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         style="stop-color:#767676"
+         offset="0"
+         id="stop15" />
+      <stop
+         style="stop-color:#4c4c4c"
+         offset="1"
+         id="stop17" />
+    </linearGradient>
+  </defs>
+</svg>

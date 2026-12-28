@@ -24,6 +24,10 @@ from glob import glob
 
 # Keep this in sync with sucharu-colors-defs.scss, or the input CSS in use.
 DUMMY_COLORS = {
+    'icon-accent': '#00ff07',
+    'icon-selection': '#00ff08',
+    'icon-shade': '#00ff09',
+    'icon-outline': '#00ff0a',
     'accent-color': '#00ff03',
     'accent-color-hc': '#00ff04',
     'accent-bg-color': '#00ff01',

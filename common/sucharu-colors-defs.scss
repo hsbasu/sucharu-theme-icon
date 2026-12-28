@@ -34,6 +34,12 @@ $sucharu_colors: map-merge($sucharu_colors, (
 }
 
 * {
+    // Full-color artwork uses the original accent before GTK contrast adjustment.
+    -sucharu-icon-accent: #{$accent_bg_color};
+    -sucharu-icon-selection: #{mix($accent_bg_color, black, 83%)};
+    -sucharu-icon-shade: #{mix($accent_bg_color, black, 72%)};
+    -sucharu-icon-outline: #{mix($accent_bg_color, black, 45%)};
+
 @each $name, $color in $sucharu_colors {
     -sucharu-#{$name}: #{$color};
 

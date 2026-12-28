@@ -38,13 +38,13 @@
      id="path4" />
   <path
      d="m29.844 18.856c0-3.225-2.619-5.844-5.844-5.844s-5.844 2.619-5.844 5.844 2.619 5.844 5.844 5.844 5.844-2.619 5.844-5.844z"
-     style="fill:#6cabcd"
+     style="fill:#6cabcd;stroke:#314d5c;stroke-width:0.95;stroke-linejoin:round"
      id="path6" />
   <circle
      cx="24"
      cy="37.28"
      r="3.484"
-     style="fill:#6cabcd"
+     style="fill:#6cabcd;stroke:#314d5c;stroke-width:0.95;stroke-linejoin:round"
      id="circle8" />
   <defs
      id="defs20">
