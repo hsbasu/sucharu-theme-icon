@@ -1,3 +1,7 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m3 2c-.554 0-1 .446-1 1v10c0 .554.446 1 1 1h10c .554 0 1-.446 1-1v-10c0-.554-.446-1-1-1zm4 3h2v2h2v2h-2v2h-2v-2h-2v-2h2z" fill="#bebebe"/>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+ <g fill-opacity="0" stroke="#808080">
+  <path d="m10 10 4.6 4.6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <circle cx="6.4" cy="6.4" r="5.25" stroke-width="1.7"/>
+  <path d="M4 6.4H8.8M6.4 4V8.8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+ </g>
 </svg>
