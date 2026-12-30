@@ -1,4 +1,10 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="blue" x2="0" y2="1">
+   <stop stop-color="#47baff" offset="0"/>
+   <stop stop-color="#1b61c8" offset="1"/>
+  </linearGradient>
+ </defs>
  <linearGradient id="a" x2="1" gradientTransform="matrix(0 -107.07 107.07 0 744.61 408.87)" gradientUnits="userSpaceOnUse">
   <stop stop-color="#cbcbcb" offset="0"/>
   <stop stop-color="#e9e9e9" offset=".6"/>
@@ -33,10 +39,6 @@
   <stop stop-color="#cbcbcb" offset="0"/>
   <stop stop-color="#f3f3f3" offset="1"/>
  </linearGradient>
- <linearGradient id="l" x2="1" gradientTransform="matrix(0 -17.102 17.102 0 492.53 43.351)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#006783" offset="0"/>
-  <stop stop-color="#13bee3" offset="1"/>
- </linearGradient>
  <path transform="matrix(.75 0 0 .75 -64.179 -453.6)" d="m94.556 662.311h46.311l.3.504v.822h-46.911v-.849z" fill="#2a2a2a"/>
  <g transform="matrix(.11693 0 0 .11693 -62.449 -22.771)">
   <path d="m588.95 310.33h298.63l31.849 30.509v75.557h-360.34v-75.911z" fill="url(#a)"/>
@@ -51,8 +53,9 @@
   <path d="m897.3 369.55h22.125v14.75h-22.125c-4.085 0-7.375-3.289-7.375-7.375s3.29-7.375 7.375-7.375z" fill="#3b3b3b"/>
   <path d="m895.29 372.54h19.982v8.958h-19.982z" fill="#d5d5d5"/>
  </g>
- <g transform="matrix(.82584 0 0 .82584 7.2822 8.9542)">
-  <circle cx="36" cy="35" r="11" fill="url(#l)"/>
-  <path d="m36 30c-1.551.015-3.112.369-4.463 1.135-.538.351-1.185.804-1.672 1.26-.766.751-1.422 1.626-1.865 2.606 1.215 2.68 3.886 4.645 6.824 4.935 1.928.218 3.945-.115 5.639-1.069.538-.351 1.185-.804 1.672-1.26.766-.751 1.422-1.626 1.865-2.606-1.215-2.68-3.886-4.645-6.824-4.935-.39-.045-.783-.066-1.176-.066zm0 2c1.607-.035 3.03 1.402 3 3.001.051 1.767-1.709 3.292-3.449 2.962-1.758-.207-2.992-2.178-2.414-3.849.369-1.229 1.576-2.129 2.863-2.114zm0 2.001c-.549 0-1 .451-1 1s.451 1 1 1 1-.451 1-1c-.001-.548-.452-.999-1-.999z" fill="#fff"/>
- </g>
+ <circle cx="35" cy="35" r="12" fill="#fff"/>
+ <circle cx="35" cy="35" r="11" fill="url(#blue)"/>
+ <path d="m26 35q9-12 18 0-9 12-18 0" fill="#fff"/>
+ <circle cx="35" cy="35" r="3.6" fill="#16426a"/>
+ <circle cx="36" cy="34" r="1" fill="#fff"/>
 </svg>

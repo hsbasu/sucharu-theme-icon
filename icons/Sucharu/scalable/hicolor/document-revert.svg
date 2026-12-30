@@ -1,0 +1,28 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x2="0" y2="1">
+   <stop stop-color="#a584ff" offset="0"/>
+   <stop stop-color="#6742c1" offset="1"/>
+  </linearGradient>
+ </defs>
+ <g transform="scale(.1875) translate(-24 -28)">
+  <defs xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <linearGradient id="c" x2="1" gradientTransform="matrix(-2.291 -216.44 214.78 -2.3086 491.35 256.59)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#286cd8" offset="0"/>
+    <stop stop-color="#40a9fe" offset="1"/>
+   </linearGradient>
+   <linearGradient id="b" x2="1" gradientTransform="matrix(-2.291 -216.44 214.78 -2.3086 513.42 271.66)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#cfdaf0" offset="0"/>
+    <stop stop-color="#fdfdfe" offset="1"/>
+   </linearGradient>
+  </defs>
+  <g stroke-width="4.8271">
+   <path d="m226.62 68.422c0-13.485-10.848-24.422-24.231-24.422h-124.25c-13.382 0-24.231 10.937-24.231 24.422v160.08c0 13.485 10.848 24.422 24.231 24.422h124.25c13.382 0 24.231-10.937 24.231-24.422z" enable-background="new" fill="url(#c)" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+   <path d="m248.69 83.497c0-13.485-10.848-24.422-24.231-24.422h-124.26c-13.382 0-24.231 10.937-24.231 24.422v160.08c0 13.485 10.848 24.422 24.231 24.422h124.26c13.382 0 24.231-10.937 24.231-24.422z" enable-background="new" fill="url(#b)" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+   <path d="m231.95 244.87h-136.7v-3.8571h136.7zm0-10.99h-136.7v-3.9928h136.7zm0-11.688h-136.7v-3.8571h136.7zm0-11.925h-136.7v-3.8571h136.7zm-77.217-18.709h-58.747v-3.8571h58.747zm29.664-11.925h-88.411v-3.8571h88.411zm-29.914-8.8869h-58.05v-3.8571h58.05zm29.698-8.6495h-88.676v-3.9928h88.676zm35.502-11.693h-124.18v-3.8571h124.18zm12.526-11.92h-136.7v-3.8571h136.7zm0.48086-18.21h-136.7v-3.8571h136.7zm0-10.99h-136.7v-3.9977h136.7zm0-11.693h-136.7v-3.8571h136.7zm0-11.92h-136.7v-3.862h136.7z" fill="#b0b0b0" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+  </g>
+ </g>
+ <circle cx="35" cy="35" r="12" fill="#fff"/>
+ <circle cx="35" cy="35" r="11" fill="url(#a)"/>
+ <path d="m30 33h7c5 0 5 7 0 7h-3m-1-11-4 4 4 4" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+</svg>
