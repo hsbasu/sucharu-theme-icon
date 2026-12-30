@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <!-- Adapted from Kora actions/16/mail-inbox.svg, GPL-3.0. -->
   <defs>
-    <clipPath id="envelope">
-      <path clip-rule="evenodd" d="M0 0H16V16H0Z M9.7 3.5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0 -6.6 0Z"/>
+    <clipPath id="cut">
+      <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#envelope)">
-    <g transform="translate(.45 2) scale(.93)">
-      <rect x=".4" y="3.2" width="15.2" height="9.6" rx="1.4" fill="#fff" opacity=".2"/>
-      <path fill="#485564" stroke="#485564" stroke-width=".36" d="M1.786,2.8c-0.986,-0 -1.786,0.8 -1.786,1.786l0,6.828c0,0.986 0.8,1.786 1.786,1.786l12.428,-0c0.986,-0 1.786,-0.8 1.786,-1.786l0,-6.828c0,-0.986 -0.8,-1.786 -1.786,-1.786l-12.428,-0Zm7.574,6.36c-0.36,0.36 -0.84,0.56 -1.36,0.56c-0.52,-0 -1,-0.2 -1.36,-0.56l-5.56,-5.56l13.8,-0l-5.52,5.56Zm-4.44,-1.16l-4.12,4.12l-0,-8.24l4.12,4.12Zm0.28,0.28l1.16,1.16c0.44,0.44 1.04,0.68 1.64,0.68c0.64,-0 1.2,-0.24 1.64,-0.68l1.16,-1.16l4.12,4.12l-13.84,-0l4.12,-4.12Zm5.88,-0.28l4.12,-4.12l-0,8.28l-4.12,-4.16Z"/>
+  <g clip-path="url(#cut)">
+    <g transform="translate(0.25 0.25) scale(0.81)">
+      <path d="M1 3H15V13H1ZM1 3L8 9L15 3" fill-opacity="0" stroke="#526477" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>
-  <circle cx="13" cy="3.5" r="2.5" fill="#485564"/>
+  <g transform="translate(7.6 7.6) scale(0.52)">
+    <circle cx="8" cy="8" r="5" fill="#526477"/>
+  </g>
 </svg>

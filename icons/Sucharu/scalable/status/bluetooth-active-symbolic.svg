@@ -1,1 +1,15 @@
-../devices/bluetooth-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <mask id="silhouette" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+      <g transform="scale(1)">
+        <g xmlns="http://www.w3.org/2000/svg">
+          <rect x="2.5" y="0.4" width="11" height="15.2" rx="5.4" fill="#ffffff"/>
+          <g transform="translate(8 8) scale(0.72) translate(-8 -8)">
+            <path d="M3 4L12 11L7 15V1L12 5L3 12" fill-opacity="0" stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="16" height="16" fill="#526477" mask="url(#silhouette)"/>
+</svg>

@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#808080" stroke="#808080" stroke-width=".5" stroke-linejoin="round">
- <g transform="translate(.25 .25) scale(.96875)">
-  <g transform="matrix(0 -1 -1 0 -312 1275)">
-   <path transform="translate(1259 -328)" d="m2 2c-1.108 0-2 0.892-2 2v8c0 1.108 0.892 2 2 2h12c1.108 0 2-0.892 2-2v-8c0-1.108-0.892-2-2-2zm0 1h12c0.554 0 1 0.446 1 1v8c0 0.554-0.446 1-1 1h-12c-0.554 0-1-0.446-1-1v-8c0-0.554 0.446-1 1-1z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs/>
+  <g transform="rotate(180 8 8)">
+    <path d="M3 1H13V15H3Z" fill-opacity="0" stroke="#526477" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="8" cy="12" r="1" fill="#526477"/>
   </g>
-  <path d="m10.203 7.9834-3.8086 3.8184-0.70898-0.70703 3.1113-3.1191-3.1133-3.1777 0.71289-0.69922z"/>
- </g>
 </svg>

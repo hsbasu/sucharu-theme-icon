@@ -1,4 +1,41 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m7.0312 7v2h0.9375v-2zm-4.5026 1.9902-0.66284 0.70703 1.3257 1.4121 0.66284-0.70703zm9.9426 0-1.3239 1.4141 0.66284 0.70703 1.3257-1.4141zm-4.9713 1.0098c-3.5444 0-5.0735 3.2155-4.5978 6h9.1919c0.06147-0.32307 0.09338-0.65758 0.09338-1 0-2.7614-2.0987-5-4.6875-5zm-7.5 4.5v1h2v-1zm13 0v1h2v-1z" fill="#bebebe"/>
- <path d="m5 4.5856h2v4.4144h1v-4.4164h2c-0.348-0.76-0.736-1.534-1.166-2.322-0.43-0.781-0.876-1.533-1.334-2.258-0.45 0.725-0.89 1.477-1.32 2.258-0.41668 0.76259-0.81019 1.5376-1.18 2.324z" fill="#bebebe"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="cut">
+      <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cut)">
+    <g transform="translate(0.25 0.25) scale(0.81)">
+      <circle cx="8" cy="8" r="3.5" fill="#526477"/>
+      <g transform="rotate(0 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(45 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(90 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(135 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(180 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(225 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(270 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(315 8 8)">
+        <path d="M8 1V2.5" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(7.6 7.6) scale(0.52)">
+    <g transform="rotate(180 8 8)">
+      <path d="M8 1.5V10.5M4 6.5L8 10.5L12 6.5M2 14H14" fill-opacity="0" stroke="#526477" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
 </svg>

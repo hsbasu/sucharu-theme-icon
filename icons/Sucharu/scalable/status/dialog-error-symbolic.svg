@@ -1,3 +1,13 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path transform="matrix(.75 0 0 -.75 -.25 16.25)" d="m11 3a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8zm-0.19922 3.5a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1zm-0.10742 3h0.21289c0.35614 0 0.64453 0.28644 0.64453 0.64258v4.7148c0 0.35614-0.28839 0.64258-0.64453 0.64258h-0.21289c-0.35614 0-0.64258-0.28644-0.64258-0.64258v-4.7148c0-0.35614 0.28644-0.64258 0.64258-0.64258z" fill="#bebebe" fill-rule="evenodd"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <mask id="cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+      <rect width="16" height="16" fill="white"/>
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(8 8) scale(0.68) translate(-8 -8)">
+        <path d="M3 3L13 13M3 13L13 3" fill-opacity="0" stroke="black" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#cutout)" transform="scale(1)">
+    <path xmlns="http://www.w3.org/2000/svg" d="M5 .5H11L15.5 5V11L11 15.5H5L.5 11V5Z" fill="#526477" fill-rule="evenodd"/>
+  </g>
 </svg>

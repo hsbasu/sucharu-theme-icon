@@ -1,6 +1,7 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <g transform="matrix(.75 0 0 .75 -286.75 222.5)" fill="#bebebe">
-  <path d="m386-293c-0.9998 0-1 1-1 1v11s0 1 1 1h9v-2h-2v-3h7v-7c0-1-1-1-1-1zm1 2h11v5h-11zm0 6h5v3h-5z" opacity=".35"/>
-  <path d="m396-284v1c0 .27614.10029.53779.28125.71875l.78125.78125-.78125.78125c-.18096.18096-.28125.44261-.28125.71875v1h1c.27614 0 .53779-.10029.71875-.28125l.78125-.78125.78125.78125c.18096.18096.44261.28125.71875.28125h1v-1c0-.27614-.10029-.53779-.28125-.71875l-.78125-.78125.78125-.78125c.18096-.18096.28125-.44261.28125-.71875v-1h-1c-.27614 0-.53779.10029-.71875.28125l-.78125.78125-.78125-.78125c-.18096-.18096-.44261-.28125-.71875-.28125z"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs/>
+  <g opacity=".3" transform="scale(1)">
+    <path d="M1 2H15V14H1ZM1 10H15M8 10V14" fill-opacity="0" stroke="#526477" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M2 14L14 2" fill-opacity="0" stroke="#526477" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

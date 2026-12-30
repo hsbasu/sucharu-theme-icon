@@ -1,11 +1,19 @@
-<svg version="1.1" viewBox="0 0 16.05 16" xmlns="http://www.w3.org/2000/svg">
- <g transform="translate(-953 327)" fill="#bebebe" label="status">
-  <path d="m961-326-3.5 4h-2.6296s-0.87037 0.89308-0.87037 3.0014c0 2.1084 0.87037 2.9986 0.87037 2.9986h2.6296l3.5 4z"/>
-  <g shape-rendering="auto">
-   <path d="m966.15-326.85-4 4 0.70704 0.70704 4-4z" color="#000000" color-rendering="auto" dominant-baseline="auto" fill-rule="evenodd" image-rendering="auto" solid-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
-   <path d="m962.85-315.85-0.70704 0.70704 4 4 0.70704-0.70704z" color="#000000" color-rendering="auto" dominant-baseline="auto" fill-rule="evenodd" image-rendering="auto" solid-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
-   <path d="m964.52-322.07-0.70703 0.70703 0.35351 0.35352c0.56275 0.56274 0.87891 1.3252 0.87891 2.1211s-0.31616 1.5584-0.87891 2.1211l-0.35351 0.35352 0.70703 0.70703 0.35351-0.35352c0.75001-0.75 1.1719-1.7674 1.1719-2.8281s-0.42187-2.0781-1.1719-2.8281z" color="#000000" color-rendering="auto" dominant-baseline="auto" image-rendering="auto" solid-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
-   <path d="m966.65-324.2-0.70703 0.70703 0.35352 0.35351c1.1254 1.1254 1.7578 2.6507 1.7578 4.2422s-0.63246 3.1168-1.7578 4.2422l-0.35352 0.35351 0.70703 0.70703 0.35352-0.35351c1.3126-1.3126 2.0508-3.0929 2.0508-4.9492s-0.73816-3.6366-2.0508-4.9492z" color="#000000" color-rendering="auto" dominant-baseline="auto" image-rendering="auto" solid-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="cut">
+      <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cut)">
+    <g transform="translate(0.25 0.25) scale(0.81)">
+      <path d="M.5 5H3L7 1.5V14.5L3 11H.5Z" fill="#526477" fill-rule="evenodd"/>
+      <path d="M9 6Q11 8 9 10" fill-opacity="0" stroke="#526477" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11 4Q15 8 11 12" fill-opacity="0" stroke="#526477" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13 2Q18 8 13 14" fill-opacity="0" stroke="#526477" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
- </g>
+  <g transform="translate(7.6 7.6) scale(0.52)">
+    <path d="M8 1.8V9" fill-opacity="0" stroke="#526477" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="8" cy="13" r="1.45" fill="#526477"/>
+  </g>
 </svg>

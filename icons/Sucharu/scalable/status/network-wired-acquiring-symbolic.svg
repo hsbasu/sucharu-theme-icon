@@ -1,9 +1,33 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <g fill="#bebebe">
-  <path transform="matrix(-.013552 -5.6011e-5 -4.8996e-5 .015492 5.818 4.5072)" d="m345.44 248.29-194.29 194.28c-12.359 12.365-32.397 12.365-44.75 0-12.354-12.354-12.354-32.391 0-44.744l171.91-171.91-171.91-171.9c-12.354-12.359-12.354-32.394 0-44.748 12.354-12.359 32.391-12.359 44.75 0l194.29 194.28c6.177 6.18 9.262 14.271 9.262 22.366 0 8.099-3.091 16.196-9.267 22.373z"/>
-  <path transform="matrix(.013552 5.6011e-5 4.8996e-5 -.015492 10.182 11.493)" d="m345.44 248.29-194.29 194.28c-12.359 12.365-32.397 12.365-44.75 0-12.354-12.354-12.354-32.391 0-44.744l171.91-171.91-171.91-171.9c-12.354-12.359-12.354-32.394 0-44.748 12.354-12.359 32.391-12.359 44.75 0l194.29 194.28c6.177 6.18 9.262 14.271 9.262 22.366 0 8.099-3.091 16.196-9.267 22.373z"/>
-  <circle cx="5.0833" cy="8" r=".875"/>
-  <circle cx="8" cy="8" r=".875"/>
-  <circle cx="10.917" cy="8" r=".875"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <mask id="silhouette" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+      <g transform="scale(1)">
+        <g xmlns="http://www.w3.org/2000/svg">
+          <g transform="scale(0.25)">
+            <g xmlns="http://www.w3.org/2000/svg" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2">
+              <path d="m20 56-4-4h-8c-2.216 0-4-1.784-4-4v-36c0-2.216 1.784-4 4-4h48c2.216 0 4 1.784 4 4v36c0 2.216-1.784 4-4 4h-8l-4 4h-24z" fill="url(#a)"/>
+              <path d="m22.367 51.266-4.816-4.817h-9.633v-33.715h48.164v33.715h-9.633l-4.816 4.817h-19.266z" fill-opacity=".6" fill-rule="nonzero"/>
+              <path d="m19.412 17.77h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.036v-5.036h5.036v5.036zm7.552 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036z" fill="#ffffff"/>
+              <defs>
+                <linearGradient id="a" x2="1" gradientTransform="matrix(2.6655e-15 -37.313 43.532 2.2848e-15 1194.1 50.221)" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#949494" offset="0"/>
+                  <stop stop-color="#ffffff" offset="1"/>
+                </linearGradient>
+              </defs>
+              <g transform="scale(1.3333)">
+                <circle cx="36" cy="36" r="11.8" fill="#000000"/>
+                <circle cx="36" cy="36" r="10.3" fill="#ffffff"/>
+                <g fill="#000000">
+                  <circle cx="31" cy="36" r="1.6"/>
+                  <circle cx="36" cy="36" r="1.6"/>
+                  <circle cx="41" cy="36" r="1.6"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="16" height="16" fill="#526477" mask="url(#silhouette)"/>
 </svg>

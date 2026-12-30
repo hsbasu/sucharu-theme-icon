@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="cut">
+      <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cut)">
+    <g transform="translate(0.25 0.25) scale(0.81)">
+      <rect x="5" y="1" width="6" height="9" rx="3" fill="#526477"/>
+      <path d="M2.5 7Q2.5 12 8 12Q13.5 12 13.5 7M8 12V15" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(7.6 7.6) scale(0.52)">
+    <path d="M2 14L14 2" fill-opacity="0" stroke="#526477" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

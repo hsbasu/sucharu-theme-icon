@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g transform="translate(16 0) scale(-1 1)">
+    <g transform="scale(1)">
+      <g xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <clipPath id="cut">
+            <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
+          </clipPath>
+        </defs>
+        <g clip-path="url(#cut)">
+          <g transform="translate(0.25 0.25) scale(0.81)">
+            <rect x="0.8" y="12.0" width="2.3" height="3.0" rx="0.45" fill="#526477"/>
+            <rect x="3.8" y="9.25" width="2.3" height="5.75" rx="0.45" fill="#526477"/>
+            <rect x="6.8" y="6.5" width="2.3" height="8.5" rx="0.45" fill="#526477"/>
+            <g opacity=".3" transform="scale(1)">
+              <rect x="9.8" y="3.75" width="2.3" height="11.25" rx="0.45" fill="#526477"/>
+            </g>
+            <g opacity=".3" transform="scale(1)">
+              <rect x="12.8" y="1.0" width="2.3" height="14.0" rx="0.45" fill="#526477"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(7.6 7.6) scale(0.52)">
+          <path d="M5 7V4A3 3 0 0 1 11 4V7M2.5 7H13.5V14H2.5ZM8 10V11.5" fill-opacity="0" stroke="#526477" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

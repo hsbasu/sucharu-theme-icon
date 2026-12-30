@@ -1,3 +1,14 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path class="warning" d="m7.9531 1a1.0128 0.98893 0 0 0-0.82227 0.49219l-6.998 12.049a0.99909 0.97553 0 0 0 0.86523 1.459h14.004a0.99909 0.97553 0 0 0 0.86524-1.459l-6.9922-12.049a1.0105 0.9867 0 0 0-0.91992-0.49219h-0.0019531zm-0.95312 4h2v3l-0.5 2h-1l-0.5-2v-3zm1 6a1 1 0 0 1 0 2 1 1 0 0 1 0-2z" fill="#fdc92b" style="isolation:auto;mix-blend-mode:normal;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-transform:none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <mask id="cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+      <rect width="16" height="16" fill="white"/>
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(3.4 4.65) scale(0.58)">
+        <path d="M8 1.8V9" fill-opacity="0" stroke="black" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="8" cy="13" r="1.45" fill="black"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#cutout)" transform="scale(1)">
+    <path xmlns="http://www.w3.org/2000/svg" d="M7 1Q8 -1 9 1L15.7 13Q16.5 15 14 15H2Q-.5 15 .3 13Z" fill="#526477" fill-rule="evenodd"/>
+  </g>
 </svg>

@@ -1,1 +1,10 @@
-microphone-sensitivity-muted-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs/>
+  <g transform="translate(-1 2) scale(0.75)">
+    <rect x="5" y="1" width="6" height="9" rx="3" fill="#526477"/>
+    <path d="M2.5 7Q2.5 12 8 12Q13.5 12 13.5 7M8 12V15" fill-opacity="0" stroke="#526477" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(8 4) scale(0.5)">
+    <path d="M3 3L13 13M3 13L13 3" fill-opacity="0" stroke="#526477" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

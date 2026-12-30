@@ -1,3 +1,16 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m3.7143 2.5s-1.7143 0-1.7143 1.6919v5.0756c0 1.6919 1.7143 1.6919 1.7143 1.6919l4.2855-1.7e-5 1.7143 2.5407 1.7143-2.5407 0.85731 1.7e-5c0.94971 1.7e-5 1.7143-0.75457 1.7143-1.6919v-5.0756c0-1.6919-1.6875-1.6919-1.6875-1.6919zm3.6857 0.84593h1.4571v4.2297h-4.2857v-1.3756h2.8286z" fill="#bebebe" opacity=".35"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="cut">
+      <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cut)">
+    <g transform="translate(0.25 0.25) scale(0.81)">
+      <circle cx="8" cy="4.1" r="3.3" fill="#526477"/>
+      <path d="M1.5 14.5Q1.5 8.5 8 8.5Q14.5 8.5 14.5 14.5Z" fill="#526477" fill-rule="evenodd"/>
+    </g>
+  </g>
+  <g transform="translate(7.6 7.6) scale(0.52)">
+    <path d="M3 2H6.5V14H3ZM9.5 2H13V14H9.5Z" fill="#526477" fill-rule="evenodd"/>
+  </g>
 </svg>

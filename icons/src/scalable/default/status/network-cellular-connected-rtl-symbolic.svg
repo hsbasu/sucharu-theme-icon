@@ -1,6 +1,25 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <g transform="matrix(-1 0 0 1 1149 207)" fill="#bebebe" shape-rendering="auto" label="status">
-  <path d="m1148-206.71-14.708 14.708h14.707zm-1 2.4141v11.293h-11.293z" color="#000000" color-rendering="auto" dominant-baseline="auto" image-rendering="auto" solid-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
-  <path d="m1146-201.88-7.8789 7.8789h7.8789z" color="#000000" color-rendering="auto" dominant-baseline="auto" image-rendering="auto" solid-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g transform="translate(16 0) scale(-1 1)">
+    <g transform="scale(1)">
+      <g xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <clipPath id="cut">
+            <path clip-rule="evenodd" d="M0 0H16V16H0ZM7 11.8a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"/>
+          </clipPath>
+        </defs>
+        <g clip-path="url(#cut)">
+          <g transform="translate(0.25 0.25) scale(0.81)">
+            <rect x="0.8" y="12.0" width="2.3" height="3.0" rx="0.45" fill="#526477"/>
+            <rect x="3.8" y="9.25" width="2.3" height="5.75" rx="0.45" fill="#526477"/>
+            <rect x="6.8" y="6.5" width="2.3" height="8.5" rx="0.45" fill="#526477"/>
+            <rect x="9.8" y="3.75" width="2.3" height="11.25" rx="0.45" fill="#526477"/>
+            <rect x="12.8" y="1.0" width="2.3" height="14.0" rx="0.45" fill="#526477"/>
+          </g>
+        </g>
+        <g transform="translate(7.6 7.6) scale(0.52)">
+          <path d="M1.5 8L6 12.5L14.5 3.5" fill-opacity="0" stroke="#526477" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
 </svg>

@@ -1,5 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#808080" stroke="#808080" stroke-width=".5" stroke-linejoin="round">
- <g transform="translate(.25 .25) scale(.96875)">
-  <path d="M2 1C.892 1 0 1.892 0 3v10c0 1.108.892 2 2 2h12c1.108 0 2-.892 2-2V7c0-1.108-.892-2-2-2H4c-1.108 0-2 .892-2 2v5h1V7.5C3 6.55 3.55 6 4.5 6h9c.95 0 1.5.55 1.5 1.5v5c0 .95-.55 1.5-1.5 1.5h-11c-.95 0-1.5-.55-1.5-1.5v-9C1 2.55 1.55 2 2.5 2h4.086l2 2H14V3H9L7 1Z"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <mask id="silhouette" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+      <g transform="scale(1)">
+        <g xmlns="http://www.w3.org/2000/svg">
+          <defs/>
+          <path d="M1 3Q1 1 3 1H6L8 3H14Q15 3 15 5V13H1Z" fill="#ffffff" fill-rule="evenodd"/>
+          <path d="M.4 8Q.3 6 2 6H14Q15.7 6 15.6 8L15 14Q15 15 13 15H3Q1 15 1 14Z" fill="#c4c4c4" fill-rule="evenodd"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="16" height="16" fill="#526477" mask="url(#silhouette)"/>
 </svg>
