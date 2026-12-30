@@ -1,0 +1,11 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x2="0" y2="1">
+   <stop stop-color="#ff705f" offset="0"/>
+   <stop stop-color="#c81f39" offset="1"/>
+  </linearGradient>
+ </defs>
+ <circle cx="24" cy="25" r="21.5" fill="#273a52"/>
+ <circle cx="24" cy="23.5" r="21.5" fill="url(#a)"/>
+ <path d="m16 15.5 16 16m-16 0 16-16" fill-opacity="0" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6"/>
+</svg>
