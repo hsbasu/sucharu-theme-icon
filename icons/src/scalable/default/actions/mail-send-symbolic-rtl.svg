@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
- <g transform="translate(16 0) scale(-1 1)">
-  <path d="M1.5 7 14.5 1.5 9 14.5 6.5 9.5zM6.5 9.5l8-8" fill="none" stroke="#808080" stroke-linejoin="round" stroke-width="1.375"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- McMuse icon theme, Vince Liuice / OSX_ONE contributors, GPL-3.0. Source: actions/symbolic/mail-send-symbolic.svg -->
+  <g transform="translate(16 0) scale(-1 1)">
+    <g transform="translate(-393 -177)">
+      <path d="M409 179.828l-16 3.344 3 2.344v4.656l3.5-2-1-1.094 4.032 2.906zm-1.437.969l-8.844 5.625-.875 1.312-.844.532v-2.344z" fill="#363636"/>
+    </g>
+  </g>
 </svg>

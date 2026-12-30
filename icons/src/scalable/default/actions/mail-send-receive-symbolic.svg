@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#808080">
- <path d="M3 1.5h8V0l4 2.25-4 2.25V3H3zM13 14.5H5V16l-4-2.25 4-2.25V13h8z"/>
- <rect x="3.5" y="5.5" width="9" height="5" rx="1" fill="none" stroke="#808080" stroke-linejoin="round" stroke-width="1.25"/>
- <path d="M4 6l4 2.5L12 6" fill="none" stroke="#808080" stroke-linejoin="round" stroke-width="1.25"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+  <!-- McMuse icon theme, Vince Liuice / OSX_ONE contributors, GPL-3.0. Source: actions/symbolic/mail-send-receive-symbolic.svg -->
+  <g transform="translate(-653 -49)" color="#363636">
+    <path d="M657.514 50.334a.5.5 0 0 0-.414.2l-3.5 4.665a.5.5 0 0 0 .4.801h2v4.5a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5V56h2a.5.5 0 0 0 .4-.8l-3.5-4.667a.5.5 0 0 0-.386-.199zM663.5 53a.5.5 0 0 0-.5.5V58h-2a.5.5 0 0 0-.4.8l3.5 4.667a.5.5 0 0 0 .8 0l3.5-4.666A.5.5 0 0 0 668 58h-2v-4.5a.5.5 0 0 0-.5-.5z" fill="#363636" font-family="sans-serif" font-weight="400" overflow="visible" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;isolation:auto;mix-blend-mode:normal;shape-padding:0;text-decoration-color:#000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none" white-space="normal"/>
+  </g>
 </svg>

@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#808080">
- <g transform="translate(16 0) scale(-1 1)">
-  <path d="M1 8l3-3v6zm4 0 3-3v2.25h2Q13 7.25 13 4V2.5h1.5V4q0 4.75-4.5 4.75H8V11z"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 16 16">
+  <!-- McMuse icon theme, Vince Liuice / OSX_ONE contributors, GPL-3.0. Source: actions/symbolic/reply-all-symbolic.svg -->
+  <defs>
+    <style type="text/css">.ColorScheme-Text {
+        color:#363636;
+      }</style>
+  </defs>
+  <g transform="translate(16 0) scale(-1 1)">
+    <path class="ColorScheme-Text" d="m6.672252 2.521436-5.672252 3.944723 5.672252 3.944723v-0.9142717l-4.357344-3.030451 4.357344-3.030451v-0.9142718zm3.068118 0-5.670539 3.944723 5.670539 3.944723v-2.191513h0.4383026c1.196478 0 2.254286 0.7656269 2.575027 1.75321 0.383603 1.181226-1.260119 3.50642-1.260119 3.50642s3.50642-1.314908 3.50642-4.163874c0-2.738076-1.75321-4.602177-4.383026-4.602177h-0.8766046v-2.191513z" color="#363636" fill="currentColor"/>
+  </g>
 </svg>

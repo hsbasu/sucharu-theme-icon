@@ -1,3 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
- <path d="M2 6l6-4 6 4v7H2zM2 6l6 4 6-4M2 13l4.5-4M14 13 9.5 9" fill="none" stroke="#808080" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.375"/>
+  <!-- Adapted from Kora actions/16/mail-inbox.svg, GPL-3.0. -->
+  <path fill="white" opacity=".2" d="M1 6L8 1L15 6V14H1Z"/>
+  <path d="M.8 6.2L8 1L15.2 6.2V13Q15.2 14.5 13.7 14.5H2.3Q.8 14.5 .8 13Z" fill-opacity="0" stroke="#485564" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M.8 6.2L7 10.5Q8 11.2 9 10.5L15.2 6.2M1.5 14L6.3 10M14.5 14L9.7 10" fill-opacity="0" stroke="#485564" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5 6H11" fill-opacity="0" stroke="#485564" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
