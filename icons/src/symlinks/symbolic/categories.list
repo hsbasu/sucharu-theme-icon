@@ -1,4 +1,4 @@
-../actions/document-open-recent-symbolic.svg org.gnome.Settings-file-history-symbolic.svg
+../places/folder-recent-symbolic.svg org.gnome.Settings-file-history-symbolic.svg
 ../actions/mark-location-symbolic.svg org.gnome.Settings-location-symbolic.svg
 ../actions/starred-symbolic.svg org.gnome.Settings-default-apps-symbolic.svg
 ../apps/preferences-system-notifications-symbolic.svg org.gnome.Settings-notifications-symbolic.svg

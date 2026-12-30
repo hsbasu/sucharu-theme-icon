@@ -4,12 +4,10 @@
 application-exit-symbolic.svg application-exit-rtl-symbolic.svg
 application-menu-symbolic.svg open-menu-symbolic.svg
 crop-symbolic.svg image-crop-symbolic.svg
-document-properties-symbolic.svg configure-symbolic.svg
-document-properties-symbolic.svg system-run-symbolic.svg
+configure-symbolic.svg system-run-symbolic.svg
 document-revert-symbolic-rtl.svg document-revert-rtl-symbolic.svg
-document-send-symbolic.svg mail-send-symbolic.svg
-document-send-symbolic.svg mail-sent-symbolic.svg
-document-send-symbolic.svg adw-mail-send-symbolic.svg
+mail-send-symbolic.svg mail-sent-symbolic.svg
+mail-send-symbolic.svg adw-mail-send-symbolic.svg
 edit-clear-symbolic.svg edit-clear-rtl-symbolic.svg
 edit-find-symbolic.svg search-symbolic.svg
 edit-find-symbolic.svg system-search-symbolic.svg
