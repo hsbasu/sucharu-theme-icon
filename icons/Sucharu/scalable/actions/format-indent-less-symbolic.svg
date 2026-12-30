@@ -1,3 +1,10 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m2 2v1.7143h12v-1.7143zm0 3.4286v1.7143l6.8571 0.00335v-1.7143zm12 0.0033482-4.2857 2.5714 4.2857 2.5714zm-12 3.4252v1.7143h6.8571v-1.7143zm0 3.4286v1.7143h12v-1.7143z" fill="#bebebe"/>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+ <g fill="#808080">
+  <rect x="1" y="1" width="14" height="2" rx=".65"/>
+  <rect x="7" y="4" width="8" height="2" rx=".65"/>
+  <rect x="7" y="7" width="8" height="2" rx=".65"/>
+  <rect x="7" y="10" width="8" height="2" rx=".65"/>
+  <rect x="1" y="13" width="14" height="2" rx=".65"/>
+  <path d="m0.5 8 5-4v8z"/>
+ </g>
 </svg>
