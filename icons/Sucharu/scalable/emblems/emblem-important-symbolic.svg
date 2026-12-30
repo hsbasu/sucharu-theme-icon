@@ -1,3 +1,8 @@
-<svg enable-background="new" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m8 2c-3.3137 0-6 2.6863-6 6s2.6863 6 6 6 6-2.6863 6-6-2.6863-6-6-6zm0 2.5714c0.3458 0 0.62612 0.28036 0.62612 0.62612v3.611c0 0.34575-0.28032 0.62612-0.62612 0.62612-0.34575 0-0.62612-0.28036-0.62612-0.62612v-3.611c0-0.3458 0.28037-0.62612 0.62612-0.62612zm0 5.5128c0.36362 0 0.6596 0.29582 0.6596 0.6596 0 0.36366-0.29598 0.6596-0.6596 0.6596s-0.6596-0.29594-0.6596-0.6596c0-0.36374 0.29602-0.6596 0.6596-0.6596z" fill="#bebebf" fill-opacity=".94118" stroke-width=".85714"/>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+ <circle cx="8" cy="8" r="7" fill="#444b56" opacity=".2"/>
+ <circle cx="8" cy="8" r="7.15" fill-opacity="0" stroke="#697989" stroke-linejoin="round" stroke-width="1.45"/>
+ <g transform="translate(8 8) scale(.68) translate(-8 -8)" fill="#e12839">
+  <circle class="error" cx="8" cy="2.6" r="1.5"/>
+  <path class="error" d="m6 5.85h2q1.15 0 1.15 1.15v4.85h1.35a1.15 1.15 0 0 1 0 2.3h-5a1.15 1.15 0 0 1 0-2.3h1.35v-3.7h-0.85a1.15 1.15 0 0 1 0-2.3z"/>
+ </g>
 </svg>

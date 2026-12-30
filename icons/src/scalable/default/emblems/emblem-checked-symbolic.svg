@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Check adapted from McMuse emblems/24/emblem-checked.svg, Vince Liuice / OSX_ONE contributors, GPL-3.0. -->
+  <rect x="1" y="1" width="14" height="14" rx="2.6" fill-opacity="0" stroke="#697989" stroke-width="1.45" stroke-linejoin="round"/>
+  <path fill="#697989" transform="translate(8 8) scale(1.03) translate(-12 -12.35)" d="m15.48 8.904c0.912-0.026 1.38 1.081 0.727 1.717l-5.207 5.207-2.907-2.907c-0.982-0.942 0.471-2.396 1.414-1.414l1.493 1.493 3.793-3.793a1 1 0 0 1 0.687-0.303z"/>
+</svg>

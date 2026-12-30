@@ -1,3 +1,6 @@
-<svg enable-background="new" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <path d="m5.2411 2.8571c-1.7844 0-3.2411 1.4358-3.2411 3.2143 0 0.92544 0.39063 1.7698 1.0179 2.3571l4.9018 4.7143 5.0625-4.7143c0.62731-0.58729 1.0179-1.4316 1.0179-2.3571 0-1.7785-1.4566-3.2143-3.2411-3.2143-1.1754 0-2.1937 0.61814-2.7589 1.5536-0.56522-0.93544-1.5835-1.5536-2.7589-1.5536z" fill="#bebebe" stroke-width=".85714"/>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+ <circle cx="8" cy="8" r="7.15" fill-opacity="0" stroke="#697989" stroke-linejoin="round" stroke-width="1.45"/>
+ <g transform="translate(8 8) scale(.65) translate(-8 -8)">
+  <path d="m8 14.5-6-6c-4-4.5 1-9.5 6-4.5 5-5 10 0 6 4.5z" fill="#697989" fill-rule="evenodd"/>
+ </g>
 </svg>

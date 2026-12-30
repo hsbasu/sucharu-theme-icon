@@ -1,6 +1,6 @@
-<svg enable-background="new" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
- <filter color-interpolation-filters="sRGB">
-  <feBlend in2="BackgroundImage" mode="darken"/>
- </filter>
- <path transform="translate(-345 -121)" d="m357.84395 124.03125c-.21888.0473-.42059.17053-.5625.34375l-6.28125 7.1875-2.25-2.25c-.37633-.37638-1.06119-.3764-1.43755-.00005-.37635.37636-.37633 1.06122.00005 1.43755l3 3 .78125.75.6875-.8125 7-8c .56742-.61773-.11583-1.8248-.9375-1.65625z" fill="#bebebe"/>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+ <circle cx="8" cy="8" r="7.15" fill-opacity="0" stroke="#697989" stroke-linejoin="round" stroke-width="1.45"/>
+ <g transform="translate(8 8) scale(.65) translate(-8 -8)">
+  <path d="m1.5 8 4.5 4.5 8.5-9" fill-opacity="0" stroke="#697989" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.45"/>
+ </g>
 </svg>
