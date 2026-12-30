@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="emblem-art">
+      <defs>
+        <linearGradient id="bg" x2="0" y2="1">
+          <stop stop-color="#a385ff"/>
+          <stop offset="1" stop-color="#6535c2"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#bg)" stroke="white" stroke-width=".7" stroke-linejoin="round">
+        <rect x=".5" y=".5" width="15" height="15" rx="3.7"/>
+      </g>
+      <g transform="translate(8 8) scale(0.65) translate(-8 -8)">
+        <path d="M2 11L11 2L14 5L5 14H2ZM9 4L12 7" fill-opacity="0" stroke="white" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="12.5" cy="12.5" r="2.35" fill="white"/>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">emblems</text>
+    <text inkscape:label="icon-name" x="100">vcs-locally-modified-unstaged</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#emblem-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#emblem-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#emblem-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#emblem-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#emblem-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#emblem-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

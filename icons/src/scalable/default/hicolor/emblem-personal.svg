@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#439dff"/>
+      <stop offset="1" stop-color="#1658bf"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#bg)" stroke="white" stroke-width=".7" stroke-linejoin="round">
+    <circle cx="8" cy="8" r="7.5"/>
+  </g>
+  <g transform="translate(8 8) scale(0.65) translate(-8 -8)">
+    <circle cx="8" cy="4.1" r="3" fill="white"/>
+    <path d="M1.5 14Q1.5 8.5 8 8.5Q14.5 8.5 14.5 14Z" fill="white" fill-rule="evenodd"/>
+  </g>
+</svg>
