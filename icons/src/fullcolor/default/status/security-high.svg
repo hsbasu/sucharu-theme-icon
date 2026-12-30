@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <g transform="scale(0.3333333333)">
+        <g xmlns="http://www.w3.org/2000/svg" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="1.4142">
+          <linearGradient id="a" x2="1" gradientTransform="matrix(-.18856 -48 48 -.18856 24.386 48.365)" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#004b22" offset="0"/>
+            <stop stop-color="#25bd79" offset="1"/>
+          </linearGradient>
+          <linearGradient id="b" x2="1" gradientTransform="matrix(.096386 -21.687 21.687 .096386 23.731 35.411)" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#017338" offset="0"/>
+            <stop stop-color="#1fbe70" offset="1"/>
+          </linearGradient>
+          <g fill-rule="nonzero">
+            <path d="m46.341 10.269c-.014-1.123-.879-2.05-1.997-2.153-9.291-.869-16.873-5.834-19.373-7.651-.522-.38-1.23-.38-1.753 0-2.494 1.817-10.077 6.782-19.368 7.651-1.118.103-1.977 1.03-1.997 2.153-.112 7.329 1.065 32.209 21.683 37.746.366.097.752.097 1.118 0 20.618-5.532 21.795-30.417 21.687-37.746z" fill="url(#a)"/>
+            <path d="m41.193 13.376c-.011-.871-.675-1.591-1.535-1.671-7.14-.674-12.968-4.527-14.889-5.936-.402-.296-.946-.296-1.347 0-1.918 1.409-7.745 5.262-14.886 5.936-.859.08-1.52.8-1.535 1.671-.086 5.686.818 24.992 16.665 29.288.281.075.578.075.859 0 15.846-4.293 16.75-23.602 16.668-29.288z" fill="#fff" fill-opacity=".67451"/>
+            <path d="m24.097 29.634c1.097 0 2-.903 2-2 0-1.11-.9-2-2-2-1.097 0-2 .903-2 2s.903 2 2 2m6-9c1.097 0 2 .903 2 2v10c0 1.097-.903 2-2 2h-12c-1.097 0-2-.903-2-2v-10c0-1.11.9-2 2-2h1v-2c0-2.743 2.257-5 5-5s5 2.257 5 5v2zm-6-5c-1.646 0-3 1.354-3 3v2h6v-2c0-1.646-1.354-3-3-3z" fill="url(#b)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">security-high</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

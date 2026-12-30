@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <g transform="scale(0.3333333333)">
+        <g xmlns="http://www.w3.org/2000/svg" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2">
+          <circle cx="23.000479" cy="24" r="20.116" fill="#ffffff"/>
+          <g fill="#168bd4">
+            <path transform="translate(.024414 -13.1769)" d="m11.982 44c-2.827-.484-4.982-3.035-4.982-6 0-3.311 2.689-6 6-6 .962 0 1.871.227 2.677.63-.001-.06-.002-.121-.002-.181 0-4.416 3.585-8 8-8 3.362 0 6.243 2.078 7.426 5.019.189-.014.381-.022.574-.022 4.016 0 7.277 3.261 7.277 7.277 0 3.913-3.096 7.109-6.97 7.271v.006z"/>
+            <path transform="matrix(1 0 0 1.16592 .633008 -4.80595)" d="m23.001 39c-.507-.011-1.014-.21-1.401-.593-.397-.393-.628-.94-.597-1.431.334-1.268 1.772-3.612 1.998-3.976.226.364 1.662 2.708 1.996 3.976.031.491-.2 1.038-.597 1.431-.387.383-.892.582-1.399.593z"/>
+            <path transform="matrix(1 0 0 1.16592 8 -7.01475)" d="m23.001 39c-.507-.011-1.014-.21-1.401-.593-.397-.393-.628-.94-.597-1.431.334-1.268 1.772-3.612 1.998-3.976.226.364 1.662 2.708 1.996 3.976.031.491-.2 1.038-.597 1.431-.387.383-.892.582-1.399.593z"/>
+            <path transform="matrix(1 0 0 1.16592 -6.35719 -7.01475)" d="m23.001 39c-.507-.011-1.014-.21-1.401-.593-.397-.393-.628-.94-.597-1.431.334-1.268 1.772-3.612 1.998-3.976.226.364 1.662 2.708 1.996 3.976.031.491-.2 1.038-.597 1.431-.387.383-.892.582-1.399.593z"/>
+          </g>
+          <!-- Adapted from kora/kora/status/scalable/weather-showers-scattered.svg (GPL-3.0). -->
+        </g>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">weather-showers-scattered</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <g transform="scale(1)">
+        <g xmlns="http://www.w3.org/2000/svg">
+          <path class="error" d="m4.1957 13.082 0.00288 0.83056c0 0.02472 0.28676 0.04451 0.64552 0.04451h6.316c0.35876 0 0.64553-0.01979 0.64552-0.04451v-0.83056z" fill="#c51838" stroke-width=".32052"/>
+          <g fill="#c51838">
+            <path d="m4.1978 13.082h7.6071v-8.626c8e-6 -0.5706-0.28677-1.0273-0.64552-1.0273h-6.316c-0.35876 0-0.64552 0.45678-0.64552 1.0273z" fill-opacity=".15686" stroke-width="1.54"/>
+            <path d="m3.0001 14.396c0 0.33353 0.33128 0.60386 0.73734 0.60386h8.5253c0.40786 0 0.73734-0.27033 0.73734-0.60386v-11.714c0-0.334-0.33008-0.60386-0.73734-0.60386h-1.5136v-0.47397c0-0.33401-0.3283-0.60386-0.73734-0.60386h-3.9594c-0.40784-5.1977e-4 -0.74012 0.26985-0.74012 0.60386v0.47397h-1.5748c-0.40605 0-0.73734 0.26983-0.73734 0.60386zm1.1964-0.96843v-9.4612c0-0.29381 0.28676-0.53322 0.64552-0.53322h6.316c0.35876 0 0.64552 0.23941 0.64552 0.53322v9.4612c0 0.29381-0.28676 0.52866-0.64552 0.52866h-6.316c-0.35876 0-0.64552-0.23485-0.64552-0.52866z" stroke-width="1.105"/>
+            <path d="m4.1946 10.552h0.00278l-0.00278-1.8594z" fill-opacity=".66667" stroke-width=".91449"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">battery-level-10</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

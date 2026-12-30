@@ -1,17 +1,13 @@
-<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <linearGradient id="a" x2="0" y2="1">
-   <stop stop-color="#fff" offset="0"/>
-   <stop stop-color="#dfe8f3" offset="1"/>
-  </linearGradient>
-  <linearGradient id="b" x2="0" y2="1">
-   <stop stop-color="#47baff" offset="0"/>
-   <stop stop-color="#1b61c8" offset="1"/>
-  </linearGradient>
- </defs>
- <path d="M3 19L21 5Q24 3 27 5L45 19V40H3Z" fill="#266ac0"/>
- <rect x="9" y="10" width="30" height="28" rx="2" fill="url(#a)"/>
- <path d="m15 16h18m-18 5h14" fill="none" stroke="#839ab3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
- <path d="m3 19 21 14 21-14v20q0 4-4 4h-34q-4 0-4-4z" fill="url(#b)"/>
- <path d="m4 41 17-14q3-2 6 0l17 14q-1 2-4 2h-32q-3 0-4-2" fill="#78bcff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x2="0" y2="16">
+      <stop stop-color="#439dff"/>
+      <stop offset="1" stop-color="#1658bf"/>
+    </linearGradient>
+    <linearGradient id="highlight" gradientUnits="userSpaceOnUse" x2="0" y2="16">
+      <stop stop-color="#39ce76"/>
+      <stop offset="1" stop-color="#087e42"/>
+    </linearGradient>
+  </defs>
+  <path d="M1 6L8 1L15 6V15H1ZM1 6L8 11L15 6" fill-opacity="0" stroke="url(#base)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

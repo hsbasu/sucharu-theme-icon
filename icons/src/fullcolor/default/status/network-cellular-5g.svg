@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <g transform="scale(1)">
+        <g xmlns="http://www.w3.org/2000/svg">
+          <g transform="matrix(.875 0 0 .875 1 1)">
+            <path d="m0 0h16v16h-16z" fill="none"/>
+            <path d="m2.063 0c-1.152 0-2.063 0.912-2.063 2.063v11.874c0 1.151 0.912 2.063 2.063 2.063h11.874c1.151 0 2.063-0.912 2.063-2.063v-11.874c0-1.152-0.912-2.063-2.063-2.063zm-0.088 3h5.025v2h-2.994v2h0.994c1.004 4e-3 2.006 1.002 2.006 2h-6e-3v2h6e-3c0 1-1.005 2-2.012 2h-3.02v-2h3.014v-2h-3.013zm8.025 0h2c0.833 0 1.525 0.564 1.77 1.053 0.244 0.488 0.23 0.947 0.23 0.947v1h-2v-1h-2v6h2v-2h-1v-2h3v4s0.014 0.459-0.23 0.947c-0.245 0.489-0.937 1.053-1.77 1.053h-2s-0.459 0.014-0.947-0.23c-0.489-0.245-1.053-0.937-1.053-1.77v-6s-0.014-0.459 0.23-0.947c0.245-0.489 0.937-1.053 1.77-1.053z" fill="#1674cc"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">network-cellular-5g</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

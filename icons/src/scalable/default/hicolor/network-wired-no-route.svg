@@ -1,16 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" viewBox="0 0 64 64">
-  <path d="m20 56-4-4h-8c-2.216 0-4-1.784-4-4v-36c0-2.216 1.784-4 4-4h48c2.216 0 4 1.784 4 4v36c0 2.216-1.784 4-4 4h-8l-4 4h-24z" style="fill:url(#_Linear1)"/>
-  <path d="m22.367 51.266-4.816-4.817h-9.633v-33.715h48.164v33.715h-9.633l-4.816 4.817h-19.266z" style="fill-opacity:.6;fill-rule:nonzero"/>
-  <path d="m19.412 17.77h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.036v-5.036h5.036v5.036zm7.552 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036z" style="fill:rgb(248,196,78)"/>
-  <defs>
-    <linearGradient id="_Linear1" x2="1" gradientTransform="matrix(2.66554e-15,-37.3128,43.5315,2.28475e-15,1194.07,50.2206)" gradientUnits="userSpaceOnUse">
-      <stop style="stop-color:rgb(0,103,131)" offset="0"/>
-      <stop style="stop-color:rgb(19,190,227)" offset="1"/>
-    </linearGradient>
-  </defs>
-  <g transform="scale(1.33333333)">
-    <circle cx="36" cy="36" r="11.8" fill="#fff"/>
-    <circle cx="36" cy="36" r="10.3" fill="#b36200"/>
-    <path d="M36 30V36M36 41v.1" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g transform="scale(0.25)">
+    <g xmlns="http://www.w3.org/2000/svg" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2">
+      <path d="m20 56-4-4h-8c-2.216 0-4-1.784-4-4v-36c0-2.216 1.784-4 4-4h48c2.216 0 4 1.784 4 4v36c0 2.216-1.784 4-4 4h-8l-4 4h-24z" fill="url(#a)"/>
+      <path d="m22.367 51.266-4.816-4.817h-9.633v-33.715h48.164v33.715h-9.633l-4.816 4.817h-19.266z" fill-opacity=".6" fill-rule="nonzero"/>
+      <path d="m19.412 17.77h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.036v-5.036h5.036v5.036zm7.552 0h-5.035v-5.036h5.035v5.036zm7.553 0h-5.035v-5.036h5.035v5.036z" fill="#f8c44e"/>
+      <defs>
+        <linearGradient id="a" x2="1" gradientTransform="matrix(2.6655e-15 -37.313 43.532 2.2848e-15 1194.1 50.221)" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#006783" offset="0"/>
+          <stop stop-color="#13bee3" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g transform="scale(1.3333)">
+        <circle cx="36" cy="36" r="11.8" fill="#fff"/>
+        <circle cx="36" cy="36" r="10.3" fill="#b36200"/>
+        <path d="m36 30v6m0 5v0.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3"/>
+      </g>
+    </g>
   </g>
 </svg>

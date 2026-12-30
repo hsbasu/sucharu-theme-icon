@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <defs>
+        <linearGradient id="base" gradientUnits="userSpaceOnUse" x2="0" y2="16">
+          <stop stop-color="#8197ae"/>
+          <stop offset="1" stop-color="#374d65"/>
+        </linearGradient>
+        <linearGradient id="highlight" gradientUnits="userSpaceOnUse" x2="0" y2="16">
+          <stop stop-color="#439dff"/>
+          <stop offset="1" stop-color="#1658bf"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(0.25 0.25) scale(0.81)">
+        <g transform="scale(0.25)">
+          <g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <defs>
+              <linearGradient id="d">
+                <stop stop-color="#1f1f1f" offset="0"/>
+                <stop stop-color="#444" offset="1"/>
+              </linearGradient>
+              <linearGradient id="h">
+                <stop stop-color="#060606" offset="0"/>
+                <stop stop-color="#343434" offset="1"/>
+              </linearGradient>
+              <linearGradient id="l" x1="400.57" x2="415.57" y1="512.8" y2="527.8" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2e5d89" offset="0"/>
+                <stop stop-color="#1b92f4" offset="1"/>
+              </linearGradient>
+              <linearGradient id="k" x1="747.8" x2="746.39" y1="503.04" y2="421.01" gradientTransform="translate(0 -3.1997)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#a8a8a8" offset="0"/>
+                <stop stop-color="#ccc" offset="1"/>
+              </linearGradient>
+              <linearGradient id="j" x1="744.57" x2="744.57" y1="408.87" y2="301.8" gradientTransform="matrix(.99806 0 0 1 1.4832 0)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#cbcbcb" offset="0"/>
+                <stop stop-color="#e9e9e9" offset=".6"/>
+                <stop stop-color="#bebebe" offset="1"/>
+              </linearGradient>
+              <linearGradient id="i" x1="744.57" x2="744.57" y1="381.8" y2="311.8" gradientTransform="translate(0 -.79999)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#333" offset="0"/>
+                <stop stop-color="#4e4e4e" offset=".64286"/>
+                <stop stop-color="#333" offset="1"/>
+              </linearGradient>
+              <linearGradient id="g" x1="735.78" x2="736.7" y1="464.59" y2="504.09" gradientTransform="translate(0 .16795)" gradientUnits="userSpaceOnUse" xlink:href="#h"/>
+              <linearGradient id="f" x1="745.91" x2="742.23" y1="499.57" y2="438.57" gradientUnits="userSpaceOnUse" xlink:href="#h"/>
+              <linearGradient id="e" x1="736.45" x2="736.63" y1="501.81" y2="571.81" gradientTransform="matrix(.99867 0 0 1 .18537 0)" gradientUnits="userSpaceOnUse" xlink:href="#d"/>
+              <linearGradient id="c" x1="743.78" x2="748.2" y1="547.5" y2="463.92" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f4f4f4" offset="0"/>
+                <stop stop-color="#b0b0b0" offset="1"/>
+              </linearGradient>
+              <linearGradient id="b" x1="754.57" x2="752.57" y1="302.8" y2="258.8" gradientUnits="userSpaceOnUse" xlink:href="#d"/>
+              <linearGradient id="a" x1="736.82" x2="738.94" y1="307.47" y2="233.22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#cbcbcb" offset="0"/>
+                <stop stop-color="#f3f3f3" offset="1"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(-376.57 -491.8)">
+              <g transform="translate(291 -113)">
+                <g fill-rule="evenodd">
+                  <path d="m94.556 662.31h46.311l0.3 0.50383v0.82199h-46.911v-0.8494z" fill="#2a2a2a"/>
+                  <g transform="matrix(.15591 0 0 .15591 2.3062 574.44)">
+                    <path d="m588.95 310.33h298.63l31.85 30.509v75.557h-360.34v-75.911z" fill="url(#j)"/>
+                    <path d="m919.63 416.35v74.731c0 7.6452-6.1548 13.8-13.8 13.8h-333.02c-7.6452 0-13.8-6.1548-13.8-13.8v-75.481z" fill="url(#k)"/>
+                    <path d="m629.21 309.62h220.42l10 21.377v38.727s0.0574 15.556-15.556 15.556h-209.3s-15.056-0.61359-15.556-14.849v-39.684z" fill="url(#i)"/>
+                    <path d="m621.58 443.13h235.47c9.7934 0 17.678 7.8843 17.678 17.678v44.194h-270.82v-44.194c0-9.7934 7.8843-17.678 17.678-17.678z" fill="url(#f)"/>
+                    <path d="m638.46 461.52h205.06c9.7934 0 17.678 7.8842 17.678 17.678v25.809h-240.42v-25.809c0-9.7934 7.8842-17.678 17.678-17.678z" fill="url(#g)"/>
+                    <path d="m603.84 504.88h270.81l15.979 61.872h-300.78z" fill="url(#e)"/>
+                    <path d="m636.33 461.52h210.36l10 89.803h-230.36z" fill="url(#c)"/>
+                    <rect x="616.57" y="249" width="243" height="61" fill="url(#b)"/>
+                    <rect x="633.93" y="233.22" width="211.07" height="77.075" fill="url(#a)"/>
+                    <path d="m897.3 369.55h22.125v14.75h-22.125c-4.0858 0-7.375-3.2892-7.375-7.375s3.2892-7.375 7.375-7.375z" fill="#3b3b3b"/>
+                    <rect x="895.29" y="372.54" width="19.982" height="8.9576" ry="4.4788" fill="#d5d5d5"/>
+                  </g>
+                </g>
+                <g fill-rule="evenodd">
+                  <path d="m94.556 662.31h46.311l0.3 0.50383v0.82199h-46.911v-0.8494z" fill="#2a2a2a"/>
+                  <g transform="matrix(.15591 0 0 .15591 2.3062 574.44)">
+                    <path d="m588.95 310.33h298.63l31.85 30.509v75.557h-360.34v-75.911z" fill="url(#j)"/>
+                    <path d="m919.63 416.35v74.731c0 7.6452-6.1548 13.8-13.8 13.8h-333.02c-7.6452 0-13.8-6.1548-13.8-13.8v-75.481z" fill="url(#k)"/>
+                    <path d="m629.21 309.62h220.42l10 21.377v38.727s0.0574 15.556-15.556 15.556h-209.3s-15.056-0.61359-15.556-14.849v-39.684z" fill="url(#i)"/>
+                    <path d="m621.58 443.13h235.47c9.7934 0 17.678 7.8843 17.678 17.678v44.194h-270.82v-44.194c0-9.7934 7.8843-17.678 17.678-17.678z" fill="url(#f)"/>
+                    <path d="m638.46 461.52h205.06c9.7934 0 17.678 7.8842 17.678 17.678v25.809h-240.42v-25.809c0-9.7934 7.8842-17.678 17.678-17.678z" fill="url(#g)"/>
+                    <path d="m603.84 504.88h270.81l15.979 61.872h-300.78z" fill="url(#e)"/>
+                    <path d="m636.33 461.52h210.36l10 89.803h-230.36z" fill="url(#c)"/>
+                    <rect x="616.57" y="249" width="243" height="61" fill="url(#b)"/>
+                    <rect x="633.93" y="233.22" width="211.07" height="77.075" fill="url(#a)"/>
+                    <path d="m897.3 369.55h22.125v14.75h-22.125c-4.0858 0-7.375-3.2892-7.375-7.375s3.2892-7.375 7.375-7.375z" fill="#3b3b3b"/>
+                    <rect x="895.29" y="372.54" width="19.982" height="8.9576" ry="4.4788" fill="#d5d5d5"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <circle cx="11.65" cy="11.65" r="4.05" fill="url(#highlight)"/>
+      <circle cx="11.65" cy="11.65" r="4.05" fill-opacity="0" stroke="white" stroke-width="0.48"/>
+      <g transform="translate(8.45 8.45) scale(0.4)">
+        <rect x="1" y="2" width="14" height="3" rx="1.2" fill="white"/>
+        <rect x="1" y="7" width="14" height="3" rx="1.2" fill="white"/>
+        <rect x="1" y="12" width="9" height="3" rx="1.2" fill="white"/>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">printer-printing</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

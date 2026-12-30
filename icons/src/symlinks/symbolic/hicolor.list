@@ -699,7 +699,6 @@ digikam.svg gtkam-camera.svg
 digikam.svg kazam.svg
 digikam.svg kphotoalbum.svg
 digikam.svg org.kde.digikam.svg
-diodon.svg clipit-trayicon.svg
 diodon.svg glipper.svg
 diodon.svg gpaste.svg
 diodon.svg kali-reporting-tools-trans.svg
@@ -1013,7 +1012,6 @@ firewall-config.svg cs-firewall.svg
 firewall-config.svg draksec-mdk.svg
 firewall-config.svg enpass.svg
 firewall-config.svg firestarter.svg
-firewall-config.svg firewall-applet.svg
 firewall-config.svg gcr-gnupg.svg
 firewall-config.svg gnupg.svg
 firewall-config.svg gufw.svg
@@ -2154,7 +2152,6 @@ multisystem.svg multisystem-test-iso.svg
 multitasking-view.svg deepin-multitasking-view.svg
 mumble.svg info.mumble.Mumble.svg
 muon.svg apper.svg
-muon.svg aptdaemon-working.svg
 muon.svg drakstats.svg
 muon.svg kynpatic.svg
 muon.svg mintupdate-release-upgrade.svg
@@ -2594,7 +2591,6 @@ preferences-management-service.svg partner.svg
 preferences-other.svg applications-other.svg
 preferences-other.svg gnome-other.svg
 preferences-other.svg setroubleshoot_icon.svg
-preferences-system-brightness-lock.svg display-brightness.svg
 preferences-system-brightness-lock.svg mate-brightness-applet.svg
 preferences-system-hotcorners.svg brightside.svg
 preferences-system-hotcorners.svg cs-overview.svg
@@ -2618,7 +2614,6 @@ preferences-system-login.svg user_auth.svg
 preferences-system-network.svg folder-remote-properties.svg
 preferences-system-network.svg kali-p0f.svg
 preferences-system-network.svg mx-network-assistant.svg
-preferences-system-network.svg nm-device-wireless.svg
 preferences-system-network.svg preferences-system-network-proxy.svg
 preferences-system-network.svg proxy.svg
 preferences-system-network.svg q4_netcon.svg
@@ -3148,7 +3143,6 @@ system-shutdown.svg org.kde.plasma.systempanel.svg
 system-shutdown.svg org.kde.shutdownOrSwitch.svg
 system-shutdown.svg system-shut-down.svg
 system-shutdown.svg xfsm-shutdown.svg
-system-software-install.svg aptdaemon-download.svg
 system-software-install.svg aptoncd.svg
 system-software-install.svg deepin-download.svg
 system-software-install.svg gnome-app-install.svg
@@ -3168,16 +3162,12 @@ system-software-install.svg rpmdrake.svg
 system-software-install.svg software-manager.svg
 system-software-install.svg system-installer.svg
 system-software-install.svg system-software-installer.svg
-system-software-update.svg aptdaemon-update-cache.svg
-system-software-update.svg aptdaemon-upgrade.svg
 system-software-update.svg mandrivaupdate.svg
 system-software-update.svg mintupdate.svg
 system-software-update.svg org.kde.discovernotifier.svg
 system-software-update.svg pamac-updater.svg
 system-software-update.svg pup.svg
 system-software-update.svg q4os-updatemgr.svg
-system-software-update.svg software-update-available.svg
-system-software-update.svg software-update-urgent.svg
 system-software-update.svg system-upgrade.svg
 system-software-update.svg update-manager.svg
 system-software-update.svg update-notifier.svg
@@ -3507,7 +3497,6 @@ weather.svg org.gnome.weather.application.svg
 weather.svg org.gnome.weather.svg
 weather.svg org.kde.plasma.weather.svg
 weather.svg org.kde.weatherWidget.svg
-weather.svg weather-clear.svg
 weather.svg weather-widget.svg
 weather.svg xfce4-weather.svg
 web-browser.svg 7596_iexplore.0.svg
@@ -3537,7 +3526,6 @@ web-browser.svg knetwalk.svg
 web-browser.svg konqueror.svg
 web-browser.svg midori.svg
 web-browser.svg mx-broadcom-manager.svg
-web-browser.svg network-idle.svg
 web-browser.svg org.gnome.Eolie.svg
 web-browser.svg org.gnome.Epiphany.svg
 web-browser.svg org.gnome.epiphany.svg
@@ -5024,3 +5012,25 @@ zsnes.svg io.github.xyproto.zsnes.svg
 zulip.svg org.zulip.Zulip.svg
 zumaudio.svg com.zamaudio.zamgate.svg
 zumaudio.svg com.zamaudio.zamgatex2.svg
+battery-040.svg gpm-battery-040.svg
+folder-visiting.svg folder-visting.svg
+notification-disabled.svg notifications-disabled.svg
+network-wireless.svg nm-device-wireless.svg
+bluetooth-disabled.svg bluetooth-hardware-disabled.svg
+camera-off.svg camera-hardware-disabled.svg
+mic-off.svg microphone-hardware-disabled.svg
+network-wireless-connected-00.svg network-wireless-signal-none.svg
+network-wireless-connected-00.svg nm-signal-0.svg
+network-wireless-signal-none-secure.svg nm-signal-0-secure.svg
+network-wireless-connected-25.svg network-wireless-signal-weak.svg
+network-wireless-connected-25.svg nm-signal-25.svg
+network-wireless-signal-weak-secure.svg nm-signal-25-secure.svg
+network-wireless-connected-50.svg network-wireless-signal-ok.svg
+network-wireless-connected-50.svg nm-signal-50.svg
+network-wireless-signal-ok-secure.svg nm-signal-50-secure.svg
+network-wireless-connected-75.svg network-wireless-signal-good.svg
+network-wireless-connected-75.svg nm-signal-75.svg
+network-wireless-signal-good-secure.svg nm-signal-75-secure.svg
+network-wireless-connected-100.svg network-wireless-signal-excellent.svg
+network-wireless-connected-100.svg nm-signal-100.svg
+network-wireless-signal-excellent-secure.svg nm-signal-100-secure.svg

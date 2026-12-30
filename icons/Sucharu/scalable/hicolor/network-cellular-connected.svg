@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x2="0" y2="16">
+      <stop stop-color="#439dff"/>
+      <stop offset="1" stop-color="#1658bf"/>
+    </linearGradient>
+    <linearGradient id="highlight" gradientUnits="userSpaceOnUse" x2="0" y2="16">
+      <stop stop-color="#39ce76"/>
+      <stop offset="1" stop-color="#087e42"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0.25 0.25) scale(0.81)">
+    <rect x="0.8" y="12.0" width="2.3" height="3.0" rx="0.45" fill="url(#base)"/>
+    <rect x="3.8" y="9.25" width="2.3" height="5.75" rx="0.45" fill="url(#base)"/>
+    <rect x="6.8" y="6.5" width="2.3" height="8.5" rx="0.45" fill="url(#base)"/>
+    <rect x="9.8" y="3.75" width="2.3" height="11.25" rx="0.45" fill="url(#base)"/>
+    <rect x="12.8" y="1.0" width="2.3" height="14.0" rx="0.45" fill="url(#base)"/>
+  </g>
+  <circle cx="11.65" cy="11.65" r="4.05" fill="url(#highlight)"/>
+  <circle cx="11.65" cy="11.65" r="4.05" fill-opacity="0" stroke="white" stroke-width="0.48"/>
+  <g transform="translate(8.45 8.45) scale(0.4)">
+    <path d="M1.5 8L6 12.5L14.5 3.5" fill-opacity="0" stroke="white" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

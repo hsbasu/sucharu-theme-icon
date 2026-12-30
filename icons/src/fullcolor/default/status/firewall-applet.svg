@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <g transform="scale(0.3333333333)">
+        <g xmlns="http://www.w3.org/2000/svg" xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:xlink="http://www.w3.org/1999/xlink">
+          <defs>
+            <linearGradient id="c">
+              <stop stop-color="#197cf1" offset="0"/>
+              <stop stop-color="#20bcfa" offset="1"/>
+            </linearGradient>
+            <linearGradient id="b" x1="487.74" x2="493.51" y1="985.35" y2="11.611" gradientUnits="userSpaceOnUse" xlink:href="#c"/>
+            <linearGradient id="a" x1="34.902" x2="946.35" y1="490.63" y2="490.63" gradientUnits="userSpaceOnUse" xlink:href="#c"/>
+            <linearGradient id="d" x1="489.89" x2="489.46" y1="553.44" y2="533.13" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#1c94f4" offset="0"/>
+              <stop stop-color="#1ea5f7" offset="1"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(-384.57 -499.8)">
+            <g transform="matrix(1.0931 0 0 1.0931 33.31 -50.486)">
+              <g transform="matrix(.028017 0 0 .028286 358.06 521.13)" fill="url(#a)">
+                <g transform="matrix(32.652 0 0 32.342 -13814 -16675)" fill="url(#a)">
+                  <g transform="translate(341.8 500.25)" fill="url(#a)">
+                    <g transform="matrix(.9115 0 0 .9115 -380.79 -474.08)" fill="url(#a)">
+                      <g transform="matrix(1.0329 0 0 1.0329 -16.268 -17.876)">
+                        <g transform="matrix(.051856 0 0 .051856 464.02 516.72)" fill="url(#b)">
+                          <path d="m946.23 206.65c-0.3-23-18-42-40.899-44.101-190.3-17.8-345.6-119.5-396.8-156.7-10.7-7.8-25.2-7.8-35.9 0-51.1 37.2-206.4 138.9-396.7 156.7-22.9 2.101-40.5 21.101-40.9 44.101-2.3 150.1 21.8 659.7 444.1 773.1 7.5 2 15.4 2 22.9 0 422.3-113.3 446.4-623 444.2-773.1z" fill="url(#b)"/>
+                        </g>
+                        <g transform="matrix(.039854 0 0 .040236 469.88 522.86)" fill="#fff" opacity=".675">
+                          <path d="m946.23 206.65c-0.3-23-18-42-40.899-44.101-190.3-17.8-345.6-119.5-396.8-156.7-10.7-7.8-25.2-7.8-35.9 0-51.1 37.2-206.4 138.9-396.7 156.7-22.9 2.101-40.5 21.101-40.9 44.101-2.3 150.1 21.8 659.7 444.1 773.1 7.5 2 15.4 2 22.9 0 422.3-113.3 446.4-623 444.2-773.1z" fill="#fff"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(3.8 4.1) scale(0.52)">
+        <rect x="1" y="2" width="6" height="3" rx="1.2" fill="#dc392e"/>
+        <rect x="8" y="2" width="7" height="3" rx="1.2" fill="#dc392e"/>
+        <rect x="1" y="6" width="3" height="3" rx="1.2" fill="#dc392e"/>
+        <rect x="5" y="6" width="6" height="3" rx="1.2" fill="#dc392e"/>
+        <rect x="12" y="6" width="3" height="3" rx="1.2" fill="#dc392e"/>
+        <rect x="1" y="10" width="6" height="3" rx="1.2" fill="#dc392e"/>
+        <rect x="8" y="10" width="7" height="3" rx="1.2" fill="#dc392e"/>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">firewall-applet</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

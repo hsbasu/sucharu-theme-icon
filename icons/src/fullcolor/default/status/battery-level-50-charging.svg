@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <g transform="scale(1)">
+        <g xmlns="http://www.w3.org/2000/svg">
+          <path d="m4.1968 8.7111h7.6127v-4.725c9e-6 -0.31255-0.28697-0.56275-0.646-0.56275h-6.3207c-0.35901 0-0.64599 0.25021-0.64599 0.56275z" fill="#087e42" fill-opacity=".15686" stroke-width="1.1401"/>
+          <path class="success" d="m4.1978 13.437 0.00289 0.49833c0 0.01483 0.28676 0.0267 0.64552 0.0267h6.316c0.35876 0 0.64553-0.01187 0.64552-0.0267v-0.49833z" fill="#087e42" stroke-width=".24826"/>
+          <path d="m3.0001 14.396c0 0.33353 0.33128 0.60386 0.73734 0.60386h8.5253c0.40786 0 0.73734-0.27033 0.73734-0.60386v-11.714c0-0.334-0.33008-0.60386-0.73734-0.60386h-1.5136v-0.47397c0-0.33401-0.32829-0.60386-0.73734-0.60386h-3.9594c-0.40784-5.2067e-4 -0.74012 0.26985-0.74012 0.60386v0.47397h-1.5748c-0.40605 0-0.73734 0.26983-0.73734 0.60386zm1.1964-0.96843v-9.4612c0-0.29381 0.28676-0.53322 0.64552-0.53322h6.316c0.35876 0 0.64552 0.23941 0.64552 0.53322v9.4612c0 0.29381-0.28676 0.52866-0.64552 0.52866h-6.316c-0.35876 0-0.64552-0.23485-0.64552-0.52866z" fill="#087e42" stroke-width="1.105"/>
+          <g transform="matrix(0 -.87506 1.0685 0 -11.484 17.615)" fill-opacity=".66667">
+            <path d="m8.0662 14.676v0.0026l2.1249-0.0026z" fill="#087e42" stroke-width=".94575"/>
+            <rect class="success" x="4.7749" y="14.677" width="5.4" height="7.122" fill="#087e42" fill-opacity="1" stroke-linecap="round" stroke-width="4.346"/>
+            <path class="info" d="m9.5208 15.739h0.02672l1.6775 2.7733 4.4713-1.6614-4.8483 3.8879-1.6804-2.7759-4.4713 1.6614z" fill="#174579" fill-opacity="1" opacity="1" stroke-width=".38" stroke="#ffffff" stroke-linejoin="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">battery-level-50-charging</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>

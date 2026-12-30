@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <g xmlns="http://www.w3.org/2000/svg" id="status-art">
+      <defs>
+        <linearGradient id="bin" x2="0" y2="1">
+          <stop stop-color="#908e8c"/>
+          <stop offset="1" stop-color="#cecccb"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="8" cy="2.6" rx="6.2" ry="1.8" fill="#52514f"/>
+      <path d="M3 3L4 1L6 2L7 .3L11 1L12 3L13 2V5H3Z" fill="#f8f8f8" fill-rule="evenodd"/>
+      <path d="M1.8 2.6Q8 6 14.2 2.6L12.4 14Q8 16.5 3.6 14Z" fill="url(#bin)" fill-rule="evenodd"/>
+      <g transform="rotate(0 8 9)">
+        <path d="M5.8 7.2L7 5.2H9L10.2 7L11 6.5L10.5 8.6L8.4 8.1L9 7.7L8 6.1L7 7.9Z" fill="#228121" fill-rule="evenodd"/>
+      </g>
+      <g transform="rotate(120 8 9)">
+        <path d="M5.8 7.2L7 5.2H9L10.2 7L11 6.5L10.5 8.6L8.4 8.1L9 7.7L8 6.1L7 7.9Z" fill="#228121" fill-rule="evenodd"/>
+      </g>
+      <g transform="rotate(240 8 9)">
+        <path d="M5.8 7.2L7 5.2H9L10.2 7L11 6.5L10.5 8.6L8.4 8.1L9 7.7L8 6.1L7 7.9Z" fill="#228121" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">status</text>
+    <text inkscape:label="icon-name" x="100">user-trash-full</text>
+    <rect id="rect8x8" inkscape:label="8x8" x="320" y="268" width="8" height="8"/>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#status-art" transform="translate(320 268) scale(0.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 236) scale(1)"/>
+    <use xlink:href="#status-art" transform="translate(320 188) scale(1.5)"/>
+    <use xlink:href="#status-art" transform="translate(320 132) scale(2)"/>
+    <use xlink:href="#status-art" transform="translate(320 60) scale(3)"/>
+    <use xlink:href="#status-art" transform="translate(24 28) scale(16)"/>
+  </g>
+</svg>
