@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#5165a6"/>
+      <stop offset="1" stop-color="#5165a6"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <rect x="20" y="16" width="20" height="20" rx="3" transform="rotate(-12 30 26)" opacity=".55"/>
+      <rect x="26" y="20" width="21" height="19" rx="3"/>
+      <path d="M36 22l2 5h5l-4 4 1 5-4-3-5 3 2-5-5-4h6Z" fill="#5165a6"/>
+    </g>
+    <path d="M25.863 50.938H23.512L23.141 52H21.629L23.789 46.168H25.582L27.742 52H26.23ZM23.887 49.855H25.484L24.688 47.535ZM28.516 46.168H31.012Q32.125 46.168 32.721 46.662Q33.316 47.156 33.316 48.07Q33.316 48.988 32.721 49.482Q32.125 49.977 31.012 49.977H30.02V52H28.516ZM30.02 47.258V48.887H30.852Q31.289 48.887 31.527 48.674Q31.766 48.461 31.766 48.07Q31.766 47.68 31.527 47.469Q31.289 47.258 30.852 47.258ZM34.379 46.168H35.883V48.297L38.051 46.168H39.797L36.988 48.93L40.086 52H38.203L35.883 49.703V52H34.379ZM45.82 51.566Q45.258 51.84 44.652 51.977Q44.047 52.113 43.402 52.113Q41.945 52.113 41.094 51.299Q40.242 50.484 40.242 49.09Q40.242 47.68 41.109 46.871Q41.977 46.062 43.484 46.062Q44.066 46.062 44.6 46.172Q45.133 46.281 45.605 46.496V47.703Q45.117 47.426 44.635 47.289Q44.152 47.152 43.668 47.152Q42.77 47.152 42.283 47.654Q41.797 48.156 41.797 49.09Q41.797 50.016 42.266 50.52Q42.734 51.023 43.598 51.023Q43.832 51.023 44.033 50.994Q44.234 50.965 44.395 50.902V49.77H43.477V48.762H45.82Z" aria-label="APKG" id="format-label" fill="white"/>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">application-x-apkg</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

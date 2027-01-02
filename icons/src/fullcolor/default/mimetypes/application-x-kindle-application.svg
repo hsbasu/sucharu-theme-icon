@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#cf741c"/>
+      <stop offset="1" stop-color="#cf741c"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <path d="M21 17q6-3 12 1v21q-6-4-12-1zm26 0q-6-3-12 1v21q6-4 12-1z"/>
+    </g>
+    <path d="M23.852 47.626H24.979V49.223L26.605 47.626H27.915L25.809 49.697L28.132 52H26.72L24.979 50.277V52H23.852ZM28.454 48.719H29.503V52H28.454ZM28.454 47.441H29.503V48.297H28.454ZM33.81 50.002V52H32.755V51.675V50.471Q32.755 50.046 32.736 49.885Q32.717 49.724 32.67 49.647Q32.608 49.545 32.503 49.488Q32.397 49.431 32.263 49.431Q31.935 49.431 31.747 49.684Q31.56 49.938 31.56 50.386V52H30.511V48.719H31.56V49.199Q31.797 48.912 32.063 48.776Q32.33 48.64 32.652 48.64Q33.221 48.64 33.515 48.988Q33.81 49.337 33.81 50.002ZM37.015 49.199V47.441H38.069V52H37.015V51.525Q36.798 51.815 36.537 51.95Q36.276 52.085 35.934 52.085Q35.327 52.085 34.938 51.603Q34.548 51.121 34.548 50.362Q34.548 49.604 34.938 49.122Q35.327 48.64 35.934 48.64Q36.273 48.64 36.536 48.776Q36.798 48.912 37.015 49.199ZM36.323 51.323Q36.66 51.323 36.837 51.077Q37.015 50.831 37.015 50.362Q37.015 49.894 36.837 49.647Q36.66 49.401 36.323 49.401Q35.989 49.401 35.812 49.647Q35.635 49.894 35.635 50.362Q35.635 50.831 35.812 51.077Q35.989 51.323 36.323 51.323ZM39.077 47.441H40.126V52H39.077ZM44.409 50.351V50.649H41.957Q41.995 51.019 42.224 51.203Q42.452 51.388 42.862 51.388Q43.193 51.388 43.541 51.29Q43.888 51.191 44.254 50.992V51.801Q43.882 51.941 43.51 52.013Q43.138 52.085 42.766 52.085Q41.875 52.085 41.381 51.632Q40.888 51.18 40.888 50.362Q40.888 49.56 41.373 49.1Q41.857 48.64 42.707 48.64Q43.48 48.64 43.945 49.105Q44.409 49.571 44.409 50.351ZM43.331 50.002Q43.331 49.703 43.157 49.52Q42.982 49.337 42.701 49.337Q42.396 49.337 42.206 49.508Q42.016 49.68 41.969 50.002Z" aria-label="Kindle" id="format-label" fill="white"/>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">application-x-kindle-application</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

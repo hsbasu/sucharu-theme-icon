@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#147c4a"/>
+      <stop offset="1" stop-color="#147c4a"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <path d="M21 16h26v22H21zm0 7h26m-26 7h26M30 16v22m8-22v22" fill="none" stroke="white" stroke-width="2"/>
+    </g>
+    <path d="M29.471 49.023 31.494 52H29.928L28.564 50.008L27.213 52H25.639L27.662 49.023L25.717 46.168H27.287L28.564 48.047L29.838 46.168H31.416ZM32.389 46.168H33.893V50.863H36.533V52H32.389ZM41.545 46.352V47.586Q41.064 47.371 40.607 47.262Q40.15 47.152 39.744 47.152Q39.205 47.152 38.947 47.301Q38.689 47.449 38.689 47.762Q38.689 47.996 38.863 48.127Q39.037 48.258 39.494 48.352L40.135 48.48Q41.107 48.676 41.518 49.074Q41.928 49.473 41.928 50.207Q41.928 51.172 41.355 51.643Q40.783 52.113 39.607 52.113Q39.053 52.113 38.494 52.008Q37.936 51.902 37.377 51.695V50.426Q37.936 50.723 38.457 50.873Q38.979 51.023 39.463 51.023Q39.955 51.023 40.217 50.859Q40.479 50.695 40.479 50.391Q40.479 50.117 40.301 49.969Q40.123 49.82 39.592 49.703L39.01 49.574Q38.135 49.387 37.73 48.977Q37.326 48.566 37.326 47.871Q37.326 47 37.889 46.531Q38.451 46.062 39.506 46.062Q39.986 46.062 40.494 46.135Q41.002 46.207 41.545 46.352Z" aria-label="XLS" id="format-label" fill="white"/>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">wps-office-xls</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#2471a4"/>
+      <stop offset="1" stop-color="#2471a4"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <ellipse cx="34" cy="18" rx="11" ry="4"/>
+      <path d="M23 21q11 7 22 0v5q-11 8-22 0Z"/>
+      <path d="M23 28q11 7 22 0v5q-11 8-22 0Z"/>
+      <path d="M23 35q11 7 22 0v5q-11 8-22 0Z"/>
+    </g>
+    <path d="M26.475 47.764V48.689Q26.115 48.528 25.772 48.446Q25.429 48.364 25.125 48.364Q24.72 48.364 24.527 48.476Q24.333 48.587 24.333 48.821Q24.333 48.997 24.464 49.095Q24.594 49.193 24.937 49.264L25.417 49.36Q26.147 49.507 26.455 49.806Q26.762 50.104 26.762 50.655Q26.762 51.379 26.333 51.732Q25.904 52.085 25.022 52.085Q24.606 52.085 24.187 52.006Q23.768 51.927 23.349 51.771V50.819Q23.768 51.042 24.159 51.155Q24.55 51.268 24.914 51.268Q25.283 51.268 25.479 51.145Q25.675 51.021 25.675 50.793Q25.675 50.588 25.542 50.477Q25.409 50.365 25.01 50.277L24.574 50.181Q23.917 50.04 23.614 49.732Q23.311 49.425 23.311 48.903Q23.311 48.25 23.733 47.898Q24.155 47.547 24.946 47.547Q25.306 47.547 25.687 47.601Q26.068 47.655 26.475 47.764ZM29.871 52.079H29.783Q28.702 52.079 28.101 51.481Q27.5 50.884 27.5 49.817Q27.5 48.754 28.1 48.15Q28.699 47.547 29.75 47.547Q30.814 47.547 31.407 48.145Q32 48.742 32 49.817Q32 50.556 31.686 51.089Q31.371 51.622 30.779 51.892L31.661 52.876H30.585ZM29.75 48.364Q29.235 48.364 28.951 48.745Q28.667 49.126 28.667 49.817Q28.667 50.521 28.945 50.894Q29.223 51.268 29.75 51.268Q30.269 51.268 30.553 50.887Q30.837 50.506 30.837 49.817Q30.837 49.126 30.553 48.745Q30.269 48.364 29.75 48.364ZM32.853 47.626H33.981V51.147H35.961V52H32.853ZM36.629 48.719H37.678V52H36.629ZM36.629 47.441H37.678V48.297H36.629ZM39.832 47.787V48.719H40.913V49.469H39.832V50.86Q39.832 51.089 39.922 51.169Q40.013 51.25 40.283 51.25H40.822V52H39.922Q39.301 52 39.042 51.741Q38.783 51.481 38.783 50.86V49.469H38.261V48.719H38.783V47.787ZM44.83 50.351V50.649H42.377Q42.416 51.019 42.644 51.203Q42.873 51.388 43.283 51.388Q43.614 51.388 43.961 51.29Q44.308 51.191 44.674 50.992V51.801Q44.302 51.941 43.93 52.013Q43.558 52.085 43.186 52.085Q42.295 52.085 41.802 51.632Q41.308 51.18 41.308 50.362Q41.308 49.56 41.793 49.1Q42.278 48.64 43.127 48.64Q43.901 48.64 44.365 49.105Q44.83 49.571 44.83 50.351ZM43.751 50.002Q43.751 49.703 43.577 49.52Q43.403 49.337 43.122 49.337Q42.817 49.337 42.626 49.508Q42.436 49.68 42.389 50.002Z" aria-label="SQLite" id="format-label" fill="white"/>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">application-x-sqlite</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

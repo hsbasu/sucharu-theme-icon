@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#1780ad"/>
+      <stop offset="1" stop-color="#1780ad"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <path d="M19 14v25h30ZM25 27l8 7h-8Z" fill-rule="evenodd" fill="white"/>
+      <path d="M22 16l27 22M26 19l-2 3m7 1-2 3m7 1-2 3m7 1-2 3" stroke="#d4ffad" stroke-width="1.3"/>
+    </g>
+    <path d="M27.047 51.566Q26.484 51.84 25.879 51.977Q25.273 52.113 24.629 52.113Q23.172 52.113 22.32 51.299Q21.469 50.484 21.469 49.09Q21.469 47.68 22.336 46.871Q23.203 46.062 24.711 46.062Q25.293 46.062 25.826 46.172Q26.359 46.281 26.832 46.496V47.703Q26.344 47.426 25.861 47.289Q25.379 47.152 24.895 47.152Q23.996 47.152 23.51 47.654Q23.023 48.156 23.023 49.09Q23.023 50.016 23.492 50.52Q23.961 51.023 24.824 51.023Q25.059 51.023 25.26 50.994Q25.461 50.965 25.621 50.902V49.77H24.703V48.762H27.047ZM28.309 45.922H29.707V52H28.309ZM33.012 50.031Q32.574 50.031 32.354 50.18Q32.133 50.328 32.133 50.617Q32.133 50.883 32.311 51.033Q32.488 51.184 32.805 51.184Q33.199 51.184 33.469 50.9Q33.738 50.617 33.738 50.191V50.031ZM35.148 49.504V52H33.738V51.352Q33.457 51.75 33.105 51.932Q32.754 52.113 32.25 52.113Q31.57 52.113 31.146 51.717Q30.723 51.32 30.723 50.688Q30.723 49.918 31.252 49.559Q31.781 49.199 32.914 49.199H33.738V49.09Q33.738 48.758 33.477 48.604Q33.215 48.449 32.66 48.449Q32.211 48.449 31.824 48.539Q31.438 48.629 31.105 48.809V47.742Q31.555 47.633 32.008 47.576Q32.461 47.52 32.914 47.52Q34.098 47.52 34.623 47.986Q35.148 48.453 35.148 49.504ZM39.426 48.266V45.922H40.832V52H39.426V51.367Q39.137 51.754 38.789 51.934Q38.441 52.113 37.984 52.113Q37.176 52.113 36.656 51.471Q36.137 50.828 36.137 49.816Q36.137 48.805 36.656 48.162Q37.176 47.52 37.984 47.52Q38.438 47.52 38.787 47.701Q39.137 47.883 39.426 48.266ZM38.504 51.098Q38.953 51.098 39.189 50.77Q39.426 50.441 39.426 49.816Q39.426 49.191 39.189 48.863Q38.953 48.535 38.504 48.535Q38.059 48.535 37.822 48.863Q37.586 49.191 37.586 49.816Q37.586 50.441 37.822 50.77Q38.059 51.098 38.504 51.098ZM46.543 49.801V50.199H43.273Q43.324 50.691 43.629 50.938Q43.934 51.184 44.48 51.184Q44.922 51.184 45.385 51.053Q45.848 50.922 46.336 50.656V51.734Q45.84 51.922 45.344 52.018Q44.848 52.113 44.352 52.113Q43.164 52.113 42.506 51.51Q41.848 50.906 41.848 49.816Q41.848 48.746 42.494 48.133Q43.141 47.52 44.273 47.52Q45.305 47.52 45.924 48.141Q46.543 48.762 46.543 49.801ZM45.105 49.336Q45.105 48.938 44.873 48.693Q44.641 48.449 44.266 48.449Q43.859 48.449 43.605 48.678Q43.352 48.906 43.289 49.336Z" aria-label="Glade" id="format-label" fill="white"/>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">application-x-glade</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

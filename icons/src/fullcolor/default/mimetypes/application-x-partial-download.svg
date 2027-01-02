@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#55738a"/>
+      <stop offset="1" stop-color="#55738a"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <g clip-path="url(#glyph-bounds)">
+        <g transform="matrix(4.817859400888034 0 0 4.817859400888034 -10.61538461538462 -10.945054945054945)" fill="black">
+          <path d="m8.7472698 4.8803124v1.0583334h1.0583334v-1.0583334zm0 1.6469281v1.0583334h1.0583334v-1.0583334zm-0.9673828 1.1802896-0.7482747 0.7482748 2.2448242 2.2453411 2.2453415-2.2453411-0.748275-0.7482748-1.4970665 1.4965495z" style="fill:#ffffff;paint-order:stroke fill markers"/>
+        </g>
+      </g>
+    </g>
+    <path d="M22.898 46.168H25.395Q26.508 46.168 27.104 46.662Q27.699 47.156 27.699 48.07Q27.699 48.988 27.104 49.482Q26.508 49.977 25.395 49.977H24.402V52H22.898ZM24.402 47.258V48.887H25.234Q25.672 48.887 25.91 48.674Q26.148 48.461 26.148 48.07Q26.148 47.68 25.91 47.469Q25.672 47.258 25.234 47.258ZM32.301 50.938H29.949L29.578 52H28.066L30.227 46.168H32.02L34.18 52H32.668ZM30.324 49.855H31.922L31.125 47.535ZM37.09 48.754Q37.562 48.754 37.768 48.578Q37.973 48.402 37.973 48Q37.973 47.602 37.768 47.43Q37.562 47.258 37.09 47.258H36.457V48.754ZM36.457 49.793V52H34.953V46.168H37.25Q38.402 46.168 38.939 46.555Q39.477 46.941 39.477 47.777Q39.477 48.355 39.197 48.727Q38.918 49.098 38.355 49.273Q38.664 49.344 38.908 49.592Q39.152 49.84 39.402 50.344L40.219 52H38.617L37.906 50.551Q37.691 50.113 37.471 49.953Q37.25 49.793 36.883 49.793ZM40.418 46.168H45.793V47.305H43.859V52H42.355V47.305H40.418Z" aria-label="PART" id="format-label" fill="white"/>
+    <clipPath id="glyph-bounds">
+      <rect x="19.0" y="12.0" width="30.0" height="29.0"/>
+    </clipPath>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">application-x-partial-download</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

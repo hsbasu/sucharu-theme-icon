@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#479137"/>
+      <stop offset="1" stop-color="#479137"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <path d="M20 17h15v3H20zm0 7h13v3H20zm0 7h10v3H20zM39 15l11 3v5l-8-3v15h-3Z"/>
+      <ellipse cx="37" cy="35" rx="5" ry="4"/>
+    </g>
+    <path d="M25.16 46.352V47.586Q24.68 47.371 24.223 47.262Q23.766 47.152 23.359 47.152Q22.82 47.152 22.562 47.301Q22.305 47.449 22.305 47.762Q22.305 47.996 22.479 48.127Q22.652 48.258 23.109 48.352L23.75 48.48Q24.723 48.676 25.133 49.074Q25.543 49.473 25.543 50.207Q25.543 51.172 24.971 51.643Q24.398 52.113 23.223 52.113Q22.668 52.113 22.109 52.008Q21.551 51.902 20.992 51.695V50.426Q21.551 50.723 22.072 50.873Q22.594 51.023 23.078 51.023Q23.57 51.023 23.832 50.859Q24.094 50.695 24.094 50.391Q24.094 50.117 23.916 49.969Q23.738 49.82 23.207 49.703L22.625 49.574Q21.75 49.387 21.346 48.977Q20.941 48.566 20.941 47.871Q20.941 47 21.504 46.531Q22.066 46.062 23.121 46.062Q23.602 46.062 24.109 46.135Q24.617 46.207 25.16 46.352ZM30.855 48.352Q31.121 47.945 31.486 47.732Q31.852 47.52 32.289 47.52Q33.043 47.52 33.438 47.984Q33.832 48.449 33.832 49.336V52H32.426V49.719Q32.43 49.668 32.432 49.613Q32.434 49.559 32.434 49.457Q32.434 48.992 32.297 48.783Q32.16 48.574 31.855 48.574Q31.457 48.574 31.24 48.902Q31.023 49.23 31.016 49.852V52H29.609V49.719Q29.609 48.992 29.484 48.783Q29.359 48.574 29.039 48.574Q28.637 48.574 28.418 48.904Q28.199 49.234 28.199 49.848V52H26.793V47.625H28.199V48.266Q28.457 47.895 28.791 47.707Q29.125 47.52 29.527 47.52Q29.98 47.52 30.328 47.738Q30.676 47.957 30.855 48.352ZM37.098 50.031Q36.66 50.031 36.439 50.18Q36.219 50.328 36.219 50.617Q36.219 50.883 36.396 51.033Q36.574 51.184 36.891 51.184Q37.285 51.184 37.555 50.9Q37.824 50.617 37.824 50.191V50.031ZM39.234 49.504V52H37.824V51.352Q37.543 51.75 37.191 51.932Q36.84 52.113 36.336 52.113Q35.656 52.113 35.232 51.717Q34.809 51.32 34.809 50.688Q34.809 49.918 35.338 49.559Q35.867 49.199 37 49.199H37.824V49.09Q37.824 48.758 37.562 48.604Q37.301 48.449 36.746 48.449Q36.297 48.449 35.91 48.539Q35.523 48.629 35.191 48.809V47.742Q35.641 47.633 36.094 47.576Q36.547 47.52 37 47.52Q38.184 47.52 38.709 47.986Q39.234 48.453 39.234 49.504ZM43.785 48.816Q43.602 48.73 43.42 48.689Q43.238 48.648 43.055 48.648Q42.516 48.648 42.225 48.994Q41.934 49.34 41.934 49.984V52H40.535V47.625H41.934V48.344Q42.203 47.914 42.553 47.717Q42.902 47.52 43.391 47.52Q43.461 47.52 43.543 47.525Q43.625 47.531 43.781 47.551ZM46.008 46.383V47.625H47.449V48.625H46.008V50.48Q46.008 50.785 46.129 50.893Q46.25 51 46.609 51H47.328V52H46.129Q45.301 52 44.955 51.654Q44.609 51.309 44.609 50.48V48.625H43.914V47.625H44.609V46.383Z" aria-label="Smart" id="format-label" fill="white"/>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">audio-x-smart-playlist</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

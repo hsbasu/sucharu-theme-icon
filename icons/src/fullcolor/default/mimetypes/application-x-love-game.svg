@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Pictogram adapted from Kora, GPL-3.0: application-x-love-game.svg -->
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#e3376b"/>
+      <stop offset="1" stop-color="#e3376b"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <g clip-path="url(#glyph-bounds)">
+        <g transform="matrix(1.045045045045045 0 0 1.045045045045045 0.689189189189193 -4.45945945945946)" style="clip-rule:evenodd;fill-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" fill="black">
+          <path d="m21.401 25.997c2.3-5.266 8.665-3.991 10.572-0.378 1.745-3.588 8.508-5.446 10.572 0.372 2.5 7.728-5.906 11.956-10.586 17.085-4.581-4.937-13.06-9.222-10.558-17.079z" style="fill-rule:nonzero;fill:#fff"/>
+          <circle cx="25.901" cy="18" r="2" style="fill:#fff"/>
+          <circle cx="37.901" cy="18" r="2" style="fill:#fff"/>
+          <rect x="23.768" y="52.247" width=".903" height="7.5" style="fill-rule:nonzero;fill:#fff"/>
+          <path d="m25.873 57.057c0-0.518 0.101-0.984 0.303-1.397 0.205-0.413 0.488-0.732 0.849-0.957 0.365-0.225 0.78-0.337 1.245-0.337 0.72 0 1.301 0.249 1.743 0.747 0.446 0.498 0.669 1.161 0.669 1.987v0.064c0 0.514-0.099 0.977-0.297 1.387-0.196 0.407-0.477 0.724-0.845 0.952-0.365 0.228-0.785 0.342-1.26 0.342-0.716 0-1.297-0.249-1.743-0.747-0.443-0.499-0.664-1.158-0.664-1.978v-0.063zm0.908 0.107c0 0.586 0.135 1.056 0.405 1.411 0.274 0.355 0.638 0.532 1.094 0.532 0.459 0 0.824-0.179 1.094-0.537 0.27-0.361 0.405-0.866 0.405-1.513 0-0.58-0.138-1.049-0.415-1.407-0.273-0.361-0.638-0.542-1.094-0.542-0.446 0-0.805 0.178-1.079 0.533-0.273 0.354-0.41 0.862-0.41 1.523z" style="fill-rule:nonzero;fill:#fff"/>
+          <path d="m33.48 58.521l1.309-4.057h0.923l-1.895 5.283h-0.688l-1.914-5.283h0.923l1.342 4.057z" style="fill-rule:nonzero;fill:#fff"/>
+          <path d="m38.715 59.845c-0.716 0-1.299-0.235-1.748-0.704-0.45-0.472-0.674-1.101-0.674-1.889v-0.166c0-0.524 0.099-0.991 0.298-1.402 0.201-0.413 0.481-0.735 0.839-0.966 0.362-0.235 0.752-0.352 1.172-0.352 0.687 0 1.221 0.226 1.602 0.679 0.381 0.452 0.571 1.1 0.571 1.943v0.376h-3.579c0.013 0.521 0.164 0.943 0.454 1.265 0.293 0.319 0.664 0.478 1.113 0.478 0.319 0 0.59-0.065 0.811-0.195s0.415-0.303 0.581-0.518l0.552 0.43c-0.443 0.68-1.107 1.021-1.992 1.021zm-0.113-4.737c-0.364 0-0.67 0.134-0.918 0.401-0.247 0.263-0.4 0.634-0.459 1.113h2.647v-0.068c-0.026-0.459-0.15-0.814-0.371-1.065-0.222-0.254-0.521-0.381-0.899-0.381z" style="fill-rule:nonzero;fill:#fff"/>
+        </g>
+      </g>
+    </g>
+    <path d="M22.957 46.168H24.461V50.863H27.102V52H22.957ZM30.719 47.152Q30.031 47.152 29.652 47.66Q29.273 48.168 29.273 49.09Q29.273 50.008 29.652 50.516Q30.031 51.023 30.719 51.023Q31.41 51.023 31.789 50.516Q32.168 50.008 32.168 49.09Q32.168 48.168 31.789 47.66Q31.41 47.152 30.719 47.152ZM30.719 46.062Q32.125 46.062 32.922 46.867Q33.719 47.672 33.719 49.09Q33.719 50.504 32.922 51.309Q32.125 52.113 30.719 52.113Q29.316 52.113 28.518 51.309Q27.719 50.504 27.719 49.09Q27.719 47.672 28.518 46.867Q29.316 46.062 30.719 46.062ZM29.488 44.582H30.406V45.543H29.488ZM31.031 44.582H31.949V45.543H31.031ZM34.16 46.168H35.672L37.219 50.473L38.762 46.168H40.273L38.113 52H36.32ZM41.047 46.168H45.105V47.305H42.551V48.391H44.953V49.527H42.551V50.863H45.191V52H41.047Z" aria-label="LÖVE" id="format-label" fill="white"/>
+    <clipPath id="glyph-bounds">
+      <rect x="19.0" y="12.0" width="30.0" height="29.0"/>
+    </clipPath>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">application-x-love-game</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>

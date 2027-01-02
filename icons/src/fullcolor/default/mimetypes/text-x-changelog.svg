@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#415275"/>
+      <stop offset="1" stop-color="#415275"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <g id="sheet">
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+      <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+      <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+    </g>
+    <g fill="white" id="pictogram">
+      <rect x="17" y="11" width="34" height="31" rx="4" fill="#213346"/>
+      <g clip-path="url(#glyph-bounds)">
+        <g transform="matrix(5.282231391335074 0 0 5.282231391335074 -15.090361445783138 -13.85542168674699)" fill="black">
+          <g transform="translate(0,-280.06665)">
+            <g transform="matrix(.26458334 0 0 .28188398 2.8614404 280.92965)" style="stroke-width:.96882659">
+              <g transform="translate(0 -.28398924)" style="stroke-width:.96882659">
+                <path d="m14.246532 14.89774h20v1h-20z" style="fill:#00ffff;stroke-width:.81032687"/>
+                <path d="m14.246532 17.721088h8v1h-8z" style="fill:#00ffff;stroke-width:.81032687"/>
+              </g>
+              <g transform="translate(0,7.03413)" style="fill:#ffccaa;stroke-width:.96882659">
+                <path d="m14.246532 14.89774h20v1h-20z" style="fill:#ffccaa;stroke-width:.81032687"/>
+                <path d="m14.246532 17.721088h8v1h-8z" style="fill:#ffccaa;stroke-width:.81032687"/>
+              </g>
+              <g transform="translate(0,14.665162)" style="fill:#2dea43;stroke-width:.96882659">
+                <path d="m14.246532 14.89774h20v1h-20z" style="fill:#2dea43;stroke-width:.81032687"/>
+                <path d="m14.246532 17.721088h8v1h-8z" style="fill:#2dea43;stroke-width:.81032687"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <path d="M23.844 51.68Q23.43 51.895 22.98 52.004Q22.531 52.113 22.043 52.113Q20.586 52.113 19.734 51.299Q18.883 50.484 18.883 49.09Q18.883 47.691 19.734 46.877Q20.586 46.062 22.043 46.062Q22.531 46.062 22.98 46.172Q23.43 46.281 23.844 46.496V47.703Q23.426 47.418 23.02 47.285Q22.613 47.152 22.164 47.152Q21.359 47.152 20.898 47.668Q20.438 48.184 20.438 49.09Q20.438 49.992 20.898 50.508Q21.359 51.023 22.164 51.023Q22.613 51.023 23.02 50.891Q23.426 50.758 23.844 50.473ZM25.09 46.168H26.594V48.391H28.812V46.168H30.316V52H28.812V49.527H26.594V52H25.09ZM31.785 46.168H33.289V50.863H35.93V52H31.785ZM39.547 47.152Q38.859 47.152 38.48 47.66Q38.102 48.168 38.102 49.09Q38.102 50.008 38.48 50.516Q38.859 51.023 39.547 51.023Q40.238 51.023 40.617 50.516Q40.996 50.008 40.996 49.09Q40.996 48.168 40.617 47.66Q40.238 47.152 39.547 47.152ZM39.547 46.062Q40.953 46.062 41.75 46.867Q42.547 47.672 42.547 49.09Q42.547 50.504 41.75 51.309Q40.953 52.113 39.547 52.113Q38.145 52.113 37.346 51.309Q36.547 50.504 36.547 49.09Q36.547 47.672 37.346 46.867Q38.145 46.062 39.547 46.062ZM48.926 51.566Q48.363 51.84 47.758 51.977Q47.152 52.113 46.508 52.113Q45.051 52.113 44.199 51.299Q43.348 50.484 43.348 49.09Q43.348 47.68 44.215 46.871Q45.082 46.062 46.59 46.062Q47.172 46.062 47.705 46.172Q48.238 46.281 48.711 46.496V47.703Q48.223 47.426 47.74 47.289Q47.258 47.152 46.773 47.152Q45.875 47.152 45.389 47.654Q44.902 48.156 44.902 49.09Q44.902 50.016 45.371 50.52Q45.84 51.023 46.703 51.023Q46.938 51.023 47.139 50.994Q47.34 50.965 47.5 50.902V49.77H46.582V48.762H48.926Z" aria-label="CHLOG" id="format-label" fill="white"/>
+    <clipPath id="glyph-bounds">
+      <rect x="19.0" y="12.0" width="30.0" height="29.0"/>
+    </clipPath>
+    <g id="mimetype">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram"/>
+      <use xlink:href="#format-label"/>
+    </g>
+    <g id="compact">
+      <use xlink:href="#sheet"/>
+      <use xlink:href="#pictogram" transform="translate(-6.8 -1.8) scale(1.2)"/>
+    </g>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Baseplate" style="display:none">
+    <text inkscape:label="context">mimetypes</text>
+    <text inkscape:label="icon-name" x="100">text-x-changelog</text>
+    <rect id="rect16x16" inkscape:label="16x16" x="320" y="236" width="16" height="16"/>
+    <rect id="rect24x24" inkscape:label="24x24" x="320" y="188" width="24" height="24"/>
+    <rect id="rect32x32" inkscape:label="32x32" x="320" y="132" width="32" height="32"/>
+    <rect id="rect48x48" inkscape:label="48x48" x="320" y="60" width="48" height="48"/>
+    <rect id="rect256x256" inkscape:label="256x256" x="24" y="28" width="256" height="256"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Icon">
+    <use xlink:href="#compact" transform="translate(320 236) scale(0.25)"/>
+    <use xlink:href="#compact" transform="translate(320 188) scale(0.375)"/>
+    <use xlink:href="#mimetype" transform="translate(320 132) scale(0.5)"/>
+    <use xlink:href="#mimetype" transform="translate(320 60) scale(0.75)"/>
+    <use xlink:href="#mimetype" transform="translate(24 28) scale(4)"/>
+  </g>
+</svg>
