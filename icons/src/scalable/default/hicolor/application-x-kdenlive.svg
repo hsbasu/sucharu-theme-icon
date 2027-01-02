@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#257aaf"/>
+      <stop offset="1" stop-color="#257aaf"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M20 15h28v23H20Z M30 21v11l10-5.5Z" fill-rule="evenodd"/>
+    <path d="M21 18h26M21 35h26" stroke="#257aaf" stroke-dasharray="3 2" stroke-width="2"/>
+  </g>
+  <path d="M22.234 46.168H23.738V48.297L25.906 46.168H27.652L24.844 48.93L27.941 52H26.059L23.738 49.703V52H22.234ZM29.938 47.305V50.863H30.477Q31.398 50.863 31.885 50.406Q32.371 49.949 32.371 49.078Q32.371 48.211 31.887 47.758Q31.402 47.305 30.477 47.305ZM28.434 46.168H30.02Q31.348 46.168 31.998 46.357Q32.648 46.547 33.113 47Q33.523 47.395 33.723 47.91Q33.922 48.426 33.922 49.078Q33.922 49.738 33.723 50.256Q33.523 50.773 33.113 51.168Q32.645 51.621 31.988 51.811Q31.332 52 30.02 52H28.434ZM35.074 46.168H39.133V47.305H36.578V48.391H38.98V49.527H36.578V50.863H39.219V52H35.074ZM40.539 46.168H42.219L44.34 50.168V46.168H45.766V52H44.086L41.965 48V52H40.539Z" aria-label="KDEN" id="format-label" fill="white"/>
+</svg>

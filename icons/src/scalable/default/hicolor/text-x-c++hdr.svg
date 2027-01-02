@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#aa611c"/>
+      <stop offset="1" stop-color="#aa611c"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M17.696 23.794H20.328V27.684H24.211V23.794H26.843V34H24.211V29.673H20.328V34H17.696ZM34.807 25.223V28.805H38.375V30.418H34.807V34H33.18V30.418H29.611V28.805H33.18V25.223ZM46.537 25.223V28.805H50.105V30.418H46.537V34H44.91V30.418H41.342V28.805H44.91V25.223Z" fill="white" aria-label="H++"/>
+  </g>
+  <path d="M25.523 46.168H27.027V48.391H29.246V46.168H30.75V52H29.246V49.527H27.027V52H25.523ZM32.219 46.168H34.715Q35.828 46.168 36.424 46.662Q37.02 47.156 37.02 48.07Q37.02 48.988 36.424 49.482Q35.828 49.977 34.715 49.977H33.723V52H32.219ZM33.723 47.258V48.887H34.555Q34.992 48.887 35.23 48.674Q35.469 48.461 35.469 48.07Q35.469 47.68 35.23 47.469Q34.992 47.258 34.555 47.258ZM38.082 46.168H40.578Q41.691 46.168 42.287 46.662Q42.883 47.156 42.883 48.07Q42.883 48.988 42.287 49.482Q41.691 49.977 40.578 49.977H39.586V52H38.082ZM39.586 47.258V48.887H40.418Q40.855 48.887 41.094 48.674Q41.332 48.461 41.332 48.07Q41.332 47.68 41.094 47.469Q40.855 47.258 40.418 47.258Z" aria-label="HPP" id="format-label" fill="white"/>
+</svg>

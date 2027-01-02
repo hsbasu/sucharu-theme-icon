@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#ca8116"/>
+      <stop offset="1" stop-color="#ca8116"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M16 28h6l4-13 6 23 5-17 4 11 3-7 3 3h5" fill="none" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <path d="M28.17 47.152Q27.482 47.152 27.104 47.66Q26.725 48.168 26.725 49.09Q26.725 50.008 27.104 50.516Q27.482 51.023 28.17 51.023Q28.861 51.023 29.24 50.516Q29.619 50.008 29.619 49.09Q29.619 48.168 29.24 47.66Q28.861 47.152 28.17 47.152ZM28.17 46.062Q29.576 46.062 30.373 46.867Q31.17 47.672 31.17 49.09Q31.17 50.504 30.373 51.309Q29.576 52.113 28.17 52.113Q26.768 52.113 25.969 51.309Q25.17 50.504 25.17 49.09Q25.17 47.672 25.969 46.867Q26.768 46.062 28.17 46.062ZM31.611 46.168H33.123L34.67 50.473L36.213 46.168H37.725L35.564 52H33.771ZM38.498 46.168H42.557V47.305H40.002V48.391H42.404V49.527H40.002V52H38.498Z" aria-label="OVF" id="format-label" fill="white"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#ad7c12"/>
+      <stop offset="1" stop-color="#ad7c12"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M20 21l8 5 6-9 6 9 8-5-3 12H23zm4 14h20l-3 4H27Z"/>
+    <circle cx="20" cy="18" r="2"/>
+    <circle cx="34" cy="14" r="2"/>
+    <circle cx="48" cy="18" r="2"/>
+  </g>
+  <path d="M25.848 46.168H27.527L29.648 50.168V46.168H31.074V52H29.395L27.273 48V52H25.848ZM32.48 47.625H33.879V52H32.48ZM32.48 45.922H33.879V47.062H32.48ZM39.277 48.352Q39.543 47.945 39.908 47.732Q40.273 47.52 40.711 47.52Q41.465 47.52 41.859 47.984Q42.254 48.449 42.254 49.336V52H40.848V49.719Q40.852 49.668 40.854 49.613Q40.855 49.559 40.855 49.457Q40.855 48.992 40.719 48.783Q40.582 48.574 40.277 48.574Q39.879 48.574 39.662 48.902Q39.445 49.23 39.438 49.852V52H38.031V49.719Q38.031 48.992 37.906 48.783Q37.781 48.574 37.461 48.574Q37.059 48.574 36.84 48.904Q36.621 49.234 36.621 49.848V52H35.215V47.625H36.621V48.266Q36.879 47.895 37.213 47.707Q37.547 47.52 37.949 47.52Q38.402 47.52 38.75 47.738Q39.098 47.957 39.277 48.352Z" aria-label="Nim" id="format-label" fill="white"/>
+</svg>

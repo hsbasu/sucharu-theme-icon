@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#354caa"/>
+      <stop offset="1" stop-color="#354caa"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <circle cx="32" cy="28" r="12"/>
+    <circle cx="37" cy="23" r="4" fill="#354caa"/>
+    <circle cx="46" cy="14" r="4"/>
+  </g>
+  <path d="M26.639 46.168H28.143V50.863H30.783V52H26.639ZM31.627 50.297V47.625H33.033V48.062Q33.033 48.418 33.029 48.955Q33.025 49.492 33.025 49.672Q33.025 50.199 33.053 50.432Q33.08 50.664 33.146 50.77Q33.232 50.906 33.371 50.98Q33.51 51.055 33.689 51.055Q34.127 51.055 34.377 50.719Q34.627 50.383 34.627 49.785V47.625H36.025V52H34.627V51.367Q34.311 51.75 33.957 51.932Q33.604 52.113 33.178 52.113Q32.42 52.113 32.023 51.648Q31.627 51.184 31.627 50.297ZM39.33 50.031Q38.893 50.031 38.672 50.18Q38.451 50.328 38.451 50.617Q38.451 50.883 38.629 51.033Q38.807 51.184 39.123 51.184Q39.518 51.184 39.787 50.9Q40.057 50.617 40.057 50.191V50.031ZM41.467 49.504V52H40.057V51.352Q39.775 51.75 39.424 51.932Q39.072 52.113 38.568 52.113Q37.889 52.113 37.465 51.717Q37.041 51.32 37.041 50.688Q37.041 49.918 37.57 49.559Q38.1 49.199 39.232 49.199H40.057V49.09Q40.057 48.758 39.795 48.604Q39.533 48.449 38.979 48.449Q38.529 48.449 38.143 48.539Q37.756 48.629 37.424 48.809V47.742Q37.873 47.633 38.326 47.576Q38.779 47.52 39.232 47.52Q40.416 47.52 40.941 47.986Q41.467 48.453 41.467 49.504Z" aria-label="Lua" id="format-label" fill="white"/>
+</svg>

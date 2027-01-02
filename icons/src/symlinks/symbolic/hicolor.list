@@ -180,6 +180,8 @@ application-default-icon.svg cs-default-applications.svg
 application-default-icon.svg gnome-desktop-item-edit.svg
 application-default-icon.svg gnome-run.svg
 application-default-icon.svg gnome-settings-defaulg-applications.svg
+application-vnd.recordare.musicxml3.svg application-vnd.recordare.musicxml3+xml.svg
+application-x-php.svg text-x-php.svg
 application-x-yarock.svg yarock.svg
 applications-accessories.svg redhat-accessories.svg
 applications-accessories.svg xfce-utils.svg
@@ -1087,7 +1089,6 @@ gconf-editor.svg 2402_msiexec.0.svg
 gconf-editor.svg Veromix.svg
 gconf-editor.svg administration.svg
 gconf-editor.svg applets-template.svg
-gconf-editor.svg application-x-executable.svg
 gconf-editor.svg com.github.zren.commandoutput.svg
 gconf-editor.svg configurator.svg
 gconf-editor.svg cs-cat-hardware.svg
@@ -2441,7 +2442,6 @@ pomidor.svg org.gnome.Pomodoro.svg
 popcorn-time.svg popcorntime.svg
 postman.svg com.getpostman.Postman.svg
 powersploit.svg kali-powersploit.svg
-preferences-color.svg application-vnd.iccprofile.svg
 preferences-color.svg cinnamon-preferences-color.svg
 preferences-color.svg cs-cat-appearance.svg
 preferences-color.svg cs-color.svg

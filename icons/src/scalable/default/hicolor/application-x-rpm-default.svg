@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#cf3827"/>
+      <stop offset="1" stop-color="#cf3827"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M21 21l13-7 13 7-13 7zm0 3 12 6v12l-12-7zm26 0-12 6v12l12-7z"/>
+  </g>
+  <path d="M26.879 48.754Q27.352 48.754 27.557 48.578Q27.762 48.402 27.762 48Q27.762 47.602 27.557 47.43Q27.352 47.258 26.879 47.258H26.246V48.754ZM26.246 49.793V52H24.742V46.168H27.039Q28.191 46.168 28.729 46.555Q29.266 46.941 29.266 47.777Q29.266 48.355 28.986 48.727Q28.707 49.098 28.145 49.273Q28.453 49.344 28.697 49.592Q28.941 49.84 29.191 50.344L30.008 52H28.406L27.695 50.551Q27.48 50.113 27.26 49.953Q27.039 49.793 26.672 49.793ZM30.902 46.168H33.398Q34.512 46.168 35.107 46.662Q35.703 47.156 35.703 48.07Q35.703 48.988 35.107 49.482Q34.512 49.977 33.398 49.977H32.406V52H30.902ZM32.406 47.258V48.887H33.238Q33.676 48.887 33.914 48.674Q34.152 48.461 34.152 48.07Q34.152 47.68 33.914 47.469Q33.676 47.258 33.238 47.258ZM36.766 46.168H38.68L40.008 49.289L41.344 46.168H43.254V52H41.832V47.734L40.488 50.879H39.535L38.191 47.734V52H36.766Z" aria-label="RPM" id="format-label" fill="white"/>
+</svg>

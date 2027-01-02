@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#b4532f"/>
+      <stop offset="1" stop-color="#b4532f"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M21 25h21q0 12-10 12T21 25Zm1 14h23v2H22Z"/>
+    <path d="M42 26q11 0-2 8M30 22q-5-4 1-8m5 8q-4-4 2-10" stroke="white" stroke-width="2.2" fill="none"/>
+  </g>
+  <path d="M27.07 46.168H28.574V51.434Q28.574 52.523 27.982 53.062Q27.391 53.602 26.191 53.602H25.887V52.465H26.121Q26.59 52.465 26.83 52.203Q27.07 51.941 27.07 51.434ZM33.586 50.938H31.234L30.863 52H29.352L31.512 46.168H33.305L35.465 52H33.953ZM31.609 49.855H33.207L32.41 47.535ZM38.375 48.754Q38.848 48.754 39.053 48.578Q39.258 48.402 39.258 48Q39.258 47.602 39.053 47.43Q38.848 47.258 38.375 47.258H37.742V48.754ZM37.742 49.793V52H36.238V46.168H38.535Q39.688 46.168 40.225 46.555Q40.762 46.941 40.762 47.777Q40.762 48.355 40.482 48.727Q40.203 49.098 39.641 49.273Q39.949 49.344 40.193 49.592Q40.438 49.84 40.688 50.344L41.504 52H39.902L39.191 50.551Q38.977 50.113 38.756 49.953Q38.535 49.793 38.168 49.793Z" aria-label="JAR" id="format-label" fill="white"/>
+</svg>

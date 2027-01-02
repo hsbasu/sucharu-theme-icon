@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#713aba"/>
+      <stop offset="1" stop-color="#713aba"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M16 28h6l4-13 6 23 5-17 4 11 3-7 3 3h5" fill="none" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <path d="M24.746 46.168H26.25V48.391H28.469V46.168H29.973V52H28.469V49.527H26.25V52H24.746ZM32.945 47.305V50.863H33.484Q34.406 50.863 34.893 50.406Q35.379 49.949 35.379 49.078Q35.379 48.211 34.895 47.758Q34.41 47.305 33.484 47.305ZM31.441 46.168H33.027Q34.355 46.168 35.006 46.357Q35.656 46.547 36.121 47Q36.531 47.395 36.73 47.91Q36.93 48.426 36.93 49.078Q36.93 49.738 36.73 50.256Q36.531 50.773 36.121 51.168Q35.652 51.621 34.996 51.811Q34.34 52 33.027 52H31.441ZM39.586 47.305V50.863H40.125Q41.047 50.863 41.533 50.406Q42.02 49.949 42.02 49.078Q42.02 48.211 41.535 47.758Q41.051 47.305 40.125 47.305ZM38.082 46.168H39.668Q40.996 46.168 41.646 46.357Q42.297 46.547 42.762 47Q43.172 47.395 43.371 47.91Q43.57 48.426 43.57 49.078Q43.57 49.738 43.371 50.256Q43.172 50.773 42.762 51.168Q42.293 51.621 41.637 51.811Q40.98 52 39.668 52H38.082Z" aria-label="HDD" id="format-label" fill="white"/>
+</svg>

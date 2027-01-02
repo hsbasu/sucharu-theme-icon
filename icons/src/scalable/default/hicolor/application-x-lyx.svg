@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#1785b9"/>
+      <stop offset="1" stop-color="#1785b9"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M19.306 32V31.173H20.612V22.621H19.306V21.794H24.556V22.621H23.244V31.063H27.263V29.45H28.186V32ZM30.9 37V36.173H32.274V32.775L29.239 27.621H28.371V26.794H33.265V27.621H32.13L34.427 31.511L36.71 27.621H35.692V26.794H38.618V27.621H37.75L34.919 32.42V36.173H36.293V37ZM43.232 28.069 41.106 31.173H42.364V32H38.741V31.173H39.999L42.685 27.27L39.493 22.621H38.556V21.794H43.628V22.621H42.507L44.483 25.492L46.438 22.621H45.249V21.794H48.803V22.621H47.545L45.023 26.285L48.373 31.173H49.336V32H44.244V31.173H45.378Z" aria-label="LYX"/>
+  </g>
+  <path d="M26.494 46.168H27.998V50.863H30.639V52H26.494ZM30.955 47.625H32.354L33.529 50.594L34.529 47.625H35.928L34.088 52.414Q33.811 53.145 33.441 53.436Q33.072 53.727 32.467 53.727H31.658V52.809H32.096Q32.451 52.809 32.613 52.695Q32.775 52.582 32.865 52.289L32.904 52.168ZM40.057 49.023 42.08 52H40.514L39.15 50.008L37.799 52H36.225L38.248 49.023L36.303 46.168H37.873L39.15 48.047L40.424 46.168H42.002Z" aria-label="LyX" id="format-label" fill="white"/>
+</svg>

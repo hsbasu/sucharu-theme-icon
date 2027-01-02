@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#37495b"/>
+      <stop offset="1" stop-color="#37495b"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M22 18l10 9-10 9m11 0h14" stroke="white" stroke-width="3.5" fill="none"/>
+  </g>
+  <path d="M32.564 46.352V47.586Q32.084 47.371 31.627 47.262Q31.17 47.152 30.764 47.152Q30.225 47.152 29.967 47.301Q29.709 47.449 29.709 47.762Q29.709 47.996 29.883 48.127Q30.057 48.258 30.514 48.352L31.154 48.48Q32.127 48.676 32.537 49.074Q32.947 49.473 32.947 50.207Q32.947 51.172 32.375 51.643Q31.803 52.113 30.627 52.113Q30.072 52.113 29.514 52.008Q28.955 51.902 28.396 51.695V50.426Q28.955 50.723 29.477 50.873Q29.998 51.023 30.482 51.023Q30.975 51.023 31.236 50.859Q31.498 50.695 31.498 50.391Q31.498 50.117 31.32 49.969Q31.143 49.82 30.611 49.703L30.029 49.574Q29.154 49.387 28.75 48.977Q28.346 48.566 28.346 47.871Q28.346 47 28.908 46.531Q29.471 46.062 30.525 46.062Q31.006 46.062 31.514 46.135Q32.021 46.207 32.564 46.352ZM34.268 46.168H35.771V48.391H37.99V46.168H39.494V52H37.99V49.527H35.771V52H34.268Z" aria-label="SH" id="format-label" fill="white"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#8049b0"/>
+      <stop offset="1" stop-color="#8049b0"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M29 8h5v4h-5zm5 4h5v4h-5zm-5 4h5v4h-5zm5 4h5v4h-5zm-5 4h5v4h-5z"/>
+    <path d="M31 29h6l2 9H29Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <path d="M27.615 48.754Q28.088 48.754 28.293 48.578Q28.498 48.402 28.498 48Q28.498 47.602 28.293 47.43Q28.088 47.258 27.615 47.258H26.982V48.754ZM26.982 49.793V52H25.479V46.168H27.775Q28.928 46.168 29.465 46.555Q30.002 46.941 30.002 47.777Q30.002 48.355 29.723 48.727Q29.443 49.098 28.881 49.273Q29.189 49.344 29.434 49.592Q29.678 49.84 29.928 50.344L30.744 52H29.143L28.432 50.551Q28.217 50.113 27.996 49.953Q27.775 49.793 27.408 49.793ZM35.178 50.938H32.826L32.455 52H30.943L33.104 46.168H34.896L37.057 52H35.545ZM33.201 49.855H34.799L34.002 47.535ZM39.967 48.754Q40.439 48.754 40.645 48.578Q40.85 48.402 40.85 48Q40.85 47.602 40.645 47.43Q40.439 47.258 39.967 47.258H39.334V48.754ZM39.334 49.793V52H37.83V46.168H40.127Q41.279 46.168 41.816 46.555Q42.354 46.941 42.354 47.777Q42.354 48.355 42.074 48.727Q41.795 49.098 41.232 49.273Q41.541 49.344 41.785 49.592Q42.029 49.84 42.279 50.344L43.096 52H41.494L40.783 50.551Q40.568 50.113 40.348 49.953Q40.127 49.793 39.76 49.793Z" aria-label="RAR" id="format-label" fill="white"/>
+</svg>

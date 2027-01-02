@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#52748a"/>
+      <stop offset="1" stop-color="#52748a"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <clipPath id="glyph-bounds">
+      <rect x="19.0" y="12.0" width="30.0" height="29.0"/>
+    </clipPath>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <rect x="17" y="11" width="34" height="31" rx="4" fill="#213346"/>
+    <g clip-path="url(#glyph-bounds)">
+      <g transform="matrix(5.282231391335074 0 0 5.282231391335074 -15.090361445783138 -13.85542168674699)" fill="black">
+        <g transform="translate(0,-280.06665)">
+          <g transform="matrix(.26458334 0 0 .28188398 2.8614404 280.92965)" style="stroke-width:.96882659">
+            <g transform="translate(0 -.28398924)" style="stroke-width:.96882659">
+              <path d="m14.246532 14.89774h20v1h-20z" style="fill:#00ffff;stroke-width:.81032687"/>
+              <path d="m14.246532 17.721088h8v1h-8z" style="fill:#00ffff;stroke-width:.81032687"/>
+            </g>
+            <g transform="translate(0,7.03413)" style="fill:#ffccaa;stroke-width:.96882659">
+              <path d="m14.246532 14.89774h20v1h-20z" style="fill:#ffccaa;stroke-width:.81032687"/>
+              <path d="m14.246532 17.721088h8v1h-8z" style="fill:#ffccaa;stroke-width:.81032687"/>
+            </g>
+            <g transform="translate(0,14.665162)" style="fill:#2dea43;stroke-width:.96882659">
+              <path d="m14.246532 14.89774h20v1h-20z" style="fill:#2dea43;stroke-width:.81032687"/>
+              <path d="m14.246532 17.721088h8v1h-8z" style="fill:#2dea43;stroke-width:.81032687"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path d="M25.502 46.168H27.006V50.863H29.646V52H25.502ZM33.264 47.152Q32.576 47.152 32.197 47.66Q31.818 48.168 31.818 49.09Q31.818 50.008 32.197 50.516Q32.576 51.023 33.264 51.023Q33.955 51.023 34.334 50.516Q34.713 50.008 34.713 49.09Q34.713 48.168 34.334 47.66Q33.955 47.152 33.264 47.152ZM33.264 46.062Q34.67 46.062 35.467 46.867Q36.264 47.672 36.264 49.09Q36.264 50.504 35.467 51.309Q34.67 52.113 33.264 52.113Q31.861 52.113 31.062 51.309Q30.264 50.504 30.264 49.09Q30.264 47.672 31.062 46.867Q31.861 46.062 33.264 46.062ZM42.643 51.566Q42.08 51.84 41.475 51.977Q40.869 52.113 40.225 52.113Q38.768 52.113 37.916 51.299Q37.064 50.484 37.064 49.09Q37.064 47.68 37.932 46.871Q38.799 46.062 40.307 46.062Q40.889 46.062 41.422 46.172Q41.955 46.281 42.428 46.496V47.703Q41.939 47.426 41.457 47.289Q40.975 47.152 40.49 47.152Q39.592 47.152 39.105 47.654Q38.619 48.156 38.619 49.09Q38.619 50.016 39.088 50.52Q39.557 51.023 40.42 51.023Q40.654 51.023 40.855 50.994Q41.057 50.965 41.217 50.902V49.77H40.299V48.762H42.643Z" aria-label="LOG" id="format-label" fill="white"/>
+</svg>

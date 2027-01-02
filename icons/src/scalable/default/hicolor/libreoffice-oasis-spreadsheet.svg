@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#32934c"/>
+      <stop offset="1" stop-color="#32934c"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <clipPath id="glyph-bounds">
+      <rect x="19.0" y="12.0" width="30.0" height="29.0"/>
+    </clipPath>
+    <linearGradient id="_Linear17" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,235,-235,0,106.005,28.0003)">
+      <stop offset="0" style="stop-color:rgb(24,163,3);stop-opacity:1"/>
+      <stop offset="1" style="stop-color:rgb(16,104,2);stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="_Linear9" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,46.9998,-46.9998,0,346,54.0002)">
+      <stop offset="0" style="stop-color:rgb(24,163,3);stop-opacity:1"/>
+      <stop offset="1" style="stop-color:rgb(16,104,2);stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="_Linear10" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,16.223,-16.223,0,338,228.912)">
+      <stop offset="0" style="stop-color:rgb(24,163,3);stop-opacity:1"/>
+      <stop offset="1" style="stop-color:rgb(16,104,2);stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <rect x="18" y="11" width="32" height="31" rx="4" fill="#f7fbff"/>
+    <g clip-path="url(#glyph-bounds)">
+      <g transform="matrix(0.2459016393442623 0 0 0.2459016393442623 -4.606557377049178 -17.51639344262295)" style="display:inline;enable-background:new" fill="black">
+        <g style="display:inline">
+          <g style="display:inline">
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 349,191 h -8 c -0.552,0 -1,0.448 -1,1 v 1 c 0,0.552 0.448,1 1,1 h 8 c 0.552,0 1,-0.448 1,-1 v -1 c 0,-0.552 -0.448,-1 -1,-1 z" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 356,138 h -12 c -1.105,0 -2,0.896 -2,2 v 9 c 0,1.105 0.895,2 2,2 h 12 c 1.105,0 2,-0.895 2,-2 v -9 c 0,-1.104 -0.895,-2 -2,-2 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 356,138 h -12 c -1.105,0 -2,0.896 -2,2 0,1.105 0.895,2 2,2 h 12 c 1.105,0 2,-0.895 2,-2 0,-1.104 -0.895,-2 -2,-2 z" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 344,138 c -1.105,0 -2,0.896 -2,2 v 9 c 0,1.105 0.895,2 2,2 h 12 c 1.105,0 2,-0.895 2,-2 v -9 c 0,-1.104 -0.895,-2 -2,-2 z m -1,2 c 0,-0.552 0.448,-1 1,-1 h 3 v 2 h -4 z m 5,-1 h 4 v 2 h -4 z m 5,0 h 3 c 0.552,0 1,0.448 1,1 v 1 h -4 z m -10,3 h 4 v 2 h -4 z m 5,0 h 4 v 2 h -4 z m 5,0 h 4 v 2 h -4 z m -10,3 h 4 v 2 h -4 z m 5,0 h 4 v 2 h -4 z m 5,0 h 4 v 2 h -4 z m -10,3 h 4 v 2 h -3 c -0.552,0 -1,-0.447 -1,-1 z m 5,0 h 4 v 2 h -4 z m 5,0 h 4 v 1 c 0,0.553 -0.448,1 -1,1 h -3 z" style="fill:#148203;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 358,144 h -6 c -0.552,0 -1,0.448 -1,1 v 6 c 0,0.552 0.448,1 1,1 h 6 c 0.552,0 1,-0.448 1,-1 v -6 c 0,-0.552 -0.448,-1 -1,-1 z" style="fill:#148403;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 357.5,145 h -5 c -0.276,0 -0.5,0.224 -0.5,0.5 v 5 c 0,0.276 0.224,0.5 0.5,0.5 h 5 c 0.276,0 0.5,-0.224 0.5,-0.5 v -5 c 0,-0.276 -0.224,-0.5 -0.5,-0.5 z" style="fill:#cccccc;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 357.5,145 h -5 c -0.276,0 -0.5,0.224 -0.5,0.5 v 5 c 0,0.276 0.224,0.5 0.5,0.5 h 5 c 0.276,0 0.5,-0.224 0.5,-0.5 v -5 c 0,-0.276 -0.224,-0.5 -0.5,-0.5 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 355,148 h -1 c -0.552,0 -1,0.448 -1,1 v 2 h 2 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 357,151 v -4 c 0,-0.552 -0.448,-1 -1,-1 -0.552,0 -1,0.448 -1,1 v 4 z" style="fill:#148503;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <rect x="354" y="148" width="1" height="2" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 357,150 v -3 c 0,-0.552 -0.448,-1 -1,-1 v 4 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 367,72 h -18 c -1.105,0 -2,0.896 -2,2 v 17 c 0,1.105 0.895,2 2,2 h 18 c 1.105,0 2,-0.895 2,-2 v -17 c 0,-1.104 -0.895,-2 -2,-2 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 367,72 h -18 c -1.105,0 -2,0.896 -2,2 v 1 c 0,1.105 0.895,2 2,2 h 18 c 1.105,0 2,-0.895 2,-2 v -1 c 0,-1.104 -0.895,-2 -2,-2 z" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 349,72 c -1.105,0 -2,0.895 -2,2 v 16.998 c 0,1.105 0.895,2 2,2 l 20,0.002 v -19.002 c 0,-1.104 -0.896,-2 -2,-2 z m -1,1.998 c 0,-0.552 0.448,-1 1,-1 h 5 v 3 h -6 z m 7,-1 h 6 v 3 h -6 z m 7,0 h 5 c 0.552,0 1,0.448 1,1 v 2 h -6 z m -14,4 h 6 v 3 h -6 z m 7,0 h 6 v 3 h -6 z m 7,0 h 6 v 3 h -6 z m -14,4 h 6 v 3 h -6 z m 7,0 h 6 v 3 h -6 z m 7,0 h 6 v 3 h -6 z m -14,4 h 6 v 3 h -6 z m 7,0 h 6 v 3 h -6 z m 7,0 h 6 v 3 h -6 z m -14,4 h 6 v 3 h -5 c -0.552,0 -1,-0.448 -1,-1 z m 7,0 h 6 v 3 h -6 z m 7,0 h 6 v 2 c 0,0.552 -0.448,1 -1,1 h -5 z" style="fill:url(#_Linear9);fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 369,83 h -7 c -1.105,0 -2,0.895 -2,2 v 7 c 0,1.105 0.895,2 2,2 h 7 c 1.105,0 2,-0.895 2,-2 v -7 c 0,-1.105 -0.895,-2 -2,-2 z" style="fill:#148103;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 369,84 h -7 c -0.552,0 -1,0.448 -1,1 v 7 c 0,0.552 0.448,1 1,1 h 7 c 0.552,0 1,-0.448 1,-1 v -7 c 0,-0.552 -0.448,-1 -1,-1 z" style="fill:#cccccc;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 369,84 h -7 c -0.552,0 -1,0.448 -1,1 v 7 c 0,0.553 0.448,1 1,1 h 7 c 0.552,0 1,-0.447 1,-1 v -7 c 0,-0.552 -0.448,-1 -1,-1 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 364,93 v -3.5 c 0,-0.828 -0.672,-1.5 -1.5,-1.5 -0.828,0 -1.5,0.672 -1.5,1.5 v 2.5 c 0,0.553 0.448,1 1,1 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 367,93 v -6.5 c 0,-0.828 -0.672,-1.5 -1.5,-1.5 -0.828,0 -1.5,0.672 -1.5,1.5 v 6.5 z" style="fill:#239310;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 370,92 v -0.5 c 0,-0.828 -0.672,-1.5 -1.5,-1.5 -0.828,0 -1.5,0.672 -1.5,1.5 v 1.5 h 2 c 0.552,0 1,-0.447 1,-1 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <rect x="362" y="89" width="1" height="4" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <rect x="365" y="86" width="1" height="7" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <rect x="368" y="91" width="1" height="2" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 344,235 h -5 c -0.552,0 -1,0.448 -1,1 v 5 c 0,0.552 0.448,1 1,1 h 5 c 0.552,0 1,-0.448 1,-1 v -5 c 0,-0.552 -0.448,-1 -1,-1 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 339,235 c -0.552,0 -1,0.448 -1,1 v 5 c 0,0.552 0.448,1 1,1 h 6 c 0.552,0 1,-0.448 1,-1 v -5 c 0,-0.552 -0.448,-1 -1,-1 z m 0,1.5 c 0,-0.276 0.224,-0.5 0.5,-0.5 h 1.5 v 1 h -2 z m 3,-0.5 h 2.5 c 0.276,0 0.5,0.224 0.5,0.5 v 0.5 h -3 z m -3,2 h 2 v 1 h -2 z m 3,0 h 3 v 1 h -3 z m -3,2 h 2 v 1 h -1.5 c -0.276,0 -0.5,-0.224 -0.5,-0.5 z m 3,0 h 3 v 0.5 c 0,0.276 -0.224,0.5 -0.5,0.5 h -2.5 z" style="fill:url(#_Linear10);fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 350,194 h -10 v 5 c 0,0.552 0.448,1 1,1 h 8 c 0.552,0 1,-0.448 1,-1 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 341,191 c -0.552,0 -1,0.448 -1,1 v 7 c 0,0.552 0.448,1 1,1 h 8 c 0.552,0 1,-0.448 1,-1 v -7 c 0,-0.552 -0.448,-1 -1,-1 z m 0,1 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m -6,2 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m -6,2 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m -6,2 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z m 3,0 h 2 v 1 h -2 z" style="fill:#148003;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 351,195 h -5 c -0.552,0 -1,0.448 -1,1 v 5 c 0,0.552 0.448,1 1,1 h 5 c 0.552,0 1,-0.448 1,-1 v -5 c 0,-0.552 -0.448,-1 -1,-1 z" style="fill:#148003;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <rect x="346" y="196" width="5" height="5" style="fill:#cccccc;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <rect x="346" y="196" width="5" height="5" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 348,201 v -2.5 c 0,-0.276 -0.224,-0.5 -0.5,-0.5 -0.276,0 -0.5,0.224 -0.5,0.5 v 2.5 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 349,201 v -3.5 c 0,-0.276 -0.224,-0.5 -0.5,-0.5 -0.276,0 -0.5,0.224 -0.5,0.5 v 3.5 z" style="fill:#239310;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 350,201 v -1.5 c 0,-0.276 -0.224,-0.5 -0.5,-0.5 -0.276,0 -0.5,0.224 -0.5,0.5 v 1.5 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 200.005,118 h -68 c -11.598,0 -21,9.403 -21,21 v 63 c 0,11.598 9.402,21 21,21 h 68 c 11.598,0 21,-9.402 21,-21 v -63 c 0,-11.597 -9.402,-21 -21,-21 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 196.005,118 h -60 c -13.807,0 -25,11.194 -25,25.001 h 110 c 0,-13.807 -11.193,-25.001 -25,-25.001 z" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 128.005,117.99 c -9.389,0 -17,7.611 -17,17 v 71 c 0,9.389 7.611,17 17,17 h 76 c 9.389,0 17,-7.611 17,-17 v -71 c 0,-9.389 -7.611,-17 -17,-17 z m -12,17 c 0,-6.628 5.373,-12 12,-12 h 18 v 15 h -30 z m 35,-12 h 30 v 15 h -30 z m 35,0 h 18 c 6.627,0 12,5.372 12,12 v 3 h -30 z m -70,20 h 30 v 15 h -30 z m 35,0 h 30 v 15 h -30 z m 35,0 h 30 v 15 h -30 z m -70,20 h 30 v 15 h -30 z m 35,0 h 30 v 15 h -30 z m 35,0 h 30 v 15 h -30 z m -70,20 h 30 v 15 h -30 z m 35,0 h 30 v 15 h -30 z m 35,0 h 30 v 15 h -30 z m -70,20 h 30 v 15 h -18 c -6.627,0 -12,-5.373 -12,-12 z m 35,0 h 30 v 15 h -30 z m 35,0 h 30 v 3 c 0,6.627 -5.373,12 -12,12 h -18 z" style="fill:url(#_Linear17);fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 221.005,173 h -35 c -5.523,0 -10,4.477 -10,10 v 35 c 0,5.523 4.477,10 10,10 h 35 c 5.523,0 10,-4.477 10,-10 v -35 c 0,-5.523 -4.477,-10 -10,-10 z" style="fill:#148103;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 219.005,178 h -31 c -3.866,0 -7,3.134 -7,7 v 31 c 0,3.866 3.134,7 7,7 h 31 c 3.866,0 7,-3.134 7,-7 v -31 c 0,-3.866 -3.134,-7 -7,-7 z" style="fill:#cccccc;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 219.005,178 h -31 c -3.866,0 -7,3.134 -7,7 v 31 c 0,3.866 3.134,7 7,7 h 31 c 3.866,0 7,-3.134 7,-7 v -31 c 0,-3.866 -3.134,-7 -7,-7 z" style="fill:#ccf4c6;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 196,223 v -21.5 c 0,-4.142 -3.358,-7.5 -7.5,-7.5 -4.142,0 -7.5,3.358 -7.5,7.5 v 14.519 c 0,3.855 3.126,6.981 6.981,6.981 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 211.005,223 v -32.5 c 0,-4.142 -3.358,-7.5 -7.5,-7.5 -4.142,0 -7.5,3.358 -7.5,7.5 v 32.5 z" style="fill:#239310;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 226,216.022 v -5.522 c 0,-4.142 -3.358,-7.5 -7.5,-7.5 -4.142,0 -7.5,3.358 -7.5,7.5 v 12.5 h 8.022 c 3.854,0 6.978,-3.124 6.978,-6.978 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 191,217.5 v -17 c 0,-1.381 -1.119,-2.5 -2.5,-2.5 -1.381,0 -2.5,1.119 -2.5,2.5 v 17 c 0,1.381 1.119,2.5 2.5,2.5 1.381,0 2.5,-1.119 2.5,-2.5 z" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 206,217.5 v -28 c 0,-1.381 -1.119,-2.5 -2.5,-2.5 -1.381,0 -2.5,1.119 -2.5,2.5 v 28 c 0,1.381 1.119,2.5 2.5,2.5 1.381,0 2.5,-1.119 2.5,-2.5 z" style="fill:#41b02f;fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(-14.005,6.002)" style="clip-rule:evenodd;display:inline;fill-rule:evenodd;enable-background:new">
+              <path d="m 221,217.5 v -8 c 0,-1.381 -1.119,-2.5 -2.5,-2.5 -1.381,0 -2.5,1.119 -2.5,2.5 v 8 c 0,1.381 1.119,2.5 2.5,2.5 1.381,0 2.5,-1.119 2.5,-2.5 z" style="fill:#92e285;fill-rule:nonzero"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path d="M27.797 47.152Q27.109 47.152 26.73 47.66Q26.352 48.168 26.352 49.09Q26.352 50.008 26.73 50.516Q27.109 51.023 27.797 51.023Q28.488 51.023 28.867 50.516Q29.246 50.008 29.246 49.09Q29.246 48.168 28.867 47.66Q28.488 47.152 27.797 47.152ZM27.797 46.062Q29.203 46.062 30 46.867Q30.797 47.672 30.797 49.09Q30.797 50.504 30 51.309Q29.203 52.113 27.797 52.113Q26.395 52.113 25.596 51.309Q24.797 50.504 24.797 49.09Q24.797 47.672 25.596 46.867Q26.395 46.062 27.797 46.062ZM33.438 47.305V50.863H33.977Q34.898 50.863 35.385 50.406Q35.871 49.949 35.871 49.078Q35.871 48.211 35.387 47.758Q34.902 47.305 33.977 47.305ZM31.934 46.168H33.52Q34.848 46.168 35.498 46.357Q36.148 46.547 36.613 47Q37.023 47.395 37.223 47.91Q37.422 48.426 37.422 49.078Q37.422 49.738 37.223 50.256Q37.023 50.773 36.613 51.168Q36.145 51.621 35.488 51.811Q34.832 52 33.52 52H31.934ZM42.633 46.352V47.586Q42.152 47.371 41.695 47.262Q41.238 47.152 40.832 47.152Q40.293 47.152 40.035 47.301Q39.777 47.449 39.777 47.762Q39.777 47.996 39.951 48.127Q40.125 48.258 40.582 48.352L41.223 48.48Q42.195 48.676 42.605 49.074Q43.016 49.473 43.016 50.207Q43.016 51.172 42.443 51.643Q41.871 52.113 40.695 52.113Q40.141 52.113 39.582 52.008Q39.023 51.902 38.465 51.695V50.426Q39.023 50.723 39.545 50.873Q40.066 51.023 40.551 51.023Q41.043 51.023 41.305 50.859Q41.566 50.695 41.566 50.391Q41.566 50.117 41.389 49.969Q41.211 49.82 40.68 49.703L40.098 49.574Q39.223 49.387 38.818 48.977Q38.414 48.566 38.414 47.871Q38.414 47 38.977 46.531Q39.539 46.062 40.594 46.062Q41.074 46.062 41.582 46.135Q42.09 46.207 42.633 46.352Z" aria-label="ODS" id="format-label" fill="white"/>
+</svg>

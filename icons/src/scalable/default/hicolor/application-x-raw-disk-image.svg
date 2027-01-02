@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#597489"/>
+      <stop offset="1" stop-color="#597489"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <circle cx="34" cy="26" r="11" fill="none" stroke="white" stroke-width="6"/>
+    <circle cx="34" cy="26" r="4" fill="none" stroke="white"/>
+    <path d="M34 12a14 14 0 0 1 10 4l-4 4a8 8 0 0 0-6-2Z" fill="#96bace"/>
+  </g>
+  <path d="M25.982 46.168H27.486V52H25.982ZM28.959 46.168H30.873L32.201 49.289L33.537 46.168H35.447V52H34.025V47.734L32.682 50.879H31.729L30.385 47.734V52H28.959ZM42.162 51.566Q41.6 51.84 40.994 51.977Q40.389 52.113 39.744 52.113Q38.287 52.113 37.436 51.299Q36.584 50.484 36.584 49.09Q36.584 47.68 37.451 46.871Q38.318 46.062 39.826 46.062Q40.408 46.062 40.941 46.172Q41.475 46.281 41.947 46.496V47.703Q41.459 47.426 40.977 47.289Q40.494 47.152 40.01 47.152Q39.111 47.152 38.625 47.654Q38.139 48.156 38.139 49.09Q38.139 50.016 38.607 50.52Q39.076 51.023 39.939 51.023Q40.174 51.023 40.375 50.994Q40.576 50.965 40.736 50.902V49.77H39.818V48.762H42.162Z" aria-label="IMG" id="format-label" fill="white"/>
+</svg>

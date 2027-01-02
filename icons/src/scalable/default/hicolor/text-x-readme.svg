@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#218197"/>
+      <stop offset="1" stop-color="#218197"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <circle cx="34" cy="27" r="14" fill="none" stroke="white" stroke-width="2.4"/>
+    <circle cx="34" cy="20" r="2.2"/>
+    <path d="M32 25h4v11h-4Z"/>
+  </g>
+  <path d="M21.947 49.565Q22.302 49.565 22.456 49.434Q22.609 49.302 22.609 49Q22.609 48.701 22.456 48.572Q22.302 48.443 21.947 48.443H21.473V49.565ZM21.473 50.345V52H20.345V47.626H22.067Q22.932 47.626 23.334 47.916Q23.737 48.206 23.737 48.833Q23.737 49.267 23.528 49.545Q23.318 49.823 22.896 49.955Q23.128 50.008 23.311 50.194Q23.494 50.38 23.682 50.758L24.294 52H23.093L22.56 50.913Q22.398 50.585 22.233 50.465Q22.067 50.345 21.792 50.345ZM24.965 47.626H28.009V48.479H26.093V49.293H27.895V50.146H26.093V51.147H28.073V52H24.965ZM31.718 51.203H29.954L29.676 52H28.542L30.162 47.626H31.507L33.127 52H31.993ZM30.235 50.392H31.434L30.836 48.651ZM34.835 48.479V51.147H35.239Q35.931 51.147 36.295 50.805Q36.66 50.462 36.66 49.809Q36.66 49.158 36.297 48.818Q35.934 48.479 35.239 48.479ZM33.707 47.626H34.896Q35.893 47.626 36.38 47.768Q36.868 47.91 37.217 48.25Q37.524 48.546 37.674 48.933Q37.823 49.319 37.823 49.809Q37.823 50.304 37.674 50.692Q37.524 51.08 37.217 51.376Q36.865 51.716 36.373 51.858Q35.881 52 34.896 52H33.707ZM38.688 47.626H40.123L41.119 49.967L42.121 47.626H43.554V52H42.487V48.801L41.479 51.159H40.765L39.757 48.801V52H38.688ZM44.658 47.626H47.702V48.479H45.786V49.293H47.588V50.146H45.786V51.147H47.767V52H44.658Z" aria-label="README" id="format-label" fill="white"/>
+</svg>

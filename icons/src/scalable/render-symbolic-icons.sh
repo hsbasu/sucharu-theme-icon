@@ -106,9 +106,16 @@ optimize() {
   fi
   # [[ ! -d ${OUTDIR} ]] && fatal "could not find output directory: ${OUTDIR}"
 
-  cmd="scour -i ${INPUT} -o ${OUTPUT} --enable-viewboxing --create-groups --shorten-ids --enable-id-stripping --enable-comment-stripping --disable-embed-rasters --remove-metadata --strip-xml-prolog"
-  #echo "$cmd"
-  $cmd >/dev/null
+  # Replace stale aliases instead of writing through them to another icon.
+  local tmp
+  tmp=$(mktemp "${OUTDIR}.${NAME}.XXXXXX") || fatal "cannot create temporary output for $NAME"
+  if ! scour -i "$INPUT" -o "$tmp" --enable-viewboxing --create-groups --shorten-ids \
+      --enable-id-stripping --enable-comment-stripping --disable-embed-rasters \
+      --remove-metadata --strip-xml-prolog >/dev/null ||
+      ! chmod 644 "$tmp" || ! mv -fT "$tmp" "$OUTPUT"; then
+    rm -f "$tmp"
+    fatal "could not render $INPUT"
+  fi
 }
 
 ###################################################

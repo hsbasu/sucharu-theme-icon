@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#ab7816"/>
+      <stop offset="1" stop-color="#ab7816"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M29 8h5v4h-5zm5 4h5v4h-5zm-5 4h5v4h-5zm5 4h5v4h-5zm-5 4h5v4h-5z"/>
+    <path d="M31 29h6l2 9H29Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <path d="M25.135 46.168H30.51V47.305H28.576V52H27.072V47.305H25.135ZM34.826 50.938H32.475L32.104 52H30.592L32.752 46.168H34.545L36.705 52H35.193ZM32.85 49.855H34.447L33.65 47.535ZM39.615 48.754Q40.088 48.754 40.293 48.578Q40.498 48.402 40.498 48Q40.498 47.602 40.293 47.43Q40.088 47.258 39.615 47.258H38.982V48.754ZM38.982 49.793V52H37.479V46.168H39.775Q40.928 46.168 41.465 46.555Q42.002 46.941 42.002 47.777Q42.002 48.355 41.723 48.727Q41.443 49.098 40.881 49.273Q41.189 49.344 41.434 49.592Q41.678 49.84 41.928 50.344L42.744 52H41.143L40.432 50.551Q40.217 50.113 39.996 49.953Q39.775 49.793 39.408 49.793Z" aria-label="TAR" id="format-label" fill="white"/>
+</svg>

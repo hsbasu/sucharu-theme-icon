@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#986331"/>
+      <stop offset="1" stop-color="#986331"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M29 8h5v4h-5zm5 4h5v4h-5zm-5 4h5v4h-5zm5 4h5v4h-5zm-5 4h5v4h-5z"/>
+    <path d="M31 29h6l2 9H29Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <path d="M20.715 46.168H26.09V47.305H24.156V52H22.652V47.305H20.715ZM30.406 50.938H28.055L27.684 52H26.172L28.332 46.168H30.125L32.285 52H30.773ZM28.43 49.855H30.027L29.23 47.535ZM35.195 48.754Q35.668 48.754 35.873 48.578Q36.078 48.402 36.078 48Q36.078 47.602 35.873 47.43Q35.668 47.258 35.195 47.258H34.562V48.754ZM34.562 49.793V52H33.059V46.168H35.355Q36.508 46.168 37.045 46.555Q37.582 46.941 37.582 47.777Q37.582 48.355 37.303 48.727Q37.023 49.098 36.461 49.273Q36.77 49.344 37.014 49.592Q37.258 49.84 37.508 50.344L38.324 52H36.723L36.012 50.551Q35.797 50.113 35.576 49.953Q35.355 49.793 34.988 49.793ZM39.301 50.488H40.707V52H39.301ZM41.973 46.168H46.875V47.078L43.746 50.863H46.965V52H41.883V51.09L45.012 47.305H41.973Z" aria-label="TAR.Z" id="format-label" fill="white"/>
+</svg>

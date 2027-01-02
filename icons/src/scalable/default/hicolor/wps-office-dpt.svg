@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#e15626"/>
+      <stop offset="1" stop-color="#e15626"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M20 16h28v18H20ZM34 34v7m-7 0 7-7 7 7" fill="none" stroke="white" stroke-width="2.6"/>
+    <path d="M31 20l9 5-9 5Z"/>
+    <path d="M18 10h31" stroke="white" stroke-dasharray="3 2" stroke-width="1.6"/>
+  </g>
+  <path d="M27.258 47.305V50.863H27.797Q28.719 50.863 29.205 50.406Q29.691 49.949 29.691 49.078Q29.691 48.211 29.207 47.758Q28.723 47.305 27.797 47.305ZM25.754 46.168H27.34Q28.668 46.168 29.318 46.357Q29.969 46.547 30.434 47Q30.844 47.395 31.043 47.91Q31.242 48.426 31.242 49.078Q31.242 49.738 31.043 50.256Q30.844 50.773 30.434 51.168Q29.965 51.621 29.309 51.811Q28.652 52 27.34 52H25.754ZM32.395 46.168H34.891Q36.004 46.168 36.6 46.662Q37.195 47.156 37.195 48.07Q37.195 48.988 36.6 49.482Q36.004 49.977 34.891 49.977H33.898V52H32.395ZM33.898 47.258V48.887H34.73Q35.168 48.887 35.406 48.674Q35.645 48.461 35.645 48.07Q35.645 47.68 35.406 47.469Q35.168 47.258 34.73 47.258ZM37.562 46.168H42.938V47.305H41.004V52H39.5V47.305H37.562Z" aria-label="DPT" id="format-label" fill="white"/>
+</svg>

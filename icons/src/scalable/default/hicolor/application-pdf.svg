@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#d72339"/>
+      <stop offset="1" stop-color="#d72339"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <path d="M24 35Q34 26 34 16Q34 10 31 14C27 20 41 36 47 30C51 25 26 29 21 36Q19 41 24 35Z" fill="none" stroke="white" stroke-width="2.2"/>
+  </g>
+  <path d="M25.75 46.168H28.246Q29.359 46.168 29.955 46.662Q30.551 47.156 30.551 48.07Q30.551 48.988 29.955 49.482Q29.359 49.977 28.246 49.977H27.254V52H25.75ZM27.254 47.258V48.887H28.086Q28.523 48.887 28.762 48.674Q29 48.461 29 48.07Q29 47.68 28.762 47.469Q28.523 47.258 28.086 47.258ZM33.117 47.305V50.863H33.656Q34.578 50.863 35.064 50.406Q35.551 49.949 35.551 49.078Q35.551 48.211 35.066 47.758Q34.582 47.305 33.656 47.305ZM31.613 46.168H33.199Q34.527 46.168 35.178 46.357Q35.828 46.547 36.293 47Q36.703 47.395 36.902 47.91Q37.102 48.426 37.102 49.078Q37.102 49.738 36.902 50.256Q36.703 50.773 36.293 51.168Q35.824 51.621 35.168 51.811Q34.512 52 33.199 52H31.613ZM38.254 46.168H42.312V47.305H39.758V48.391H42.16V49.527H39.758V52H38.254Z" aria-label="PDF" id="format-label" fill="white"/>
+</svg>

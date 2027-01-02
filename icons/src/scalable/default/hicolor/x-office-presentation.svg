@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#cf5625"/>
+      <stop offset="1" stop-color="#cf5625"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2="0" y2="1">
+      <stop stop-color="#d3d5d8"/>
+      <stop offset="1" stop-color="#888d94"/>
+    </linearGradient>
+    <clipPath id="glyph-bounds">
+      <rect x="19.0" y="12.0" width="30.0" height="29.0"/>
+    </clipPath>
+  </defs>
+  <g id="sheet">
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-5 5)" fill="url(#shadow)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" transform="translate(-1 1.5)" fill="#172332" opacity=".24"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#paper)"/>
+    <path d="M21 2H55V49Q55 57 47 57H21Q13 57 13 49V10Q13 2 21 2Z" fill="url(#light)"/>
+    <path d="M14 11Q14 3 22 3H54" stroke="white" stroke-opacity=".35" fill="none"/>
+  </g>
+  <g fill="white" id="pictogram">
+    <rect x="18" y="11" width="32" height="31" rx="4" fill="#f7fbff"/>
+    <g clip-path="url(#glyph-bounds)">
+      <g transform="matrix(0.2457627118644068 0 0 0.2457627118644068 -3.3559322033898304 -18.228813559322035)" style="display:inline;enable-background:new" fill="black">
+        <g style="display:inline">
+          <g style="display:inline">
+            <path style="display:inline;opacity:1;fill:#cdcdcd;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:new" d="m 176,140 v 4 h 32 v -4 z m 0,16 v 4 h 32 v -4 z m 0,16 v 4 h 32 v -4 z m 0,16 v 4 h 32 v -4 z m -80,16 v 4 h 112 v -4 z m 0,16 v 4 h 112 v -4 z m 0,16 v 4 h 72 v -4 z"/>
+            <path style="display:inline;opacity:1;fill:#cdcdcd;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:new" d="m 348,78 v 1 h 7 v -1 z m 0,3 v 1 h 7 v -1 z m 0,3 v 1 h 7 v -1 z m 0,3 v 1 h 7 v -1 z m 0,3 v 1 h 7 v -1 z m -14,3 v 1 h 21 v -1 z m -1,3 v 1 h 22 v -1 z m 0,3 v 1 h 14 v -1 z"/>
+            <path style="display:inline;opacity:1;fill:#888888;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:new" d="m 335,199.5 v 0.5 h 2 v -0.5 z m 0,2 v 0.5 h 2 v -0.5 z m 0,2 v 0.5 h 2 v -0.5 z m -8,2 v 0.5 h 10 v -0.5 z m 0,2 v 0.5 h 8 v -0.5 z"/>
+            <path style="display:inline;opacity:1;fill:#888888;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:new" d="m 339,145.5 v 0.5 h 4 v -0.5 z m 0,2 v 0.5 h 4 v -0.5 z m 0,2 v 0.5 h 4 v -0.5 z m 0,2 v 0.5 h 4 v -0.5 z m -10,2 v 0.5 h 14 v -0.5 z m 0,2 v 0.5 h 14 v -0.5 z m 0,2 v 0.5 h 8 v -0.5 z"/>
+            <path style="display:inline;opacity:1;fill:#888888;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:new" d="m 329,244.5 v 0.5 h 3 v -0.5 z m 0,2 v 0.5 h 3 v -0.5 z m -5,2 v 0.5 h 6 v -0.5 z"/>
+            <path style="display:inline;opacity:1;fill:#fda463;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="M 128,196 A 32,32 0 0 1 96,164 32,32 0 0 1 128,132 V 149.77778 160.80035 164 h 3.19965 11.02257 H 160 a 32,32 0 0 1 -32,32 z"/>
+            <path style="display:inline;opacity:1;fill:#fda463;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="M 339,91 A 5.9999999,5.9999999 0 0 1 333,84.999999 5.9999999,5.9999999 0 0 1 339,79 v 3.333339 2.06673 0.59993 h 0.59993 2.06674 H 345 A 5.9999999,5.9999999 0 0 1 339,91 Z"/>
+            <path style="display:inline;opacity:1;fill:#fda463;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 333,152 a 3.9999996,3.9999996 0 0 1 -4,-4 3.9999996,3.9999996 0 0 1 4,-4 v 2.22223 1.37782 V 148 h 0.39995 1.37783 H 337 a 3.9999996,3.9999996 0 0 1 -4,4 z"/>
+            <path style="display:inline;opacity:1;fill:#fda463;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 330.29993,204 a 2.9999997,2.9999997 0 0 1 -3,-3 2.9999997,2.9999997 0 0 1 3,-3 v 1.66667 1.03337 V 201 h 0.29997 1.03337 1.66666 a 2.9999997,2.9999997 0 0 1 -3,3 z"/>
+            <path style="display:inline;opacity:1;fill:#fda463;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 326,247 c -1.10457,0 -2,-0.89543 -2,-2 0,-1.10457 0.89543,-2 2,-2 v 1.11111 0.68891 V 245 h 0.19998 0.68891 H 328 c 0,1.10457 -0.89543,2 -2,2 z"/>
+            <path style="display:inline;opacity:1;fill:#37a6e6;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 168,156 a 32,32 0 0 0 -32,-32 v 32 h 3.19922 11.02344 z"/>
+            <path style="display:inline;opacity:1;fill:#37a6e6;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 346,84 a 5.9999998,5.9999998 0 0 0 -6,-6 v 6 h 0.59985 2.0669 z"/>
+            <path style="display:inline;opacity:1;fill:#37a6e6;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 338,147 a 3.9999992,3.9999992 0 0 0 -4,-4 v 4 h 0.3999 1.37793 z"/>
+            <path style="display:inline;opacity:1;fill:#37a6e6;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 334,200 a 2.9999994,2.9999994 0 0 0 -3,-3 v 3 h 0.29993 1.03345 z"/>
+            <path style="display:inline;opacity:1;fill:#37a6e6;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1;stroke-opacity:0.36470588;enable-background:new" d="m 329,244 c 0,-1.10457 -0.89543,-2 -2,-2 v 2 h 0.19995 0.68897 z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path d="M26.143 46.168H28.639Q29.752 46.168 30.348 46.662Q30.943 47.156 30.943 48.07Q30.943 48.988 30.348 49.482Q29.752 49.977 28.639 49.977H27.646V52H26.143ZM27.646 47.258V48.887H28.479Q28.916 48.887 29.154 48.674Q29.393 48.461 29.393 48.07Q29.393 47.68 29.154 47.469Q28.916 47.258 28.479 47.258ZM32.006 46.168H34.502Q35.615 46.168 36.211 46.662Q36.807 47.156 36.807 48.07Q36.807 48.988 36.211 49.482Q35.615 49.977 34.502 49.977H33.51V52H32.006ZM33.51 47.258V48.887H34.342Q34.779 48.887 35.018 48.674Q35.256 48.461 35.256 48.07Q35.256 47.68 35.018 47.469Q34.779 47.258 34.342 47.258ZM37.174 46.168H42.549V47.305H40.615V52H39.111V47.305H37.174Z" aria-label="PPT" id="format-label" fill="white"/>
+</svg>
